@@ -29,17 +29,17 @@
 
 **[Process Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Process-Manager)**
 
-*[Proceses](/SWBForms2/SWBFormsGettingStarted/wiki/Proceses)
+* [Proceses](/SWBForms2/SWBFormsGettingStarted/wiki/Proceses)
 
 **Documentation**
 
-*[Entity Diagram](/SWBForms2/SWBFormsGettingStarted/wiki/Entity-Diagram)
-*[Data Dictionary](/SWBForms2/SWBFormsGettingStarted/wiki/Data-Dictionary)
-*[Function Models](/SWBForms2/SWBFormsGettingStarted/wiki/Function-Models)
+* [Entity Diagram](/SWBForms2/SWBFormsGettingStarted/wiki/Entity-Diagram)
+* [Data Dictionary](/SWBForms2/SWBFormsGettingStarted/wiki/Data-Dictionary)
+* [Function Models](/SWBForms2/SWBFormsGettingStarted/wiki/Function-Models)
 
 **Utils**
 
-*[Export Data](/SWBForms2/SWBFormsGettingStarted/wiki/Export-Data)         
-*[Import Data](/SWBForms2/SWBFormsGettingStarted/wiki/Import-Data)
-*[JDBC Importer](/SWBForms2/SWBFormsGettingStarted/wiki/JDBC-Importer)
-*[Index Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Index-Manager)
+* [Export Data](/SWBForms2/SWBFormsGettingStarted/wiki/Export-Data)         
+* [Import Data](/SWBForms2/SWBFormsGettingStarted/wiki/Import-Data)
+* [JDBC Importer](/SWBForms2/SWBFormsGettingStarted/wiki/JDBC-Importer)
+* [Index Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Index-Manager)
