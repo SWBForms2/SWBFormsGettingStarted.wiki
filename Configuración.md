@@ -7,8 +7,7 @@ Nota importante: Durante este manual se describe el desarrollo de aplicaciones W
 2.1.  Instalación y configuración de JDK
 Para instalar la plataforma de desarrollo Java también conocida como JDK (Java Development Kit), se debe de descargar este software de la página de la compañía Oracle empresa encargada de desarrollar Java, para este tutorial se descargó Java de la página de [Descargas de Java SE](http://www.oracle.com/technetwork/es/java/javase/downloads/index.html) en su versión 8u161. Una vez descargado el archivo ejecutable (.exe) se ejecuta dicho archivo y se muestra una pantalla de bienvenida, ver figura 1. 
 
-![fig](https://rnca.mx/infotec/DAAP/swbforms/SWBFormsGettingStarted/uploads/1821275fdff9533787a3cd57aee4c9ce/image.png)
-![Figura 1]((uploads/1821275fdff9533787a3cd57aee4c9ce/image.png))
+![Fig. 1](https://rnca.mx/infotec/DAAP/swbforms/SWBFormsGettingStarted/-/wikis/uploads/1821275fdff9533787a3cd57aee4c9ce/image.png)
 Figura 1. Pantalla de bienvenida del instalador de Java JDK.
 
 Desde la pantalla que se muestra en la figura 1. se oprime el botón “Next” (Siguiente) y aceptando las configuraciones por defecto se obtiene finalmente una pantalla como se muestra en la figura 2, indicando que se a concluido satisfactoriamente la instalación de Java JDK. 
