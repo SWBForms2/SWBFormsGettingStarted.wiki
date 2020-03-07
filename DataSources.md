@@ -1,9 +1,6 @@
 DataSources
 
-Todos los DataSources hacen uso de, principalmente, las siguientes propiedades:
-
-![Figura 1. La Ficha Programación permite gestionar los DataSources que conforman cualquier aplicación desarrollada con SWBForms.](img/datasources1.png)
-
+En principio, todos los DataSources hacen uso de, principalmente, las siguientes propiedades:
 
 Propiedades:
 
@@ -16,10 +13,12 @@ Propiedades:
 
 A continuación, la Figura 2, muestra una representación del DataSource Person.
 
-![Figura 2. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person](img/datasources2.png)
+![Figura 1. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person](img/datasources2.png)
 
 
-Para crear un DataSource nuevo o editar uno ya existente:
+SWBForms facilita el manejo de DataSource, por medio de la interfaz DataSources, como se puede observar en la Figura 2. Para crear un DataSource nuevo o editar uno ya existente:
+
+![Figura 2. La Ficha Programación permite gestionar los DataSources que conforman cualquier aplicación desarrollada con SWBForms.](img/datasources1.png)
 
 1.	Abre la ficha Programación.
 Usa el mouse para llegar al botón </>  .
