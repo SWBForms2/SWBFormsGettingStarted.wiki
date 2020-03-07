@@ -1,1 +1,17 @@
-Validators
+Típicamente, antes de enviar un formulario, SWBForms valida de manera automática los valores del formulario de acuerdo a ciertas restricciones que obedecen a reglas de negocio. Estas restricciones se pueden especificar para cada elemento del formulario. Estas restricciones se conocen como Validators en SWBForms. La validación de estas restricciones, del lado del cliente, puede detectar muchos errores de entrada comunes antes de enviar los datos al servidor, mejorando la capacidad de respuesta de la aplicación y simplificando la programación del lado del servidor. 
+
+Existen dos manera de realizar la validación de restricciones en un formulario, el primero es cuando un campo validado pierde el foco por acción del usuario y el segundo cuando el usuario intenta enviar los datos del formulario. En cada uno de los casos, SWBForms valida automáticamente los valores del formulario y:
+• Envía el formulario
+• Aparecen mensajes de error en cualquier elemento cuyos valores causaron errores de validación.
+
+La etiqueta eng.validator permite definir restricciones en los valores y el formato de los valores que un usuario puede introducir en un campo. Por ejemplo, en la Figura 1, se muestra un script del uso de la etiqueta eng.validators que se aplica para restringir lo valores posibles de un campo de correo electrónico y define un mensaje de error si el usuario no cumple con las reglas de formación de una dirección de correo electrónico. Para indicar los valores y el formato de un campo se hace uso de expresiones regulares.
+
+![Figura 1. Ejemplo de uso de la etiqueta eng.validators.](img/validator1.png)
+
+Una vez definido un Validator (Validador), este puede ser utilizado en la definición de cualquier campo que tenga la misma restricción, como se muestra en la Figura 2, en donde se utiliza este mismo validador creado, con la instrucción de la figura 73, al campo email de la clase Clientes.
+
+![Figura 2. Utilización del Validator en la definición de una clase en SWBForms.](img/validator2.png)
+
+La validación más común de un campo de entrada del formulario es garantizar que un campo requerido no esté vacío cuando se envía el formulario. En tal caso, no hace falta usar un Validator, puede especificarse que es requerido utilizando la propiedad required.
+
+required: true|false		Indica si el campo debe contener un valor no vacío o no.
