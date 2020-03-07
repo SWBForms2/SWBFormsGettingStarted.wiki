@@ -1,4 +1,4 @@
-DataSources
+Los DataSources constituyen las estructuras de datos del dominio del problema.
 
 En principio, todos los DataSources hacen uso de, principalmente, las siguientes propiedades:
 
