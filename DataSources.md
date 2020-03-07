@@ -11,7 +11,7 @@ Propiedades:
 •	type. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. La Sección 3.4 del Manual SWBForms incluye una lista completa de tipos de datos disponibles
 
 
-A continuación, la Figura 2, muestra una representación del DataSource Person.
+A continuación, la Figura 1, muestra una representación del código JavaScript del DataSource Person.
 
 ![Figura 1. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person](img/datasources2.png)
 
