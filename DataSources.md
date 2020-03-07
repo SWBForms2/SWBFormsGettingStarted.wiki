@@ -3,7 +3,7 @@ Los DataSources constituyen las estructuras de datos del dominio del problema.
 Todos los DataSources hacen uso de, principalmente, las siguientes propiedades:
 
 ![Figura 1. La Ficha Programación permite gestionar los DataSources que conforman cualquier aplicación desarrollada con SWBForms.](img/datasources1.png)
-
+_Figura 1. La Ficha Programación permite gestionar los DataSources que conforman cualquier aplicación desarrollada con SWBForms._
 
 Propiedades:
 
