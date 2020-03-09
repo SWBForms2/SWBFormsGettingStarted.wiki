@@ -15,3 +15,5 @@ Una vez definido un Validator (Validador), este puede ser utilizado en la defini
 La validación más común de un campo de entrada del formulario es garantizar que un campo requerido no esté vacío cuando se envía el formulario. En tal caso, no hace falta usar un Validator, puede especificarse que es requerido utilizando la propiedad required.
 
 required: true|false		Indica si el campo debe contener un valor no vacío o no.
+
+Server Validators
