@@ -9,4 +9,4 @@ conflictos de licenciamiento. [https://www.oracle.com/technetwork/es/java/javase
 
 Este software deberá estar instalado y configurado para el funcionamiento de SWBForms.
 
-También es importante conocer el puerto configurado Tomcat, regularmente es el 8080.
+También es importante conocer los puertos configurados de trabajo. Para Tomcat, regularmente es el 8080 y para MongoDB es 27017.
