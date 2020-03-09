@@ -1,1 +1,3 @@
-Ejecución de SWBForms
+SWBForms es la plataforma de la suite SemanticWebBuilder para desarrollo ágil, basada en Java y Javascript que permite construir aplicaciones de negocio responsivas en muy corto tiempo con gran fortaleza de seguridad y desempeño. Con SWBForms es posible crear en minutos listas tabulares con funcionalidades complejas como agregar, editar y eliminar registros en línea; paginación automática además de filtrado, ordenación, intercambio de columnas, etc; crear formularios completos, agregarles validaciones de manera muy sencilla y rápida.
+
+Con SWBForms se puede desarrollar aplicaciones Web mediante Javascrip y JSP. Para ejemplificar el potencial para el desarrollo de aplicaciones de SWBForms en el transcurso de este manual se explica el desarrollo de una aplicación demo diseñada para el manejo de inventarios.
