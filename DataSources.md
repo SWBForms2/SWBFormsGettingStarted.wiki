@@ -35,6 +35,7 @@ La Figura 3, muestra cómo se ve esta pantalla.
 
 
 Crear un DataSource nuevo
+
 Vamos a explicar los campos que debemos capturar para crear un nuevo DataSource.
 
 •	Identificador nos permite asignarle un nombre al DataSource a nivel de Sistema, es decir, la manera en que identificará en la estructura de clases estáticas. Es importante evitar el uso de acentos, tildes y espacios en blanco. También es conveniente mencionar que SWBForms recomienda mantener los mismos valores para los campos Identificador y Nombre de Colección, eso no implica que Nombre de Colección no pueda cambiar de valor.
