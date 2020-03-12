@@ -85,21 +85,28 @@ Ahora la pantalla del DataSource Departamento, muestra tres pestañas más, apar
 
 La siguiente pestaña, Propiedades, nos permite definir las propiedades del DataSource junto con todos sus atributos. Recordemos que, en el paso anterior, asignamos nombreProducto como Campo de Despliegue, ahora es momento de definir esta propiedad. La descripción de cada campo nos ayudará a entenderlos. Si aún siguen sin entenderse, puede consultar el Manual de SWBForms. 
 
+![Figura 8. Gestionar las propiedades de DataSource](img/ds7.png)
+
+Hacemos clic en el botón + ,vease la Figura 8, para agregar una nueva propiedad. Cuando terminemos de agregar los atributos principales, damos Enter para guardar los cambios. Esta pantalla no incluye un botón Guardar, en lugar de eso para persistir los cambios realizados, simplemente damos Enter y SWBForms guarda automáticamente todos los cambios realizados.
+
 Propiedades:
 
 •	Identificador. El nombre con que se identifica el atributo dentro del DataSource.
 
 •	Título. El título que será visible al usuario final, por lo general se expresa en lenguaje que permita al usuario final reconocerlo como un dato de su operación.
 
-•	Tipo. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. La Sección 3.4 del Manual SWBForms incluye una lista completa de tipos de datos disponibles.
+•	Tipo. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. El tipo de dato determina el tipo de campo que se desplegará en el formulario.
 
 •	Longitud. Tamaño máximo de los valores de la propiedad
 
+•	Descripción. Una breve descripción del propósito de la propiedad.
+
+•	Ejempmlo. Un caso de ejemplo para ilustrar los posibles valores de la propiedad.
+
 •	Requerido. Especifica si esta propiedad (campo) es obligatorio en un formulario.
 
-•	Orden. Especifica el orden en el que se desplegará la propiedad (campo) en un formulario.
+•	Orden. Especifica el lugar en el que se desplegará la propiedad (campo) en un formulario.
 
-Hacemos clic en el botón   para agregar una nueva propiedad. Cuando terminemos de agregar los atributos principales, damos Enter para guardar los cambios. Esta pantalla no incluye un botón Guardar, en lugar de eso para persistir los cambios realizados, simplemente damos Enter y SWBForms guarda automáticamente todos los cambios realizados.
 
 ![Figura 8. Definición de la propiedad nombreProducto.](img/datasources9.png)
 
