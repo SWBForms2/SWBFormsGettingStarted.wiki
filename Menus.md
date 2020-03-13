@@ -37,66 +37,63 @@ A continuación, mostramos cómo quedaría definido el elemento de menú Departa
 Vamos a explicar los campos que debemos capturar para crear un nuevo DataSource.
 
 ![Figura 2. Crear nuevo elemento de menu. Parte 1.](img/menu2.png)
-![Figura 3. Crear nuevo elemento de menu. Parte 2.](img/menu3.png)
 
-Identificador. El nombre con que se identifica el atributo dentro del DataSource.
+Identificador. El nombre con que se identifica el atributo dentro del DataSource, por esta razón, debemos evitar usar signos ortográficos y espacios.
 
-Nombre. Título con que se muestra el recurso para Producto.
+Nombre. Título con que se muestra el recurso para gestionar los registros del DataSource subyacente.
 
 Padre. Elemento padre de este elemento del Menú.
 
-Sub Nombre. Subtítulo del recurso para Producto.
+Sub Nombre. Subtítulo que aparecerá a continuación del nombre, en el área de trabajo.
 
-Orden. Posición del elemento Menú dentro de la jerarquía Padre.
+Orden. Posición que ocupará dentro del Menú principal relativo al Padre.
 
-Extra URLParams. Parámetros adicionales enviados al recurso para Producto.
+Extra URLParams. Parámetros adicionales enviados al recurso que gestiona el DataSource de este elemento de menú.
 
 Tipo. Tipo de elemento de menú.
 
-Clase del ícono. Define la clase CSS del ícono que queremos que aparezca a la izquierda. Debe ser una clase de font awesome.
+Clase del ícono. Define la clase CSS del ícono que queremos que aparezca a la izquierda de la opción de menú. Debe ser una clase de font awesome.
 
 Roles de Acceso. Roles de usuario que tienen permiso de ver el listado tabular que despliega este tipo de menú. De lo contrario, se verá vacío.
 
-Script de Acceso.
+Script de Acceso. Código que se ejecuta al iniciar el recurso que gestiona el DataSource de este elemento de menú.
 
-Estatus.
+Estatus. Estado de este elemento de menú. La opción Activa, es la opción típica para una opción de menú. La opción Inactiva provoca que este elemento de menú, no esté disponible. La opción Oculta es muy interesante, porque permite que aparezca el recurso que gestiona el DataSource de este elemento de menú pero se accede desde otra posición distinta al Menú principal.
 
-ScriptEngine.
+ScriptEngine. Archivo JS en el que se encuentra definido el DataSource.
 
-Data Source. DataSource de referencia del elemento de menú. En este caso concreto, Producto.
+DataSource. DataSource de referencia de este elemento de menú.
 
-Características del Grid.
+Características del Grid. Permite agregar nuevos registros o editar los existentes del DataSource subyacente.
 
-Propiedades del Grid. Define las propiedades del DataSource visibles en el Grid.
+Propiedades del Grid. Define las propiedades del DataSource visibles en el listado tabular (grid).
 
-Propiedades Extendidas del Grid.
+Propiedades Extendidas del Grid. Permite definir atributos extras para las propiedades visibles en el Grid. Estos atributos comprenden vista y comportamiento.
 
 JScript Adicional al Grid.
 
 Propiedades de la Forma. Define las propiedades del DataSource visibles en el formulario.
 
-Propiedades Extendidas de la Forma. Atributos extendidos para mejorar la vista de las propiedades del formulario. Estos atributos comprenden vista y comportamiento.
+Propiedades Extendidas de la Forma. Permite definir atributos extras para mejorar la vista de las propiedades del formulario o agregar comportamientos específicos.
 
 JScript Adicionales a la Forma. Corportamiento adicional del formulario.
-Ruta Archivo de Caja de Contexto
-Caja de Ayuda.
+
+Ruta Archivo de Caja de Contexto. 
+
+Caja de Ayuda. Texto de ayuda.
+
 Roles de Creación. Asigna el o los roles que tendrán permiso de crear nuevas instancias del DataSource
 
 Roles de Edición. Asigna el o los roles que tendrán permiso de editar las instancias del DataSource.
 
 Roles de Eliminación. Asigna el o los roles que tendrán permiso de eliminar instancias del DataSource.
 
-
 Comportamiento adicional del Grid.Atributos extendidos para mejorar la vista de las propiedades anteriores.
-
-
-
-
-
-
-
-
 
 Una vez terminada la definición del elemento de menú, hacemos clic en el botón Guardar. Para verificar los cambios recientemente realizados, será necesario refrescar, para lo cual podemos recargar la página con el mouse o pulsar la tecla F5.
 
-![Figura 4. Menú Productos listo!](img/menu4.png)
+![Figura 3. Menú Departamentos!](img/menu5.png)
+
+![Figura 4. Gris que lista los registros del DataSource subyacente!](img/menu6.png)
+
+![Figura 5. Formulario para crear y modificar los registros del DataSource subyacente!](img/menu7.png)
