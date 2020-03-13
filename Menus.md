@@ -92,7 +92,7 @@ Comportamiento adicional del Grid.Atributos extendidos para mejorar la vista de 
 
 Una vez terminada la definición del elemento de menú, hacemos clic en el botón Guardar. Para verificar los cambios recientemente realizados, será necesario refrescar, para lo cual podemos recargar la página con el mouse o pulsar la tecla F5.
 
-![Figura 3. Menú Departamentos!](img/menu5.png)
+![Figura 3. Menú Departamentos!](img/menu1.png)
 
 ![Figura 4. Gris que lista los registros del DataSource subyacente!](img/menu6.png)
 
