@@ -101,16 +101,16 @@ Propiedades:
 
 •	Descripción. Una breve descripción del propósito de la propiedad.
 
-•	Ejempmlo. Un caso de ejemplo para ilustrar los posibles valores de la propiedad.
+•	Ejemplo. Un caso de ejemplo para ilustrar los posibles valores de la propiedad.
 
 •	Requerido. Especifica si esta propiedad (campo) es obligatorio en un formulario.
 
 •	Orden. Especifica el lugar en el que se desplegará la propiedad (campo) en un formulario.
 
 
-![Figura 8. Definición de la propiedad nombreProducto.](img/datasources9.png)
+![Figura 9. Definición de la propiedad nombreProducto.](img/ds8.png)
 
 Una vez ingresado el Orden, damos Enter y automáticamente, se guardan los cambios.
 
-![Figura 9. No existe un botón guardar, una vez registrada una propiedad, SWBForms los registra automáticamente.](img/datasources10.png)
+![Figura 10. No existe un botón guardar, una vez registrada una propiedad, SWBForms los registra automáticamente.](img/ds9.png)
 
