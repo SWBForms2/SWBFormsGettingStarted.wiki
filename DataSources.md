@@ -114,3 +114,14 @@ Una vez ingresado el Orden, damos Enter y automáticamente, se guardan los cambi
 
 ![Figura 10. No existe un botón guardar, una vez registrada una propiedad, SWBForms los registra automáticamente.](img/ds9.png)
 
+La pestaña Índices, nos permite definir índices de base de datos. Para el caso particular de MongoDB, los índices son “estructuras de datos especiales que almacenan una pequeña porción de los datos de la colección de tal forma que sea fácil de recorrer. El índice almacena el valor de un campo específico o de un conjunto de campos, ordenados por el valor de dichos campos. El orden de cada una de las entradas del índice permite realizar consultas de igualdad o rango de manera eficiente. Es así como la documentación de MongoDB define los índices. MongoDB genera los índices en forma de Árboles-B balanceados. Esto incrementa la velocidad a la hora de buscar y devolver resultados ya ordenados.
+
+![Figura 11. Administración de índices para el DataSource.](img/ds10.png)
+
+La pestaña Datos, presenta la vista de los datos del DataSource, almacenados en la base de datos. Permite crear nuevos registros, modificar o eliminar los existentes.
+
+![Figura 12. Datos del DataSource.](img/ds11.png)
+
+La pestaña Importar, presenta una interfaz de usuario para importar datos al DataSource.
+
+![Figura 13. Importar registros.](img/ds12.png)
