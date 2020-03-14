@@ -81,66 +81,47 @@ En SWBForms se usan los siguientes tipos de datos que se indican mediante la eti
 Modificadores de datos
 
 SWBForms proporciona los siguientes modificadores para los campos dentro de un formulario a nivel de formato y configuración.  
-●	header
-●	rowSpacer
-●	length : Define la longitud                                                            
-●	required
-●	defaultValue
-●	defaultDynamicValue
-●	emptyCellValue
-●	multiple                          
-●	multipleAppearance     [ picklist | grid]
-●	disabled
-●	canEdit     	
-●	readOnly
-●	useTextField
-●	prompt		funciona como un tooltip
-●	mask
-●	hint
-●	showHint
-●	showHintInField  	[true|false]
-●	editorType      [spinner (SpinnerItem)| TextItem ], defaultValue,min,max
-●	writeStackedIcons	[true|false]
-●	format
-●	titleOrientation   top | left
-●	startRow             true| false  Iniciar nuevo renglón
-●	endRow
-●	numCols           Distribución de campos en un formulario  valores posibles 4,6
-●	colSpan
-●	width
-●	autoComplete
-●	depentSelect
-●	isUnique
-●	title
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+•	header
+•	rowSpacer
+•	length : Define la longitud                                                 
+•	required
+•	defaultValue
+•	defaultDynamicValue
+•	emptyCellValue
+•	multiple                          
+•	multipleAppearance     [ picklist | grid]
+•	disabled
+•	canEdit     	
+•	readOnly
+•	useTextField
+•	prompt		funciona como un tooltip
+•	mask
+•	hint
+•	showHint
+•	showHintInField  	[true|false]
+•	editorType      [spinner (SpinnerItem)| TextItem ], defaultValue,min,max
+•	writeStackedIcons	[true|false]
+•	format
+•	titleOrientation   top | left
+•	startRow             true| false  Iniciar nuevo renglón
+•	endRow
+•	numCols           Distribución de campos en un formulario  valores posibles 4,6
+•	colSpan
+•	width
+•	autoComplete
+•	depentSelect
+•	isUnique
+•	title
 
 Atributos extendidos de DataSources
 
 El cuadro de diálogo de Atributos Extendidos nos permite gestionar de entre una amplia lista de atributos extendidos.
 
-![Figura 1. Definición de atributos extendidos para la propiedad nombreProducto.](img/dataprop100.png)
+![Figura 1. Definición de atributos extendidos para la propiedad nombreProducto.](img/dataprop22.png)
 
 Los atributos extendidos menos comprendidos son stype y dataSource. A continuación, revisaremos para qué sirven estos atributos extendidos.
 
-Estos atributos se empelan para referenciar instancias de otro DataSource desde el DataSource que estamos definiendo. El resultado final es que SWBForms construye una lista desplegable para 
+Estos atributos se emplean para referenciar instancias de otro DataSource desde el DataSource que estamos definiendo. El resultado final es que SWBForms construye una lista desplegable para 
 
 ![Figura 2. Definición de dos atributos extendidos, stype y dataSource.](img/dataprop200.png)
 
