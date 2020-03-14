@@ -1,32 +1,25 @@
-En este capítulo, se explicarán las capacidades para el desarrollo de formularios de SWBForms mediante la explicación del desarrollo de una aplicación Web de una tienda de venta de productos de conveniencia (como una tienda OXXO). En la figura 1, se muestra  la pantalla principal de este sistema que servirá de base para mostrar todas las capacidades que SWBForms tiene para el desarrollo de aplicaciones Web.
+Para la implementación de formularios en SWBForms, es importante aprovechar todas las ventajas disponibles en SWBForms. Los formularios se definen en base al DataSource subyacente. A nivel de programación se trabaja con clases de objetos y, a nivel de almacenamiento se trabaja  con datos. La transformación entre objetos y datos se realiza mediante una capa especial de SWBForms conocida como datamanager.
+Entonces, el primer paso para la creación de un formulario mediante SWBForms es la creación del DataSource. La creación de una clase para el almacenamiento de datos se realiza en SWBForms mediante la instrucción eng.dataSources.Todas las definiciones de las fuentes de datos se almacenan en SWBForms en un archivo especial llamado datasources.js. 
 
-![Figura 1. Pantalla principal del sistema de venta de productos de una tienda de conveniencia (aplicación web ejemplo desarrollado en este manual)](img/dataprop1.png)
-
-Un elemento clave para el desarrollo de aplicaciones es la creación de formularios que permitan al usuario introducir información al sistema. 
-
-![Figura 2. Formulario para alta de un producto dentro del sistema de ventas de productos por internet de una tienda de conveniencia.](img/dataprop2.png)
-
-Para el desarrollo de formularios mediante SWBForms se debe primero entender que en esta plataforma de desarrollo hay una estrecha relación entre el diseño de un formulario y los datos que procesa por dicho formulario, dichos datos se almacenan en fuentes de datos (datasources). Es así como el primer paso para la creación de un formulario mediante SWBForms es la creación de las fuentes de datos. Una fuente de datos es un  almacén de datos asociados lógicamente. A nivel de lógica de programación una fuente de datos es una clase de objetos por lo que a  lo largo de este manual usaremos indistintamente el término clase o fuente de datos. A nivel de programación se trabaja con clases para el almacenamiento de información en SWBForms y a nivel de almacenamiento se trabaja  con datos la transformación entre objetos y datos se realiza mediante una capa especial de SWBForms conocida como datamanager. La creación de una clase para el almacenamiento de datos se realiza en SWBForms mediante la instrucción eng.dataSources.Todas las definiciones de las fuentes de datos se almacenan en SWBForms en un archivo especial llamado datasources.js. Por ejemplo en la aplicación modelo que se explica a lo largo de este manual se requiere almacenar la información de los usuarios del sistema de venta de productos de conveniencia, por lo que es necesario crear una clase para dicha información. La figura 39 muestra la definición de la clase Person que se usa para almacenar la información de los usuarios del sistema.
-
-![Figura 3. Ejemplo de la definición de la clase Person en SWBForms](img/dataprop3.png)
+![Figura 1. Ejemplo de la definición de la clase Person en SWBForms](img/dataprop3.png)
 
 Una vez creada una fuente de datos es posible crear un formulario que procese dichos datos. Los formularios en SWBForms se crean como archivos .jsp con una estructura de código mínima como se muestra en el ejemplo de la figura 40. Una aplicación SWBForms se compone fundamentales de archivos .jsp y archivos javascript. 
 
-![Figura 4. Estructura mínima de un documento JSP para la creación de formularios mediante SWBForms.](img/dataprop4.png)
+![Figura 2. Estructura mínima de un documento JSP para la creación de formularios mediante SWBForms.](img/dataprop4.png)
 
 Para comenzar a crear un formulario mediante SWBForms se debe de incluir las siguientes líneas de código dentro de la etiqueta <head> de un archivo JSP, ver la Figura 5.
 
-![Figura 5. Etiquetas iniciales para la creación de un formulario en SWBForms.](img/dataprop5.png)
+![Figura 3. Etiquetas iniciales para la creación de un formulario en SWBForms.](img/dataprop5.png)
 
 Las etiquetas de la figura 41 indican por un lado los scripts de referencia para el uso de SWBForms y la ubicación del archivo de definición de las fuente de datos dentro de la estructura de la aplicación que se está desarrollando. En este ejemplo el archivo de configuración de las fuentes de datos (datasources.js) se encuentra en la dirección /work/jsp/datasources.js. 
 
-Adicionalmente dentro de la etiqueta <body> del documento JSP se adicionan las siguientes líneas de de código, ver la Figura 6: 
+Adicionalmente dentro de la etiqueta body del documento JSP se adicionan las siguientes líneas de de código, vease la Figura 4. 
 
-![Figura 6. Definición del objetos de control para el manejo de usuarios y fuentes de datos.  ](img/dataprop6.png)
+![Figura 4. Definición del objetos de control para el manejo de usuarios y fuentes de datos.  ](img/dataprop6.png)
 
-Las líneas de código de la figura 42 permiten definir el objeto user para el manejo de las sesiones de usuario, el objeto engine para el manejo de las fuentes de datos y la clase específica que se utilizara en el formulario (clase: Product). 
+Las líneas de código de la figura 4 permiten definir el objeto user para el manejo de las sesiones de usuario, el objeto engine para el manejo de las fuentes de datos y la clase específica que se utilizara en el formulario (clase: Product). 
 
-Para ejemplificar cómo se crea un formulario para una fuente de datos, consideremos la creación de un formulario para la alta y edición de los productos que vende una tienda de conveniencia. Para crear este formulario y en general cualquier formulario en SWBForms se hace uso de la etiqueta eng.createForm  dentro de la definición de un script dentro de la etiqueta <body> en el documento JSP como se muestra en la Figura 7.
+Para ejemplificar cómo se crea un formulario para una fuente de datos, consideremos la creación de un formulario para la alta y edición de los productos que vende una tienda de conveniencia. Para crear este formulario y en general cualquier formulario en SWBForms se hace uso de la etiqueta eng.createForm  dentro de la definición de un script dentro de la etiqueta body en el documento JSP como se muestra en la Figura 7.
 
 ![Figura 7. Ejemplo de uso de la instrucción eng.createForm para la creación de un formulario en SWBForms.](img/dataprop7.png)
 
@@ -55,9 +48,9 @@ En las figuras 11 y 12 se puede apreciar la integración del código previamente
 
 stype
 
-Comoi se puede observar en las figuras 9, 11 y 12, podemos observar el uso de la etiqueta stype la cual tiene varias funciones dentro de SWBForms.  La primera de ellas es permitir que se visualicen múltiples formularios dentro de una pantalla mediante pestañas (las pestañas o tabs en inglés son elementos visuales que permiten intercambiar entre múltiples formularios en una misma página, ver figura 49),
+Como se puede observar en las figuras 9, 11 y 12, podemos observar el uso de la etiqueta stype la cual tiene varias funciones dentro de SWBForms. La primera de ellas es permitir que se visualicen múltiples formularios dentro de una pantalla mediante pestañas (las pestañas son elementos visuales que permiten intercambiar entre múltiples formularios en una misma página, ver figura 49),
 
-![Figura 13. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo.](img/dataprop13.png)
+![Figura 13. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo.](img/dataprop123.png)
 
 Para desarrollar una pantalla como la que se muestra en la figura 49 que corresponde a la pantalla de alta y modificación de un producto de una tienda de conveniencia se hace uso de una instrucción stype como se indica en la Figura 14. 
 
@@ -71,19 +64,19 @@ Otro de los usos de la etiqueta stype es permitir que una fuente de datos propor
 
 En el código de la Figura 16, el dataSource ProductPrice tiene únicamente un campo llamado list que es alimentado con la información del dataSource ProductPriceList y visualizado en forma de tabla en la Figura 17. Observese que, únicamente se están mostrando los campos Lista de precio y valor ya que en el código de la Figura 12, se indica que únicamente se visualicen dichos campos y no todos mediante la etiqueta fields.
 
-Tipos de datos
+Tipos de datos primitivos
 
 En SWBForms se usan los siguientes tipos de datos que se indican mediante la etiqueta  type como se puede observar por ejemplo el código de la figura 51. 
  
-●	int
-●	string
-●	float
-●	boolean
-●	text
-●	date
-●	select
-●	double
-●	long
+•	int
+•	string
+•	float
+•	boolean
+•	text
+•	date
+•	select
+•	double
+•	long
 
 Modificadores de datos
 
