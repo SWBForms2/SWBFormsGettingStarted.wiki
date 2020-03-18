@@ -4,9 +4,9 @@ Para instalar SWBForms en un ambiente local Windows, siga los siguientes pasos:
 2. Expandir SWBForms-1.0-SNAPSHOT.war en el sistema de archivos local
 3. Crear un archivo de texto y nombrarlo ROOT.xml
 4. ROOT.xml debe contener únicamente la siguiente información:
-<Context path="" docBase="C:\MiUbicacion\SWBForms-1.0-SNAPSHOT"/>
+ &lt;Context path="" docBase="C:\MiUbicacion\SWBForms-1.0-SNAPSHOT"/&gt;
 5. Este archivo ROOT.xml debe copiarse en el siguiente directorio del servidor de aplicaciones
-Tomcat: ApacheTomcat_8/conf/Catalina/localhost/
+Tomcat: ApacheTomcat_8/conf/Catalina/localhost/ 
 6. Iniciar Tomcat
 7. Crear una cuenta para acceder al ambiente de programación. Escribir
 http://localhost:8080/utils/createAdminUser.jsp en la barra de direcciones del navegador
