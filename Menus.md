@@ -12,7 +12,7 @@ Las opciones del Menú principal, están íntimamente relacionados con los DataS
 
 Existen varios tipos de opciones para configurar cada elemento del menú:
 
-•	Head. Define el elemento del menú como un ancla para una estructura compleja de elementos de menú
+•	Head. Define el elemento del menú como un ancla para una estructura compleja de elementos de menú.
 •	Group Menu. Nos permite crear un nuevo grupo para organizar convenientemente la jerarquía de opciones.
 •	URL Content. Nos re direcciona a un recurso abandonando la pantalla inicial. Este recurso puede ser, por ejemplo, una JSP interna o una página web externa.
 •	Ajax Content. Define un recurso como una pestaña del elemento de menú padre. A su vez, el elemento padre debe ser de tipo SC Grid Detail o SC Form. Siendo el tipo SC Grid Detail el más popular por su simplicidad.
@@ -22,7 +22,7 @@ Existen varios tipos de opciones para configurar cada elemento del menú:
 •	SC Fulltext Search Detail. Define una lista tabular cuyo DataSource asociado se encuentra indexado en al menos una propiedad. En principio no muestra ningún registro, hasta que se escribe un texto para filtrar los registros que cumplen con ese valor.
 •	SC Search Detail. Define una lista tabular cuyo DataSource asociado no necesariamente, se encuentra indexado. En principio no muestra ningún registro, hasta que se filtran los registros que cumplen con las condiciones indicadas en el formulario de filtrado.
 •	SC Form. Define un formulario con el DataSource especificado.
-•	Process Tray
+•	Process Tray. Permite definir un punto de acceso para gestionar una máquina de estados implementada a través de un proceso de negocio. En el apartado Process Manager > Proceses, revisaremos cómo implementar procesos de negocio.
 
 Supongamos que deseamos agregar el catálogo de Departamentos al menú Catálogos del Menú principal. Veamos a continuación, cómo se ve este menú:
 
