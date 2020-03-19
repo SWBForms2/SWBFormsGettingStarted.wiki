@@ -45,3 +45,5 @@
 * [Import Data](/SWBForms2/SWBFormsGettingStarted/wiki/Import-Data)
 * [JDBC Importer](/SWBForms2/SWBFormsGettingStarted/wiki/JDBC-Importer)
 * [Index Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Index-Manager)
+
+**Ejercicio**
