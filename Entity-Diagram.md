@@ -2,6 +2,8 @@ El propósito de un Entity Diagram (Diagrama de Entidad) es describir las clases
 
 Un Entity Diagram, también conocido como Modelo Entidad Relación o Diagrama Entidad Relación, es un tipo de diagrama de flujo que ilustra cómo los DataSources, tales como personas o conceptos, se relacionan entre sí dentro de un sistema implementado en SWBForms.
 
+![Diagrama de Entidad.](img/ed4.png)
+
 Los Entity Diagram nos pueden ayudar a diseñar o depurar los sistemas de información implementados en SWBForms. Los Entity Diagram se generan de manera automática, empleando símbolos UML, tales como rectángulos y líneas de conexión para representar la interconexión de entidades, relaciones y sus propiedades. Reflejando la estructura gramatical y emplean entidades como sustantivos y relaciones como verbos.
 
 ![Diagrama de Entidad de la Aplicación Solicitud de Autos.](img/ed1.png)
