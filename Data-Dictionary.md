@@ -2,6 +2,8 @@ Un diccionario de datos es un conjunto de definiciones  que contiene las caracte
 
 En el diccionario de datos se encuentra la lista de todos los elementos que forman parte del flujo de datos de todo el sistema implementado en SWBForms. Los elementos más importantes son flujos de datos, Store (almacén de datos) y procesos. El diccionario de datos guarda los detalles y descripción de todos estos elementos.
 
+Store o Data Store, es el almacén de datos que compone el punto de partida para el modelo de datos y es el enlace principal entre el modelo de procesos de negocio y el modelo de datos.
+
 Si los analistas desean conocer cuántos caracteres abarca un determinado dato o qué propiedad emplea para mostrarse en la aplicación, o dónde se utiliza, encontrarán las respuestas en el diccionario de datos generado de manera automática y de forma apropiada por SWBForms. La Figura 1, muestra el Data Dictionary de nuestra aplicación.
 
 ![Data Dictionary de la Aplicación Solicitud de Autos.](img/dd1.png)
