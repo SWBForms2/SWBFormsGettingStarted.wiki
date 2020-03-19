@@ -47,3 +47,5 @@
 * [Index Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Index-Manager)
 
 **Ejercicio**
+
+* [Descripción de la actividad de evaluación](/SWBForms2/SWBFormsGettingStarted/wiki/ejercicio)
