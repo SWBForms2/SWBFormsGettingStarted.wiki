@@ -7,7 +7,7 @@ JDBC Importer nos permite conectarnos a una base de datos relacional por medio d
 
 De esta manera, SWBForms mapea cada una de las tablas con un nuevo DataSource específico creado al instante listo para almacenar los datos, en caso de haber marcado la casilla Datos.
 
-En el caso de que alguna tabla seleccionada, vease la Figura 2, está relacionada con una o varias tablas, por medio de una referencias foraneas, que tal vez no estén seleccionadas también, SWBForms automáticamente las identifica e importa también para conservar la integridad referencial.
+En el caso de que alguna tabla seleccionada, vease la Figura 2, está relacionada con una o varias tablas, por medio de referencias foraneas, que tal vez no estén seleccionadas también, SWBForms automáticamente las identifica e importa para conservar la integridad referencial.
 
 ![Figura 2. Esquema de la base de datos relacional](img/utils5.png)
 
