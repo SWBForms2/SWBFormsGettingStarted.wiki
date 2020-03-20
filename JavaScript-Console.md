@@ -1,4 +1,4 @@
-SWBForms cuenta con una manera para que ejecutar comandos JavaScript que se envían a una consola con fines de depuración.
+SWBForms cuenta con una manera para ejecutar comandos JavaScript que se envían a una consola con fines de depuración.
 
 ![Figura 1. JavaScript Console](img/jsc1.png)
 
