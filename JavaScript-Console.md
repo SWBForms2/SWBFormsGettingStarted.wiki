@@ -1,4 +1,8 @@
-Aquí están los comandos de consola que los programadores pueden encontrar de utilidad para tenerlos a la mano durante su tiempo de codificación.
+SWBForms cuenta con una manera para que ejecutar comandos JavaScript que se envían a una consola con fines de depuración.
+
+![Figura 1. JavaScript Console](img/jsc1.png)
+
+Aquí están los comandos de consola que los programadores pueden encontrar de mayor utilidad, para tenerlos a la mano durante su tiempo de codificación y depuración.
 
 •	JSON.stringify(eng)
 •	seng
@@ -7,8 +11,6 @@ Aquí están los comandos de consola que los programadores pueden encontrar de u
 •	seng.getDataSource("DataSourceName").fetch().response.data.size()
 •	seng.getDataSource("DataSourceName").fetch().response.data[0]
 •	seng.getDataSource("DataSourceName").fetch().response.data[0].propertyName
-
-![Figura 1. JavaScript Console](img/jsc1.png)
 
 Por ejemplo, para nuestro caso, ejecuté el siguiente comando:
 
