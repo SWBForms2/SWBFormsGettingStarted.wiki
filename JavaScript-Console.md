@@ -4,17 +4,17 @@ SWBForms cuenta con una manera para ejecutar comandos JavaScript que se envían 
 
 Aquí están los comandos de consola que los programadores pueden encontrar de mayor utilidad, para tenerlos a la mano durante su tiempo de codificación y depuración.
 
-•	JSON.stringify(eng)
-•	seng
-•	seng.getDataSource("DataSourceName").fetch()
-•	seng.getDataSource("DataSourceName").fetch().response.data
-•	seng.getDataSource("DataSourceName").fetch().response.data.size()
-•	seng.getDataSource("DataSourceName").fetch().response.data[0]
-•	seng.getDataSource("DataSourceName").fetch().response.data[0].propertyName
+* JSON.stringify(eng)
+* seng
+* seng.getDataSource("DataSourceName").fetch()
+* seng.getDataSource("DataSourceName").fetch().response.data
+* seng.getDataSource("DataSourceName").fetch().response.data.size()
+* seng.getDataSource("DataSourceName").fetch().response.data[0]
+* seng.getDataSource("DataSourceName").fetch().response.data[0].propertyName
 
 Por ejemplo, para nuestro caso, ejecuté el siguiente comando:
 
-seng.getDataSource("Marcas").fetch().response.data
+* seng.getDataSource("Marcas").fetch().response.data
 
 El resultado, es el siguiente. También lo mostramos en la Figura 2.
 
