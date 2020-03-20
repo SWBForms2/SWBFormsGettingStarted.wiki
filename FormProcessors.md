@@ -8,3 +8,30 @@ Los FormProcessors intervienen en dos tiempos muy específicos para realizar la 
 * **Change**. Cada vez que se modifica un campo del formulario.
 
 ![Figura 2. FormProcessor del DataSource Departamento](img/formp1.png)
+
+* **request.data.propertyName**. Permite establecer valores iniciales a cualquier propiedad que aparezca en el formulario. Ejemplo:
+
+	request.data.nombre = "Departamento de Recursos Humanos";
+
+* **request.data._hints**. Permite mostrar indicaciones que se muestran a un lado de los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Ejemplo:
+
+	request.data._hints = {"nombre":"Ver las directivas de nombrado"};
+
+* **request.data._errors**. Permite mostrar mensajes de error en los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Si lo definimos en un FormProcessor de inicio, al momento de cargarse el formulario, aparecerán los mensajes de error en esos campos. Ejemplo:
+
+	request.data._errors = {
+								"nombre":"Nombre de departamento incorrecto", 
+								"clave":"La clave de departamento debe ser alfanumérica"
+							};
+
+* **request.data._enabled**. Permite activa o desactivar los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Ejemplo:
+
+	request.data._enabled = {"nombre":false};  // Desactiva el campo nombre
+
+* **request.data._visible**. Permite mostrar/ocultar los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Ejemplo:
+
+	request.data._visible = {"nombre":false};  // Oculta el campo nombre
+
+* **request.data._msg**. Permite mostrar mensajes generales, es decir, no están asociados directamente a ningún campo en el formulario. Ejemplo:
+
+	request.data._msg = "Hola mundo";
