@@ -1,0 +1,1 @@
+SWBForms cuenta con la flexibilidad de editar los archivos que componen el sistema, así como los archivos que componen la aplicación.
