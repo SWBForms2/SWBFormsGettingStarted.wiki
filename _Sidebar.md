@@ -46,6 +46,10 @@
 * [JDBC Importer](/SWBForms2/SWBFormsGettingStarted/wiki/JDBC-Importer)
 * [Index Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Index-Manager)
 
+**Documentos del servidor**
+
+* [Archivos de sistema](/SWBForms2/SWBFormsGettingStarted/wiki/Files)         
+
 **Ejercicio**
 
 * [Actividad de evaluación](/SWBForms2/SWBFormsGettingStarted/wiki/ejercicio)
