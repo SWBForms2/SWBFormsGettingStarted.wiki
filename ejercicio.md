@@ -1,3 +1,1 @@
-Ejercicio de evaluación
-
-Como actividad de evaluación sobre el curso de SWBForms, se le pide al estudiante realizar una aplicación web sobre una tiende de conveniencia.
+Como actividad de evaluación sobre el curso de Programación en SWBForms, se le pide al estudiante realizar una aplicación web sobre una tienda de conveniencia.
