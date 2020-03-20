@@ -2,7 +2,7 @@ SWBForms cuenta con una manera para ejecutar comandos JavaScript que se envían 
 
 ![Figura 1. JavaScript Console](img/jsc1.png)
 
-Aquí están los comandos de consola que los programadores pueden encontrar de mayor utilidad, para tenerlos a la mano durante su tiempo de codificación y depuración.
+Aquí están los comandos de consola que los programadores pueden encontrar de mayor utilidad, para tenerlos a la mano durante su tiempo de codificación y depuración:
 
 * JSON.stringify(eng)
 * seng
