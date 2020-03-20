@@ -19,10 +19,10 @@ Los FormProcessors intervienen en dos tiempos muy específicos para realizar la 
 
 * **request.data._errors**. Permite mostrar mensajes de error en los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Si lo definimos en un FormProcessor de inicio, al momento de cargarse el formulario, aparecerán los mensajes de error en esos campos. Ejemplo:
 
-	`request.data._errors = {`
-					`"nombre":"Nombre de departamento incorrecto", `
-					`"clave":"La clave de departamento debe ser alfanumérica"`
-				`};`
+	`request.data._errors = {
+					"nombre":"Nombre de departamento incorrecto", 
+					"clave":"La clave de departamento debe ser alfanumérica"
+				};`
 
 * **request.data._enabled**. Permite activa o desactivar los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Ejemplo:
 
