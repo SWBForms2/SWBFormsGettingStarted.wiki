@@ -18,16 +18,48 @@ En SWBForms, los flujos de datos de entrada se definen a través de formularios 
 
 ![Figura 3. Proceso Solicitud de auto.](img/process3.png)
 
-Process Manager, solicita un DataSource como flujo de datos de entrada, de lo contrario es imposible producir una salida sin entrada.
+Process Manager, solicita un DataSource para generar el flujo de datos de entrada en base a el, de lo contrario es imposible producir una salida sin entrada.
 
 Una vez creado el proceso, SWBForms muestra tres pestañas adicionales a la pestaña Información, Estados, Transiciones y Diagrama, como se puede apreciar en la Figura 3.
 
 Definición de Estados
 
-La pestaña Estados
+La pestaña Estados nos permite definir los estados de la máquina de estados que compone el proceso de negocio.
+
+Un estado simple es aquél sin subestructura. No tener subestructura significa que el estado
+no está dividido en regiones y que no hay subestados.
 
 
 
 Definición de Transiciones
 
 La pestaña Transiciones
+
+Cada estado define una acción o actividad, es por esta razón que se conocen como estados de accion o estados de actividad. Cuando se completa la acción o la actividad de un estado, el flujo de control pasa inmediatamente al siguiente estado. Este flujo se especifica con transiciones que muestran el camino de un estado al siguiente. En SWBForms, las transiciones se definen como una línea dirigida, como se muestra en la Figura 4.
+
+![Figura 4. Transiciones.](img/process5.png)
+
+Una transición tiene un estado origen, un evento de transición, un guardián, un efecto y
+un estado destino. Antes de salir del estado origen, ocurre la actividad de salida. Cuando
+ocurre el disparo de la transición, se puede realizar una prueba con una condición guardián
+para determinar si se toma la transición. Una transición tomada da como resultado
+un efecto. Por último, se ejecuta la actividad de entrada del objetivo.
+
+![Figura 5. Transición terminal.](img/process8.png)
+
+Si finalizan las actividades en un estado, entonces el resultado se conoce como
+transición de terminación. Este es el caso para la transción Entregar Auto, su estado destino es Entregado y no existe ninguna transición que lo tenga como estado origen. La Figura 6, ilustra este hecho. Algo análogo ocurre con las transiciones iniciales, no poseen estado origen.
+
+![Figura 6. Transición terminal.](img/process10.png)
+
+Como se ilustra en el Figura 6, para agregar una nueva transición, hacemos clic en el botón + . Algo parece es necesario para agregar una nueva acción a una transición existente. Es importante diferenciar cuando queremos crear una acción de una transición.
+
+![Figura 6. Agregar una nueva acción.](img/process9.png)
+
+Diagrama de estados
+
+La pestañan Diagrama muestra el diagrama de estados del proceso de negocio. Los Statechart también conocidos como Diagramas de Estado o Diagramas de Transición de Estado, muestran el comportamiento dinámico del proceso de negocio. El uso más efectivo de los Diagramas de Estado es definir los estados de un proceso. Las transiciones de estado de una alarma pueden ser críticas para comprender el comportamiento general del proceso de negocio.
+
+![Figura 8. Diagrama de Estados del Proceso de negocio Solicitud de Auto.](img/process6.png)
+
+Las líneas dirigidas que representan las transiciones se rotula con el nombre de la transición. , evento opcional de disparo y el efecto.
