@@ -3,7 +3,7 @@ JDBC Importer nos permite conectarnos a una base de datos relacional por medio d
 * La definición esquemática de las tablas seleccionadas
 * Los datos de cada tabla
 
-![JDBC-Importer](img/utils3.png)
+![Figura 1. JDBC-Importer](img/utils3.png)
 
 De esta manera, SWBForms mapea cada una de las tablas con un nuevo DataSource específico creado al instante listo para almacenar los datos, en caso de haber marcado la casilla Datos.
 
