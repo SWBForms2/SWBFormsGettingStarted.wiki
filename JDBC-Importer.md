@@ -1,7 +1,7 @@
 JDBC Importer nos permite conectarnos a una base de datos relacional por medio de JDBC para importar:
 
-•	La definición esquemática de las tablas seleccionadas
-•	Los datos de cada tabla
+* La definición esquemática de las tablas seleccionadas
+* Los datos de cada tabla
 
 ![JDBC-Importer](img/utils3.png)
 
