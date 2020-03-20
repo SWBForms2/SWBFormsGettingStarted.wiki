@@ -1,9 +1,18 @@
-JDBC Importer
+JDBC Importer nos permite conectarnos a una base de datos relacional por medio de JDBC para importar:
 
-
+•	La definición esquemática de las tablas seleccionadas
+•	Los datos de cada tabla
 
 ![JDBC-Importer](img/utils3.png)
 
+De esta manera, SWBForms mapea cada una de las tablas con un nuevo DataSource específico creado al instante listo para almacenar los datos, en caso de haber marcado la casilla Datos.
 
+Cuando una tabla está relacionada con otras tablas, por medio de una referencias foraneas, SWBForms automáticamente las identifica e importa también para conservar la integridad referencial.
 
 ![JDBC-Importer](img/utils5.png)
+
+Adicionalmente, SWBForms respeta los primary keys definidos originalmente, conservando sus nombres y valores y sus restricciones o constraints. Cabe señalar que, SWBForms maneja internamente un identificador que funciona como primary key, denominado _id.
+
+Es decir, SWBForms traspasa las referencias primarias en los primary keys de la base de datos relacional, a los primary keys en los nuevos DataSources, conservando las referencias relacionales con las otras tablas, de manera análoga.
+
+Por otro lado, para conservar 

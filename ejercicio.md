@@ -2,9 +2,13 @@ Como actividad de evaluación sobre el curso de Programación en SWBForms, se le
 
 Implementar en SWBForms un sistema de información para gestionar los recursos de una tienda de conveniencia, como una aplicación web.
 
-La tienda oferta una mezcla de productos de abarrotes, botanas, conservas, perecederos, confitería, bebidas, limpieza del hogar, farmacia, perfumería e higiene personal, en donde sus clientes son personas fisicas residentes en el entorno próximo y con menor frecuencia, personas que visitan la zona. En cuanto a las bebidas, ofrece un surtido de agua embotellada, refrescos, bebidas energéticas, tés, incluso vinos, licores y cervezas.
+La tienda oferta una variedad de productos de abarrotes, botanas, conservas, perecederos, confitería, bebidas, limpieza del hogar, farmacia, perfumería e higiene personal, en donde sus clientes son personas fisicas residentes en el entorno próximo y con menor frecuencia, personas que visitan la zona. En cuanto a las bebidas, ofrece un surtido de agua embotellada, refrescos, bebidas energéticas, tés, incluso vinos, licores y cervezas. La tienda cuenta con una bodega para el almacenamiento de todos estos productos.
 
 La tienda cuenta con una estructura organizativa de un lider de tienda y dos encargados de turno. El líder trabajar bajo el esquema de empleado, es decir, no es dueño o socio. Los encargados de turno son los responsables de coordinar y mantener control del  equipo  de  tienda  durante  su  turno,  verifican  que  se  cumplan  los  procesos tal como están establecidos, son responsables de cuidar la merma y supervisar los stocks en retail. El lider, por su parte, es responsable del control de inventarios, contabilidad.
+
+Los proveedores hacen la entrega de mercancía y un encargado de turno es responsable de verificar la mercancia contra la factura que el proveedor entregue.
+
+El lider de tienda  es responsable de la  marcación  de  la  mercancía  de  acuerdo  a  la  política  interna  de  la tienda en cuanto a la codificación e identificación de sus productos. Podrá rechazar mercancia y será devuelta al proveedor y descontada de la factura recibida.
 
 El proceso de prestación del servicio será, en su conjunto, muy sencillo, ya que no se llevará a cabo la transformación de ningún producto en el establecimiento. La parte  más  compleja  será,  por  tanto,  la  gestión  del  stock e inventarios.
 
@@ -13,6 +17,26 @@ El sistema deberá controlar dos terminales de punto de venta (POS, Point of sal
 El sistema contará con un lector de código de barras el cual nos elimina cualquier tipo de error humano de digitación y como si fuera poco este dispositivo será el que se encargará del descargue o levantamiento de la mercancía en el inventario general y lo suma a la lista de faltantes que será la información que salga lista para realizar próximo pedidos.
 
 En resumen, las terminales punto de venta estarán integradas al sistema, mientras que los demás dispositivos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 El lider deberá cargar los layouts de la mercancía recibda, estos layout deberán contener toda la información sobre la mercancía surtida, precio venta, cantidadnuevos inventarios surtidos.
 
