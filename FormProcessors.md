@@ -4,7 +4,7 @@ Los FormProcessors facilitan la validación de un formularios, permitiendo imple
 
 Los FormProcessors intervienen en dos tiempos muy específicos para realizar la validación:
 
-* Init. Al inicio, cuando se carga el formulario en el cliente.
-* Change. Cada vez que se modifica un campo del formulario.
+* **Init**. Al inicio, cuando se carga el formulario en el cliente.
+* **Change**. Cada vez que se modifica un campo del formulario.
 
 ![Figura 2. FormProcessor del DataSource Departamento](img/formp1.png)
