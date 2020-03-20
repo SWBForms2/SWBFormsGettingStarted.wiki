@@ -12,7 +12,7 @@
 
 * [Primeros pasos](/SWBForms2/SWBFormsGettingStarted/wiki/Primeros-pasos)
          
-***[Funcionalidades](/SWBForms2/SWBFormsGettingStarted/wiki/Funcionalidades)***
+**Funcionalidades**
 
 **[Menus](/SWBForms2/SWBFormsGettingStarted/wiki/Menus)**
 
