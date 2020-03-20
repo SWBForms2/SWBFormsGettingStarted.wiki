@@ -4,8 +4,8 @@ GlobalScript te permite definir funciones en un ámbito global, consecuentemente
 
 Todos los GlobalScripts tienen una propiedad llamada ScrriptEngine, la cual representa el contexto de ejecución, típicamente este es datasources.js. Los DataExtractors también tienen el contexto ScriptEngine, en cambio, DataProcessor y DataService, no. 
 
-![Figura 2. GlobalScript](img/gscript2.png)
+![Figura 2. GlobalScript](img/gscript3.png)
 
 GlobalScript permite definir objetos JSON y funciones JavaScript.
 
-![Figura 3. GlobalScript](img/gscript3.png)
+![Figura 3. GlobalScript](img/gscript2.png)
