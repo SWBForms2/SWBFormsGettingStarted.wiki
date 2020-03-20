@@ -4,15 +4,15 @@ SWBForms cuenta con la flexibilidad de poder editar los archivos de sistema, tan
 
 Los archivos de sistema están comprendidos en las carpetas
 
-•	Admin
-•		ds
-•		jsp
-•	API
-•	WEB-INF
+* Admin
+* ds
+* jsp
+* API
+* WEB-INF
 
 Los archivos de aplicación, se encuentrán en
 
-•	Work
+* Work
 
 Por supuesto que no existe una delimitación rigurosa en esta clasificación, existen algulnos archivos de aplicación que se encontrarán en algunas carpetas de sistema.
 
