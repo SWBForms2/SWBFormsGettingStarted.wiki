@@ -28,7 +28,7 @@ Supongamos que deseamos agregar el catálogo de Departamentos al menú Catálogo
 
 ![Figura 1. Queremos agregar el elemento de menú Productos bajo Catálogos.](img/menu1.png)
 
-Menú SC Grid Detail
+### Menú SC Grid Detail
 
 El tipo de Menú SC Grid Detail, es uno de los más utilizados por su funcionalidad. Resulta muy conveniente cuando deseamos mostrar una lista inicial de registros de algún DataSource y acceder al detalle de uno de ellos, en particular. Esto representa una operación Drill Down.
 
@@ -40,55 +40,55 @@ Vamos a explicar los campos que debemos capturar para crear un nuevo DataSource.
 
 Identificador. El nombre con que se identifica el atributo dentro del DataSource, por esta razón, debemos evitar usar signos ortográficos y espacios.
 
-Nombre. Título con que se muestra el recurso para gestionar los registros del DataSource subyacente.
+**Nombre**. Título con que se muestra el recurso para gestionar los registros del DataSource subyacente.
 
-Padre. Elemento padre de este elemento del Menú.
+**Padre**. Elemento padre de este elemento del Menú.
 
-Sub Nombre. Subtítulo que aparecerá a continuación del nombre, en el área de trabajo.
+**Sub Nombre**. Subtítulo que aparecerá a continuación del nombre, en el área de trabajo.
 
-Orden. Posición que ocupará dentro del Menú principal relativo al Padre.
+**Orden**. Posición que ocupará dentro del Menú principal relativo al Padre.
 
-Extra URLParams. Parámetros adicionales enviados al recurso que gestiona el DataSource de este elemento de menú.
+**Extra URLParams**. Parámetros adicionales enviados al recurso que gestiona el DataSource de este elemento de menú.
 
-Tipo. Tipo de elemento de menú.
+**Tipo**. Tipo de elemento de menú.
 
-Clase del ícono. Define la clase CSS del ícono que queremos que aparezca a la izquierda de la opción de menú. Debe ser una clase de font awesome.
+**Clase del ícono**. Define la clase CSS del ícono que queremos que aparezca a la izquierda de la opción de menú. Debe ser una clase de font awesome.
 
-Roles de Acceso. Roles de usuario que tienen permiso de ver el listado tabular que despliega este tipo de menú. De lo contrario, se verá vacío.
+**Roles de Acceso**. Roles de usuario que tienen permiso de ver el listado tabular que despliega este tipo de menú. De lo contrario, se verá vacío.
 
-Script de Acceso. Código que se ejecuta al iniciar el recurso que gestiona el DataSource de este elemento de menú.
+**Script de Acceso**. Código que se ejecuta al iniciar el recurso que gestiona el DataSource de este elemento de menú.
 
-Estatus. Estado de este elemento de menú. La opción Activa, es la opción típica para una opción de menú. La opción Inactiva provoca que este elemento de menú, no esté disponible. La opción Oculta es muy interesante, porque permite que aparezca el recurso que gestiona el DataSource de este elemento de menú pero se accede desde otra posición distinta al Menú principal.
+**Estatus**. Estado de este elemento de menú. La opción Activa, es la opción típica para una opción de menú. La opción Inactiva provoca que este elemento de menú, no esté disponible. La opción Oculta es muy interesante, porque permite que aparezca el recurso que gestiona el DataSource de este elemento de menú pero se accede desde otra posición distinta al Menú principal.
 
-ScriptEngine. Archivo JS en el que se encuentra definido el DataSource.
+**ScriptEngine**. Archivo JS en el que se encuentra definido el DataSource.
 
-DataSource. DataSource de referencia de este elemento de menú.
+**DataSource**. DataSource de referencia de este elemento de menú.
 
-Características del Grid. Permite agregar nuevos registros o editar los existentes del DataSource subyacente.
+**Características del Grid**. Permite agregar nuevos registros o editar los existentes del DataSource subyacente.
 
-Propiedades del Grid. Define las propiedades del DataSource visibles en el listado tabular (grid).
+**Propiedades del Grid**. Define las propiedades del DataSource visibles en el listado tabular (grid).
 
-Propiedades Extendidas del Grid. Permite definir atributos extras para las propiedades visibles en el Grid. Estos atributos comprenden vista y comportamiento.
+**Propiedades Extendidas del Grid**. Permite definir atributos extras para las propiedades visibles en el Grid. Estos atributos comprenden vista y comportamiento.
 
-JScript Adicional al Grid.
+**JScript Adicional al Grid**. Aquí podemos agregar commportamiento exta que se ejecutará al cargarse el Grid.
 
-Propiedades de la Forma. Define las propiedades del DataSource visibles en el formulario.
+**Propiedades de la Forma**. Define las propiedades del DataSource visibles en el formulario.
 
-Propiedades Extendidas de la Forma. Permite definir atributos extras para mejorar la vista de las propiedades del formulario o agregar comportamientos específicos.
+**Propiedades Extendidas de la Forma**. Permite definir atributos extras para mejorar la vista de las propiedades del formulario o agregar comportamientos específicos.
 
-JScript Adicionales a la Forma. Corportamiento adicional del formulario.
+**JScript Adicionales a la Forma**. Corportamiento adicional del formulario.
 
-Ruta Archivo de Caja de Contexto. 
+**Ruta Archivo de Caja de Contexto**. Path relativo a un archivo jsp.
 
-Caja de Ayuda. Texto de ayuda.
+**Caja de Ayuda**. Texto de ayuda, se despliega en un recuadro color azul.
 
-Roles de Creación. Asigna el o los roles que tendrán permiso de crear nuevas instancias del DataSource
+**Roles de Creación**. Asigna el o los roles que tendrán permiso de crear nuevas instancias del DataSource
 
-Roles de Edición. Asigna el o los roles que tendrán permiso de editar las instancias del DataSource.
+**Roles de Edición**. Asigna el o los roles que tendrán permiso de editar las instancias del DataSource.
 
-Roles de Eliminación. Asigna el o los roles que tendrán permiso de eliminar instancias del DataSource.
+**Roles de Eliminación**. Asigna el o los roles que tendrán permiso de eliminar instancias del DataSource.
 
-Comportamiento adicional del Grid.Atributos extendidos para mejorar la vista de las propiedades anteriores.
+**Comportamiento adicional del Grid**. Atributos extendidos para mejorar la vista de las propiedades anteriores.
 
 Una vez terminada la definición del elemento de menú, hacemos clic en el botón Guardar. Para verificar los cambios recientemente realizados, será necesario refrescar, para lo cual podemos recargar la página con el mouse o pulsar la tecla F5.
 
