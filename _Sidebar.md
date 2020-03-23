@@ -29,7 +29,7 @@
 * [DataExtractors](/SWBForms2/SWBFormsGettingStarted/wiki/DataExtractors) 
 * [FormProcessors](/SWBForms2/SWBFormsGettingStarted/wiki/FormProcessors)
 
-**[Process Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Process-Manager)**
+**Process Manager**
 
 * [Proceses](/SWBForms2/SWBFormsGettingStarted/wiki/Proceses)
 
