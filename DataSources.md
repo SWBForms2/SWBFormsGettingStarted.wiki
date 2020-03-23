@@ -1,18 +1,17 @@
 Los DataSources constituyen las estructuras de datos del dominio del problema de las aplicaciones implementadas en SWBForms. En principio, todos los DataSources hacen uso de las siguientes propiedades:
 
-Propiedades:
+### Propiedades:
 
-•	name. El nombre del atributo permite identificarlo dentro del DataSource.
+* name. El nombre del atributo permite identificarlo dentro del DataSource.
 
-•	title. El título que será visible al usuario final, por lo general se expresa en lenguaje que permita al usuario final reconocerlo como un dato de su operación.
+* title. El título que será visible al usuario final, por lo general se expresa en lenguaje que permita al usuario final reconocerlo como un dato de su operación.
 
-•	type. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. La Sección 3.4 del Manual SWBForms incluye una lista completa de tipos de datos disponibles
+* type. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. La Sección 3.4 del Manual SWBForms incluye una lista completa de tipos de datos disponibles
 
 
 A continuación, la Figura 1, muestra una representación del código JavaScript del DataSource Person.
 
 ![Figura 1. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person](img/datasources2.png)
-
 
 SWBForms facilita el manejo de DataSources por medio de la interfaz DataSources, como se puede observar en la Figura 2. 
 
@@ -20,46 +19,46 @@ SWBForms facilita el manejo de DataSources por medio de la interfaz DataSources,
 
 Para crear un DataSource nuevo o editar uno ya existente, podemos seguir estos pasos:
 
-1.	Abre la Ficha Programación.
+1. Abre la Ficha Programación.
 Usa el mouse para llegar al botón </>  .
 
-2.	Abre la lista desplegable DataManager.
+2. Abre la lista desplegable DataManager.
 Da clic sobre el la lista desplegable DataManager.
 
-3.	Seleccionar la opción DataSources.
+3. Seleccionar la opción DataSources.
 Cuando hagas clic sobre esta opción, se abrirá la pantalla DataSources. 
 
 La Figura 3, muestra cómo se ve esta pantalla.
 
 ![Figura 3. Interfaz para gestionar, es decir, crear, modificar y eliminar DataSources](img/ds2.png)
 
-Crear un DataSource nuevo
+### Crear un DataSource nuevo
 
 Vamos a explicar los campos que debemos capturar para crear un nuevo DataSource.
 
-•	Identificador nos permite asignarle un nombre al DataSource a nivel de Sistema, es decir, la manera en que identificará en la estructura de clases estáticas. Es importante evitar el uso de acentos, tildes y espacios en blanco. También es conveniente mencionar que SWBForms recomienda mantener los mismos valores para los campos Identificador y Nombre de Colección, eso no implica que Nombre de Colección no pueda cambiar de valor.
+* **Identificador**, nos permite asignarle un nombre al DataSource a nivel de Sistema, es decir, la manera en que identificará en la estructura de clases estáticas. Es importante evitar el uso de acentos, tildes y espacios en blanco. También es conveniente mencionar que SWBForms recomienda mantener los mismos valores para los campos Identificador y Nombre de Colección, eso no implica que Nombre de Colección no pueda cambiar de valor.
 
 ![Figura 4. Crear un DataSource nuevo.](img/ds3.png)
 
-•	Descripción, en este campo podemos agregar un texto que facilite el entendimiento del propósito del DataSource.
+* **Descripción**, en este campo podemos agregar un texto que facilite el entendimiento del propósito del DataSource.
 
-•	Nombre de Colección, es el nombre a nivel de Base de datos del DataSource. Por lo cual es conveniente evitar el uso de acentos, tildes y espacios en blanco. SWBForms sugiere el mismo valor que el Identificador, por lo que se captura automáticamente, al momento de escribir el Identificador.
+* **Nombre de Colección**, es el nombre a nivel de Base de datos del DataSource. Por lo cual es conveniente evitar el uso de acentos, tildes y espacios en blanco. SWBForms sugiere el mismo valor que el Identificador, por lo que se captura automáticamente, al momento de escribir el Identificador.
 
-•	Nombre del Modelo y Data Store tienen valores predefinidos que sugerimos, enfáticamente, no modificar. Estos campos exponen que sus valores son variables globales de sistema para la base de datos y su conexión, respectivamente.
+* **Nombre del Modelo** y **Data Store**, tienen valores predefinidos que sugerimos, enfáticamente, no modificar. Estos campos exponen que sus valores son variables globales de sistema para la base de datos y su conexión, respectivamente.
 
-•	Campo de Despliegue, nos permite designar la propiedad que se mostrará por default cuando instanciamos un Producto en particular. Nuevamente recomendamos enfáticamente evitar el uso de acentos, tildes y espacios en blanco.
+* **Campo de Despliegue**, nos permite designar la propiedad que se mostrará por default cuando instanciamos un Producto en particular. Nuevamente recomendamos enfáticamente evitar el uso de acentos, tildes y espacios en blanco.
 
-•	Backend, si marcamos esta casilla, los datos del DataSource se persisten en base de datos, de lo contrario no estarán disponibles ni siquiera en la sesión.
+* **Backend**, si marcamos esta casilla, los datos del DataSource se persisten en base de datos, de lo contrario no estarán disponibles ni siquiera en la sesión.
 
-•	Frontend, si marcamos esta casilla, los datos del DataSource serán visibles a través del menú, de lo contrario, no.
+* **Frontend**, si marcamos esta casilla, los datos del DataSource serán visibles a través del menú, de lo contrario, no.
 
-•	Roles de Consulta, asignamos permisos a los roles que tendrán privilegio de ver los datos del DataSource a través del menú. Sino se asigna ningún role, entonces ningún usuario podrá ver ningún registro.
+* **Roles de Consulta**, asignamos permisos a los roles que tendrán privilegio de ver los datos del DataSource a través del menú. Sino se asigna ningún role, entonces ningún usuario podrá ver ningún registro.
 
-•	Roles de Creación, asignamos permisos a los roles que tendrán privilegio de agregar nuevos registros al DataSource. Sino se asigna ningún role, entonces ningún usuario podrá agregar nuevos registros.
+* **Roles de Creación**, asignamos permisos a los roles que tendrán privilegio de agregar nuevos registros al DataSource. Sino se asigna ningún role, entonces ningún usuario podrá agregar nuevos registros.
 
-•	Roles de Edición, asignamos permisos a los roles que tendrán privilegio de modificar registros del DataSource. Sino se asigna ningún role, entonces ningún usuario podrá modificar ningún registro.
+* **Roles de Edición**, asignamos permisos a los roles que tendrán privilegio de modificar registros del DataSource. Sino se asigna ningún role, entonces ningún usuario podrá modificar ningún registro.
 
-•	Roles de Eliminación, asignamos permisos a los roles que tendrán privilegio de agregar nuevos registros al DataSource. Sino se asigna ningún role, entonces ningún usuario podrá eliminar ningún registro.
+* **Roles de Eliminación**, asignamos permisos a los roles que tendrán privilegio de agregar nuevos registros al DataSource. Sino se asigna ningún role, entonces ningún usuario podrá eliminar ningún registro.
 
 ![](img/datasources5.png)
 
@@ -73,13 +72,13 @@ Para acceder al formulario para crear nuevos DataSources, seleccionamos el botó
 
 Ahora la pantalla del DataSource Departamento, muestra tres pestañas más, aparte de la pestaña Información. La Figura 7, muestra estas pestañas:
 
-•	Propiedades. Formulario para definir las propiedades y comportamientos del DataSource.
+* **Propiedades**. Formulario para definir las propiedades y comportamientos del DataSource.
 
-•	Índices. Permite gestionar índices al DataSource para mejorar el desempeño en base de datos
+* **Índices**. Permite gestionar índices al DataSource para mejorar el desempeño en base de datos
 
-•	Datos. Muestra un listado tabular de los datos almacenos del DataSource en base de datos. Además permite agregar nuevos, modificarlos y eliminar registros.
+* **Datos**. Muestra un listado tabular de los datos almacenos del DataSource en base de datos. Además permite agregar nuevos, modificarlos y eliminar registros.
 
-•	Importar. Nos provee una interfaz de usuario para cargar archivos CSV con el layout (estructura) de nuestro DataSource para cargar nuevos registros a la base de datos.
+* **Importar**. Nos provee una interfaz de usuario para cargar archivos CSV con el layout (estructura) de nuestro DataSource para cargar nuevos registros a la base de datos.
 
 ![Figura 7. La pestaña Propiedades nos permite definir las propiedades de un DataSource.](img/ds6.png)
 
@@ -91,22 +90,21 @@ Hacemos clic en el botón + ,vease la Figura 8, para agregar una nueva propiedad
 
 Propiedades:
 
-•	Identificador. El nombre con que se identifica el atributo dentro del DataSource.
+* **Identificador**. El nombre con que se identifica el atributo dentro del DataSource.
 
-•	Título. El título que será visible al usuario final, por lo general se expresa en lenguaje que permita al usuario final reconocerlo como un dato de su operación.
+* **Título**. El título que será visible al usuario final, por lo general se expresa en lenguaje que permita al usuario final reconocerlo como un dato de su operación.
 
-•	Tipo. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. El tipo de dato determina el tipo de campo que se desplegará en el formulario.
+* **Tipo**. Tipo de dato. Cada una de las propiedades de un DataSource debe incluir el atributo type. El tipo de dato determina el tipo de campo que se desplegará en el formulario.
 
-•	Longitud. Tamaño máximo de los valores de la propiedad
+* **Longitud**. Tamaño máximo de los valores de la propiedad
 
-•	Descripción. Una breve descripción del propósito de la propiedad.
+* **Descripción**. Una breve descripción del propósito de la propiedad.
 
-•	Ejemplo. Un caso de ejemplo para ilustrar los posibles valores de la propiedad.
+* **Ejemplo**. Un caso de ejemplo para ilustrar los posibles valores de la propiedad.
 
-•	Requerido. Especifica si esta propiedad (campo) es obligatorio en un formulario.
+* **Requerido**. Especifica si esta propiedad (campo) es obligatorio en un formulario.
 
-•	Orden. Especifica el lugar en el que se desplegará la propiedad (campo) en un formulario.
-
+* **Orden**. Especifica el lugar en el que se desplegará la propiedad (campo) en un formulario.
 
 ![Figura 9. Definición de la propiedad nombreProducto.](img/ds8.png)
 
