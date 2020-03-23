@@ -1,6 +1,6 @@
 Los DataSources constituyen las estructuras de datos del dominio del problema de las aplicaciones implementadas en SWBForms. En principio, todos los DataSources hacen uso de las siguientes propiedades:
 
-### Propiedades:
+Propiedades:
 
 * name. El nombre del atributo permite identificarlo dentro del DataSource.
 
@@ -25,7 +25,7 @@ Usa el mouse para llegar al botón </>  .
 2. Abre la lista desplegable DataManager.
 Da clic sobre el la lista desplegable DataManager.
 
-3. Seleccionar la opción DataSources.
+3. Selecciona la opción DataSources.
 Cuando hagas clic sobre esta opción, se abrirá la pantalla DataSources. 
 
 La Figura 3, muestra cómo se ve esta pantalla.
