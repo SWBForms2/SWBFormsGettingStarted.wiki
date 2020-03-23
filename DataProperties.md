@@ -79,7 +79,7 @@ SWBForms proporciona los siguientes modificadores para los campos dentro de un f
 
 * **header**
 * **rowSpacer**
-* **length **: Define la longitud                                                 
+* **length**. Define la longitud máxima que puede tener una propiedad de tipo string
 * **required**
 * **defaultValue**
 * **defaultDynamicValue
