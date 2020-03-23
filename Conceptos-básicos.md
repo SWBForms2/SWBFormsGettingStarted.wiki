@@ -30,7 +30,7 @@ Un DataSource representa un concepto o entidad, como los sustantivos en un domin
 
 Pongamos un ejemplo para ilustrar lo antes dicho, supongamos un DataSource llamado Producto. Cada vez que se crea un nuevo producto a partir del DataSource Producto estamos creando una instancia de ese DataSource. Un producto tiene nombre de producto, clave de producto, número de lote, costo, precio público, peso, tamaño, color, etc. Todos estos datos son las propiedades del producto y constituyen el estado de ese producto en particular.
 
-![Figura 3. DataObject.](img/basics2.png)
+![Figura 3. DataObject.](img/basics3.png)
 
 Base de Datos MongoDB
 
