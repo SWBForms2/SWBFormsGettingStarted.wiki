@@ -25,19 +25,6 @@ En resumen, las terminales punto de venta estarán integradas al sistema, mientr
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 El lider deberá cargar los layouts de la mercancía recibda, estos layout deberán contener toda la información sobre la mercancía surtida, precio venta, cantidadnuevos inventarios surtidos.
 
 El sistema contará con un reporte de Estado de Resultados, como se muestra en la siguiente figura.
