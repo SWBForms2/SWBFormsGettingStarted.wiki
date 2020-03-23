@@ -4,4 +4,4 @@ SWBForms es la plataforma de la suite SemanticWebBuilder para desarrollo ágil, 
 
 Aquí vamos a explicar cómo desarrollar aplicaciones Web mediante SWBForms, un conjunto de herramientas de desarrollo que facilita la creación de aplicaciones Web creada por INFOTEC (Centro de Investigación de Investigación e Innovación en Tecnologías de la Información y Comunicación). 
 
-Con SWBForms se puede desarrollar aplicaciones Web mediante Java, Javascrip y JavaServerPages.
+Con SWBForms se puede desarrollar aplicaciones Web mediante Java, Javascript y JavaServerPages.
