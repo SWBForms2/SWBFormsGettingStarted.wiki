@@ -1,3 +1,13 @@
+Las cuatro partes principales de un modelo funcional son:
+
+* **Proceso**: los procesos implican los métodos de los objetos que deben implementarse.
+
+* **Actores**: los actores son los objetos en el modelo de objetos.
+
+* **Almacenes de datos**: son objetos en el modelo de objeto o atributos de objetos. 
+
+* **Flujos de datos**: los flujos de datos hacia o desde los actores representan operaciones en o por objetos. Los flujos de datos hacia o desde los almacenes de datos representan consultas o actualizaciones.
+
 En Functional Model Diagram se describen los modelos funcionales de los procesos de negocio y la interacción del sistema de información con su entorno. En el desarrollo de sistemas orientados a objetos, se utilizan dos tipos de modelos para describir la funcionalidad de un sistema de información: casos de uso y diagramas de actividad. SWBForms emplea casos de uso para identificar los procesos de negocio de un sistema de información. Figura 1.
 
 ![Identificación de procesos de negocio con casos de uso.](img/fd1.png)
