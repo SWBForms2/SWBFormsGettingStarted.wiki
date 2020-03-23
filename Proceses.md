@@ -63,3 +63,16 @@ La pestañan Diagrama muestra el diagrama de estados del proceso de negocio. Los
 ![Figura 8. Diagrama de Estados del Proceso de negocio Solicitud de Auto.](img/process6.png)
 
 Las líneas dirigidas que representan las transiciones se rotula con el nombre de la transición. , evento opcional de disparo y el efecto.
+
+### Restricciones y Condiciones
+
+Al diseñar o mapear procesos con símbolos, por ejemplo BPMN, existen algunos que tienen un significado importante que abordaremos en esta sección, los símbolos de toma de decisiones, almacenamiento en base de datos, etc.
+
+Como ya mencionamos, las transiciones desde un estado al siguiente se denotan por líneas con flechas. Una transición puede tener un disparador, una guarda y un efecto.
+
+Típicamente, en SWBForms los disparadores son un eventos, un cambio en alguna condición, o el paso del tiempo; en SWBForms implementamos los disparadores por medio de DataProcessor.
+
+Las guardas son condiciones que deben ser verdaderas para que el disparador cause la transición; en SWBForms podemos implementar las guardas por medio de FormProcessors.
+
+Los efectos son acciones que se invocarán directamente como resultado de la transición, sombre la instancia misma del DataSource.
+
