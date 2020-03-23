@@ -22,14 +22,16 @@ Process Manager, solicita un DataSource para generar el flujo de datos de entrad
 
 Una vez creado el proceso, SWBForms muestra tres pestañas adicionales a la pestaña Información, Estados, Transiciones y Diagrama, como se puede apreciar en la Figura 3.
 
+## Definición de Estados y Transiciones
+
+Todos los procesos tienen un estado en un instante dado; el estado es el resultado de acciones previas realizadas por el proceso mismo. Un estado es una condición durante la vida de un proceso en la cual satisface alguna condición, realiza alguna acción, o espera un evento. El estado de un proceso puede ser caracterizado por el valor de uno o más de las propiedades del DataSource subyacente. Mirando el estado de un proceso podemos conocer cual es su situación. Es decir, estar en un estado depende de la existencia de un enlace a otro estado.
+
 ### Definición de Estados
 
 La pestaña Estados nos permite definir los estados de la máquina de estados que compone el proceso de negocio.
 
 Un estado simple es aquél sin subestructura. No tener subestructura significa que el estado
 no está dividido en regiones y que no hay subestados.
-
-## Definición de Transiciones
 
 ### La pestaña Transiciones
 
