@@ -18,7 +18,7 @@ Esta área muestra la funcionalidad de la aplicación accedida mediante las opci
 
 La Ficha de Programación
 
-Para acceder a la fica Programación debes contar con el role Programador (Programmer). SWBForms, despliega la ficha Programación, haciendo clic en el botón   que se encuentra en la parte superior derecha de la pantalla. Contiene elementos como: Menús, DataManager, Documentación y Archivos. Para cerrar la ficha Programación y volver al área de trabajo hacemos clic nuevamente en el ícono anterior.
+Para acceder a la fica Programación debes contar con el role Programador (Programmer). SWBForms, despliega la ficha Programación, haciendo clic en el botón </> que se encuentra en la parte superior derecha de la pantalla. Contiene elementos como: Menús, DataManager, Documentación y Archivos. Para cerrar la ficha Programación y volver al área de trabajo hacemos clic nuevamente en el ícono anterior.
 
 Iniciar una nueva aplicación
 
