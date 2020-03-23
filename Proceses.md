@@ -76,3 +76,4 @@ Las guardas son condiciones que deben ser verdaderas para que el disparador caus
 
 Los efectos son acciones que se invocarán directamente como resultado de la transición, sombre la instancia misma del DataSource.
 
+La implementación específica de cada uno de esto artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos.
