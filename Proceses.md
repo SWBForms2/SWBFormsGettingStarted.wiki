@@ -22,18 +22,16 @@ Process Manager, solicita un DataSource para generar el flujo de datos de entrad
 
 Una vez creado el proceso, SWBForms muestra tres pestañas adicionales a la pestaña Información, Estados, Transiciones y Diagrama, como se puede apreciar en la Figura 3.
 
-Definición de Estados
+### Definición de Estados
 
 La pestaña Estados nos permite definir los estados de la máquina de estados que compone el proceso de negocio.
 
 Un estado simple es aquél sin subestructura. No tener subestructura significa que el estado
 no está dividido en regiones y que no hay subestados.
 
+## Definición de Transiciones
 
-
-Definición de Transiciones
-
-La pestaña Transiciones
+### La pestaña Transiciones
 
 Cada estado define una acción o actividad, es por esta razón que se conocen como estados de accion o estados de actividad. Cuando se completa la acción o la actividad de un estado, el flujo de control pasa inmediatamente al siguiente estado. Este flujo se especifica con transiciones que muestran el camino de un estado al siguiente. En SWBForms, las transiciones se definen como una línea dirigida, como se muestra en la Figura 4.
 
@@ -56,7 +54,7 @@ Como se ilustra en el Figura 6, para agregar una nueva transición, hacemos clic
 
 ![Figura 6. Agregar una nueva acción.](img/process9.png)
 
-Diagrama de estados
+### Diagrama de estados
 
 La pestañan Diagrama muestra el diagrama de estados del proceso de negocio. Los Statechart también conocidos como Diagramas de Estado o Diagramas de Transición de Estado, muestran el comportamiento dinámico del proceso de negocio. El uso más efectivo de los Diagramas de Estado es definir los estados de un proceso. Las transiciones de estado de una alarma pueden ser críticas para comprender el comportamiento general del proceso de negocio.
 
