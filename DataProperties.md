@@ -20,7 +20,7 @@ Para ejemplificar cómo se crean los formularios asociados a DataSources, consid
 
 Como se puede observar en la Figura 4, la instrucción eng.createForm termina en la última instrucción donde se define el dataSource asociado al formulario, en este ejemplo, Departamento. 
 
-Etiqueta fields
+### Etiqueta fields
 
 En la Figura 3, se puede observar adicionalmente la operación de la etiqueta fields que define qué campos serán visibles dentro de un formulario de los definidos en la fuente de datos asociada al formulario.
 
@@ -30,7 +30,7 @@ Si la etiqueta fields es omitida, el formulario tendrá como campos todos los da
 
 ![Figura 9. Definición de la fuente de datos Product.](img/dataprop9.png)
 
-Etiqueta links
+### Etiqueta links
 
 La etiqueta links permite asociar diversas fuentes de datos en un mismo formulario, de esta forma por ejemplo con el código de la figura 46 es posible vincular las fuentes de datos Product, OptionalProductData y ProductPrice. Con esta vinculación se puede manejar en distintas fuentes de datos información relacionada como la información de un producto, obteniéndose con esto una mayor flexibilidad en el desarrollo de aplicaciones Web.
 
@@ -41,7 +41,7 @@ En las figuras 11 y 12 se puede apreciar la integración del código previamente
 ![Figura 11. Código completo para la creación del formulario de alta y edición de productos de la tienda de conveniencia, parte 1. ](img/dataprop11.png)
 ![Figura 12. Código completo para la creación del formulario de alta y edición de productos de la tienda de conveniencia, parte 2. ](img/dataprop12.png)
 
-stype
+### stype
 
 Como se puede observar en las figuras 9, 11 y 12, podemos observar el uso de la etiqueta stype la cual tiene varias funciones dentro de SWBForms. La primera de ellas es permitir que se visualicen múltiples formularios dentro de una pantalla mediante pestañas (las pestañas son elementos visuales que permiten intercambiar entre múltiples formularios en una misma página, ver figura 49),
 
@@ -59,56 +59,57 @@ Otro de los usos de la etiqueta stype es permitir que una fuente de datos propor
 
 En el código de la Figura 16, el dataSource ProductPrice tiene únicamente un campo llamado list que es alimentado con la información del dataSource ProductPriceList y visualizado en forma de tabla en la Figura 17. Observese que, únicamente se están mostrando los campos Lista de precio y valor ya que en el código de la Figura 12, se indica que únicamente se visualicen dichos campos y no todos mediante la etiqueta fields.
 
-Tipos de datos primitivos
+### Tipos de datos primitivos
 
 En SWBForms se usan los siguientes tipos de datos que se indican mediante la etiqueta  type como se puede observar por ejemplo el código de la figura 51. 
  
-•	int
-•	string
-•	float
-•	boolean
-•	text
-•	date
-•	select
-•	double
-•	long
+* **int**
+* **string**
+* **float**
+* **boolean**
+* **text**
+* **date**
+* **select**
+* **double**
+* **long**
 
-Modificadores de datos
+### Modificadores de datos
 
-SWBForms proporciona los siguientes modificadores para los campos dentro de un formulario a nivel de formato y configuración.  
-•	header
-•	rowSpacer
-•	length : Define la longitud                                                 
-•	required
-•	defaultValue
-•	defaultDynamicValue
-•	emptyCellValue
-•	multiple                          
-•	multipleAppearance     [ picklist | grid]
-•	disabled
-•	canEdit     	
-•	readOnly
-•	useTextField
-•	prompt		funciona como un tooltip
-•	mask
-•	hint
-•	showHint
-•	showHintInField  	[true|false]
-•	editorType      [spinner (SpinnerItem)| TextItem ], defaultValue,min,max
-•	writeStackedIcons	[true|false]
-•	format
-•	titleOrientation   top | left
-•	startRow             true| false  Iniciar nuevo renglón
-•	endRow
-•	numCols           Distribución de campos en un formulario  valores posibles 4,6
-•	colSpan
-•	width
-•	autoComplete
-•	depentSelect
-•	isUnique
-•	title
+SWBForms proporciona los siguientes modificadores para los campos dentro de un formulario a nivel de formato y configuración:
 
-Atributos extendidos de DataSources
+* **header**
+* **rowSpacer**
+* **length **: Define la longitud                                                 
+* **required**
+* **defaultValue**
+* **defaultDynamicValue
+* **emptyCellValue**
+* **multiple**
+* **multipleAppearance**. [ _picklist _| _grid_]
+* **disabled**
+* **canEdit**
+* **readOnly**
+* **useTextField**
+* **prompt**. Funciona como un tooltip
+* **mask**
+* **hint**
+* **showHint**
+* **showHintInField**. [_true_|_false_]
+* **editorType**. [_spinner_ (SpinnerItem)| _TextItem_ ], defaultValue,min,max
+* **writeStackedIcons**. [_true_|_false_]
+* **format**
+* **titleOrientation**. [_top _| _left_]
+* **startRow**. Iniciar nuevo renglón [_true_| _false_]  
+* **endRow**
+* **numCols**. Distribución de campos en un formulario  valores posibles 4,6
+* **colSpan**
+* **width**
+* **autoComplete**
+* **depentSelect**
+* **isUnique**
+* **title**
+
+### Atributos extendidos de DataSources
 
 El cuadro de diálogo de Atributos Extendidos nos permite gestionar de entre una amplia lista de atributos extendidos.
 
