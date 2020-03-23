@@ -16,7 +16,7 @@
 
 **[Menus](/SWBForms2/SWBFormsGettingStarted/wiki/Menus)**
 
-**[Data Manager](/SWBForms2/SWBFormsGettingStarted/wiki/Data-Manager)**
+**[Data Manager]**
 
 * [DataSources](/SWBForms2/SWBFormsGettingStarted/wiki/DataSources)
 * [DataProperties](/SWBForms2/SWBFormsGettingStarted/wiki/DataProperties)
