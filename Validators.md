@@ -16,6 +16,10 @@ La validación más común de un campo de entrada del formulario es garantizar q
 
 required: true|false		Indica si el campo debe contener un valor no vacío o no.
 
+Existen una lista de validaciones existentes predefinidas con el fin de hacer más fácil su uso como un tipo de dato en específico, como un número o una cadena, que cumpla también con una expresión regular o que se encuentre un valor en cierto rango.
+
+También SWBForms permite agregar validaciones de tipo "custom" o "serverCustom" en donde uno puede agregar validaciones que necesitan validar no sólo un dato, sino también que cumpla con alguna regla de negocio según sea el caso. 
+
 **Server Validators**
 
 Las validaciones de este tipo se validan del lado del servidor cuando la forma es enviada. Estas validaciones se ejecutan antes de hacer la persistencia. Al agregarlas se selecciona la opción de tipo "serverCustom", esto quiere decir que se evaluarán del lado del servidor.
