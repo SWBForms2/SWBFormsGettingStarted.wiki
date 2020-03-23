@@ -2,7 +2,7 @@ SWBForms cuenta con la flexibilidad de poder editar los archivos de sistema, tan
 
 ![Reporte Estado de resultados.](img/files1.png)
 
-Los archivos de sistema están comprendidos en las carpetas
+Los archivos de sistema están comprendidos en las carpetas:
 
 * Admin
 * ds
@@ -10,13 +10,13 @@ Los archivos de sistema están comprendidos en las carpetas
 * API
 * WEB-INF
 
-Los archivos de aplicación, se encuentrán en
+Los archivos de aplicación, se encuentrán en:
 
 * Work
 
 Por supuesto que no existe una delimitación rigurosa en esta clasificación, existen algulnos archivos de aplicación que se encontrarán en algunas carpetas de sistema.
 
-Personalización de la aplicación web
+### Personalización de la aplicación web
 
 Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js.
 
@@ -26,7 +26,7 @@ El archivo app_datasource.js es nuestro archivo para codificar DataSources, Vali
 
 ![Archivo app_datasource.js.](img/files2.png)
 
-global_base.js
+### global_base.js
 
 El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite establecer el nombre de la base de datos y el Data Store o motor de base de datos.
 
