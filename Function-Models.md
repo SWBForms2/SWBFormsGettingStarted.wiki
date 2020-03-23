@@ -2,9 +2,9 @@ En Functional Model Diagram se describen los modelos funcionales de los procesos
 
 ![Identificación de procesos de negocio con casos de uso.](img/fd1.png)
 
- Los casos de uso se utilizan para describir las funciones básicas del sistema de información. Los diagramas de actividad admiten el modelado lógico de procesos y flujos de datos de negocio. Ambos se pueden usar para describir el sistema actual tal como está y el sistema futuro que se está desarrollando. Este menú describe los procesos de negocio y el modelado funcional como un medio para documentar y comprender los requisitos y para comprender el comportamiento funcional o externo del sistema.
+ Los Casos de Uso se utilizan para describir las funciones básicas del sistema de información. Los diagramas de actividad admiten el modelado lógico de procesos y flujos de datos de negocio. Ambos se pueden usar para describir el sistema actual tal como está y el sistema futuro que se está desarrollando. Este menú describe los procesos de negocio y el modelado funcional como un medio para documentar y comprender los requisitos y para comprender el comportamiento funcional o externo del sistema.
 
-Los diagramas de actividades y los casos de uso son modelos lógicos, describen las actividades del dominio del negocio sin sugerir cómo se llevan a cabo. Los modelos lógicos a veces se denominan modelos de dominio del problema. La lectura de un diagrama de caso de uso o actividad, en principio, no debe indicar si una actividad es computarizada o manual, si se recopila información en papel o en la Web, o si la información se coloca en un archivador o en base de datos. Estos detalles físicos se definen durante el diseño, cuando los modelos lógicos se refinan en modelos físicos. Estos modelos proporcionan información necesaria para construir el sistema y eventualmente variarán en la medida que se realicen cambios en la implementación. Al centrarse primero en las actividades lógicas, los analistas pueden centrarse en cómo debe funcionar el negocio sin distraerse con los detalles de implementación.
+Los Diagramas de Actividades y los Casos de Uso son modelos lógicos, describen las actividades del Dominio del Negocio sin sugerir cómo se llevan a cabo. Los modelos lógicos a veces se denominan modelos de dominio del problema. La lectura de un diagrama de caso de uso o actividad, en principio, no debe indicar si una actividad es computarizada o manual, si se recopila información en papel o en la Web, o si la información se coloca en un archivador o en base de datos. Estos detalles físicos se definen durante el diseño, cuando los modelos lógicos se refinan en modelos físicos. Estos modelos proporcionan información necesaria para construir el sistema y eventualmente variarán en la medida que se realicen cambios en la implementación. Al centrarse primero en las actividades lógicas, los analistas pueden centrarse en cómo debe funcionar el negocio sin distraerse con los detalles de implementación.
 
 SWBForms describe, de manera automática, los procesos de negocio utilizando diagramas de caso de uso. Figura 2.
 
@@ -12,8 +12,8 @@ SWBForms describe, de manera automática, los procesos de negocio utilizando dia
 
 Los procesos de negocio de Administración son:
 
-•	Gestión de Usuarios (Ver, agregar, modificar, eliminar, asignar permisos)
-•	Bitácora de cambios
+* **Gestión de Usuarios** (Ver, agregar, modificar, eliminar, asignar permisos)
+* **Bitácora de cambios**
 
 Los procesos de negocio de Catálogos son todos los que aparecen en el menú Catálogos del Menú principal
 
