@@ -18,11 +18,11 @@ required: true|false		Indica si el campo debe contener un valor no vacío o no.
 
 SWBForms a través de la plataforma permite agregar validaciones de una forma sencilla, esta es por medio del Menu del Programador. En la siguiente imagen se muestra en dónde se pueden agregar las validaciones dentro del menú Data Manager / Validators.
 
-![Figura 3. Lista de validaciones predefinidas y definición de nuevas validaciones.](img/validator3.png)
+![Figura 3. Lista de validaciones existentes y definición de nuevas validaciones.](img/validator3.png)
 
 Existen una lista de validaciones predefinidas con el fin de hacer más fácil su uso como un tipo de dato en específico, como un número o una cadena, que cumpla también con una expresión regular o que se encuentre un valor en dentro de cierto rango.
 
-![Figura 4. Lista de validaciones existentes.](img/validator4.png)
+![Figura 4. Lista de validaciones predefinidas.](img/validator4.png)
 
 También SWBForms permite agregar validaciones de tipo "custom" o "serverCustom" en donde uno puede agregar validaciones específicas y no sólo un dato, sino también que cumpla con alguna regla de negocio según sea el caso.
 
