@@ -31,3 +31,5 @@ También SWBForms permite agregar validaciones de tipo "custom" o "serverCustom"
 Las validaciones de este tipo se validan del lado del servidor cuando el formulario es enviado. Estas validaciones se ejecutan antes de hacer la persistencia. Al agregarlas se selecciona la opción de tipo "serverCustom", esto quiere decir que se evaluarán del lado del servidor.
 
 ![Figura 5. Tipo de validación ServerCustom.](img/validator5.png)
+
+Después de poner el tipo de validación se define el mensaje de error a desplegar en caso de que el dato recibido no cumpla con la validación. También se puede agregar una descripción de la validación agregada. En el detalle se agrega la función que es en donde se evalúa la validación.
