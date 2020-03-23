@@ -1,6 +1,6 @@
 Elementos de SWBForms 
 
-Vamos a ver los elementos básicos de SWBForms. Al iniciar SWBForms aparece una pantalla inicial como esta:
+Vamos a ver los elementos básicos de SWBForms. Al iniciar sesión en SWBForms aparece una pantalla inicial como esta:
 
 ![Figura 1. SWBForms.](img/basics1.png)
 
