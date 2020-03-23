@@ -16,4 +16,6 @@ La validación más común de un campo de entrada del formulario es garantizar q
 
 required: true|false		Indica si el campo debe contener un valor no vacío o no.
 
-Server Validators
+**Server Validators**
+
+Las validaciones de este tipo se validan del lado del servidor cuando la forma es enviada. Estas validaciones se ejecutan antes de hacer la persistencia. Al agregarlas se selecciona la opción de tipo "serverCustom", esto quiere decir que se evaluarán del lado del servidor.
