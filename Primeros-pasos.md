@@ -1,4 +1,4 @@
-Primeros pasos
+## Primeros pasos
 
 * Contar con un ambiente de desarrollo para montar los proyectos, se recomienda el uso de NetBeans.
 * Descargar los proyectos de [https://github.com/SWBForms2](https://github.com/SWBForms2)
