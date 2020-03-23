@@ -22,7 +22,7 @@ Existen varios tipos de opciones para configurar cada elemento del menú:
 * 	**SC Fulltext Search Detail**. Define una lista tabular cuyo DataSource asociado se encuentra indexado en al menos una propiedad. En principio no muestra ningún registro, hasta que se escribe un texto para filtrar los registros que cumplen con ese valor.
 * 	**SC Search Detail**. Define una lista tabular cuyo DataSource asociado no necesariamente, se encuentra indexado. En principio no muestra ningún registro, hasta que se filtran los registros que cumplen con las condiciones indicadas en el formulario de filtrado.
 * 	**SC Form**. Define un formulario con el DataSource especificado.
-* 	**Process Tray**. Permite definir un punto de acceso para gestionar una máquina de estados implementada a través de un proceso de negocio. En el apartado Process Manager > Proceses, revisaremos cómo implementar procesos de negocio.
+* 	**Process Tray**. Permite definir un punto de acceso para gestionar una máquina de estados implementada a través de un proceso de negocio. En el apartado _Process Manager > Proceses_, revisaremos cómo implementar procesos de negocio.
 
 Supongamos que deseamos agregar el catálogo de Departamentos al menú Catálogos del Menú principal. Veamos a continuación, cómo se ve este menú:
 
