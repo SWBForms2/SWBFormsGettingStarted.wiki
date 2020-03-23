@@ -74,6 +74,6 @@ Típicamente, en SWBForms los disparadores son un eventos, un cambio en alguna c
 
 Las guardas son condiciones que deben ser verdaderas para que el disparador cause la transición; en SWBForms podemos implementar las guardas por medio de FormProcessors.
 
-Los efectos son acciones que se invocarán directamente como resultado de la transición, sombre la instancia misma del DataSource.
+Los efectos son acciones que se invocarán directamente como resultado de la transición, sobre la instancia misma del DataSource.
 
 La implementación específica de cada uno de esto artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos.
