@@ -1,4 +1,4 @@
-Los FormProcessors facilitan la validación de un formularios, permitiendo implementar funciones complejas que satisfagan las restricciones definidas en las reglas de negocio de la aplicación web. Tienen una lógica de funcionamiento muy parecida a los DataProcessor, en el sentido de que cuentan con la misma arquitectura que los DataProcessor pero se ejecutan antes de que sean enviados al servidor por un submit.
+Los FormProcessors facilitan la validación de un formulario, permitiendo implementar funciones complejas que satisfagan las restricciones definidas en las reglas de negocio de la aplicación web. Tienen una lógica de funcionamiento muy parecida a los DataProcessor, en el sentido de que cuentan con la misma arquitectura que los DataProcessor pero se ejecutan antes de que sean enviados al servidor por un submit.
 
 ![Figura 1. FormProcessor del DataSource Departamento](img/formp1.png)
 
@@ -13,7 +13,7 @@ Los FormProcessors intervienen en dos tiempos muy específicos para realizar la 
 
 	`request.data.nombre = "Departamento de Recursos Humanos";`
 
-* **request.data._hints**. Permite mostrar indicaciones que se muestran a un lado de los campos del formulario, asociados a las propiedades, del DataSource, que aquí se especifican. Ejemplo:
+* **request.data._hints**. Permite mostrar indicaciones que se muestran a un lado de los campos del formulario, asociados a las propiedades del DataSource, que aquí se especifican. Ejemplo:
 
 	`request.data._hints = {"nombre":"Ver las directivas de nombrado"};`
 
