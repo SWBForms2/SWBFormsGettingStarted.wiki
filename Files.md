@@ -1,4 +1,4 @@
-SWBForms cuenta con la flexibilidad de poder editar los archivos de sistema, tanto los que componen la base de ingeniería de SWBForms, como los demás archivos que pertenecen al funcionamiento de la aplicación. La Figura1, muestra la selección de la carpeta Admin.
+SWBForms cuenta con la flexibilidad de poder editar los archivos de sistema, tanto los que componen la base de ingeniería de SWBForms, como los demás archivos que pertenecen al funcionamiento de la aplicación. La Figura 1, muestra la selección de la carpeta Admin.
 
 ![Archivos en carpeta Admin.](img/files1.png)
 **Figura 1.** Archivos en carpeta Admin.
