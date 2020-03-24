@@ -1,6 +1,7 @@
-SWBForms cuenta con una manera para ejecutar comandos JavaScript que se envían a una consola con fines de depuración.
+**SWBForms **cuenta con una manera para ejecutar comandos JavaScript que se envían a una consola con fines de depuración.
 
-![Figura 1. JavaScript Console](img/jsc1.png)
+![Figura 1. JavaScript Console.](img/jsc1.png)
+_**Figura 1**. JavaScript Console._
 
 Aquí están los comandos de consola que los programadores pueden encontrar de mayor utilidad, para tenerlos a la mano durante su tiempo de codificación y depuración:
 
@@ -28,3 +29,4 @@ El resultado, es el siguiente. También lo mostramos en la Figura 2.
 ]
 
 ![Figura 2. JavaScript Console](img/jsc2.png)
+_**Figura 2**. Ejecución del comando seng.getDataSource('Marcas').fetch().response.data desde el JavaScript Console._
