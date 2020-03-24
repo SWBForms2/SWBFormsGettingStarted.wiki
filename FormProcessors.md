@@ -7,7 +7,7 @@ Los FormProcessors intervienen en dos tiempos muy específicos para realizar la 
 * **Init**. Al inicio, cuando se carga el formulario en el cliente.
 * **Change**. Cada vez que se modifica un campo del formulario.
 
-![Figura 2. FormProcessor del DataSource Departamento](img/formp1.png)
+![Figura 2. FormProcessor del DataSource Departamento](img/formp2.png)
 
 * **request.data.propertyName**. Permite establecer valores iniciales a cualquier propiedad que aparezca en el formulario. Ejemplo:
 
