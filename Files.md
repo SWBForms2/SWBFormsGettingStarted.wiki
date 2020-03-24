@@ -17,9 +17,13 @@ Los archivos de aplicación, se encuentrán en:
 
 Por supuesto que no existe una delimitación rigurosa en esta clasificación, existen algunos archivos de aplicación que se encontrarán en algunas carpetas de sistema.
 
+### Carpeta Admin
+
+Aquí se encuentran archivos de login.jsp, passwordRecovery.jsp, register.jsp y validator.jsp. Estos son utilizados para la validación de las credenciales del usuario, para la recuperación de contraseña del usuario, para el registro de nuevos usuarios y para validaciónes.
+
 ### Personalización de la aplicación web
 
-Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js.
+Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js que se localiza dentro de la carpeta "Admin/ds".
 * La propiedad _modelid="SWBForms" sirve para indicar el nombre del modelo o base de datos a utilizar.
 * La propiedad _dataStore="mongodb" sirve para configurar el tipo de DataStore que se utilizará, en este caso se indica que la base de datos es de tipo MongoDB.
 * La propiedad roles, sirve para definir los roes que se utilizaran dentro de la aplicación.
@@ -47,3 +51,4 @@ Otra característica importante que encontramos en este archivo es la configurac
 
 ![Archivo global_base.js.](img/files4.png)
 _**Figura 4.** Archivo global_base.js_
+
