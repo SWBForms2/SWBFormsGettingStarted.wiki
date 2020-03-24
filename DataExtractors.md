@@ -3,6 +3,18 @@ SWBForms cuenta con DataExtractors que permiten calendarizar procesos de recuper
 ![Figura 1. DataExtractors](img/dextractor1.png)
 **Figura 1**. DataExtractors.
 
+* Identificador, nos permite asignale un identificador al DataExtractor. Es importante evitar el uso de acentos, tildes y espacios en blanco.
+* Descripción, en este campo podemos agregar un texto que facilite el entendimiento del propósito del DataSource.
+* ScriptEngine, contexto del DataExtractor.
+* DataSource, fuente de extracción de datos.
+* Tiempo Inicial, tiempo inicial de ejecución del DataExtractor.
+* Unidad Inicial, unidad de tiempo del tiempo inicial de ejecución.
+* Tiempo, frecuencia de ejecución del DataExtractor.
+* Unidad, unidad de tiempo de la frecuencia de ejecución del DataExtractor.
+* Start, el código de esta sección se ejecutará al iniciarse por primera vez el DataExtractor.
+* Extract, este código que procesa en cada ejecución períodica. 
+* Stop, este código se ejecutará al desactivarse el DataExtractor.
+
 ![Figura 2. Import-Data](img/dextractor2.png)
 **Figura 2**. Interfaz para definir DataExtractors.
 
