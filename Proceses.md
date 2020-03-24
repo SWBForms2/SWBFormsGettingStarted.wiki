@@ -1,4 +1,4 @@
-Un proceso es una actividad o una función que se realiza por algún motivo de negocio específico. **SWBForms** permite, de una manera ágil y ordenada, sistematizar procesos. Cada proceso debe nombrarse comenzando con un verbo y terminando con un sustantivo, por ejemplo "Prestar Automóvil". Los nombres deben ser cortos, pero contener suficiente información para que el usuario final pueda comprender fácilmente lo que hacen. En general, cada proceso realiza solo una actividad, por lo que la mayoría de los analistas de sistemas evitan usar la palabra "y" en los nombres de los procesos porque sugiere que el proceso realiza varias actividades. Además, cada proceso debe tener al menos un flujo de datos de entrada y al menos un flujo de datos de salida.
+Un proceso es una actividad o una función que se realiza por algún motivo de negocio específico. **SWBForms** permite, de una manera ágil y ordenada, sistematizar procesos. Cada proceso debe nombrarse comenzando con un verbo y terminando con un sustantivo, por ejemplo "Solicitar Automóvil". Los nombres deben ser cortos, pero contener suficiente información para que el usuario final pueda comprender fácilmente lo que hacen. En general, cada proceso realiza solo una actividad, por lo que la mayoría de los analistas de sistemas evitan usar la palabra "y" en los nombres de los procesos porque sugiere que el proceso realiza varias actividades. Además, cada proceso debe tener al menos un flujo de datos de entrada y al menos un flujo de datos de salida.
  
 Todo un sistema de información puede visualizarse como un proceso de alto nivel. Un proceso puede dividirse aún más, en componentes más pequeños. El proceso de nivel más bajo puede ser una función simple.
 
@@ -14,7 +14,7 @@ Cada proceso debe crear al menos un flujo de datos de salida, porque si no hay s
 
 ![Figura 2. Process Manager.](img/process2.png)
 
-En **SWBForms**, los flujos de datos de entrada se definen a través de formularios asociados a DataSources y los flujos de salida, son estados finales. La Figura 3, muestra que el proceso Solicitud de auto, tiene asociado el DataSource PrestamosAuto.
+En **SWBForms**, los flujos de datos de entrada se definen a través de formularios asociados a DataSources y los flujos de salida, son estados finales. La Figura 3, muestra que el proceso **Solicitud de Auto**, tiene asociado el **DataSource PrestamosAuto**.
 
 ![Figura 3. Proceso Solicitud de auto.](img/process3.png)
 
@@ -35,7 +35,7 @@ no está dividido en regiones y que no hay subestados.
 
 ### La pestaña Transiciones
 
-Cada estado define una acción o actividad, es por esta razón que se conocen como estados de accion o estados de actividad. Cuando se completa la acción o la actividad de un estado, el flujo de control pasa inmediatamente al siguiente estado. Este flujo se especifica con transiciones que muestran el camino de un estado al siguiente. En SWBForms, las transiciones se definen como una línea dirigida, como se muestra en la Figura 4.
+Cada estado define una acción o actividad, es por esta razón que se conocen como estados de acción o estados de actividad. Cuando se completa la acción o la actividad de un estado, el flujo de control pasa inmediatamente al siguiente estado. Este flujo se especifica con transiciones que muestran el camino de un estado al siguiente. En SWBForms, las transiciones se definen como una línea dirigida, como se muestra en la Figura 4.
 
 ![Figura 4. Transiciones.](img/process5.png)
 
@@ -48,7 +48,7 @@ un efecto. Por último, se ejecuta la actividad de entrada del objetivo.
 ![Figura 5. Transición terminal.](img/process8.png)
 
 Si finalizan las actividades en un estado, entonces el resultado se conoce como
-transición de terminación. Este es el caso para la transción Entregar Auto, su estado destino es Entregado y no existe ninguna transición que lo tenga como estado origen. La Figura 6, ilustra este hecho. Algo análogo ocurre con las transiciones iniciales, no poseen estado origen.
+transición de terminación. Este es el caso para la transición Entregar Auto, su estado destino es Entregado y no existe ninguna transición que lo tenga como estado origen. La Figura 6, ilustra este hecho. Algo análogo ocurre con las transiciones iniciales, no poseen estado origen.
 
 ![Figura 6. Transición terminal.](img/process10.png)
 
@@ -58,7 +58,7 @@ Como se ilustra en el Figura 6, para agregar una nueva transición, hacemos clic
 
 ### Diagrama de estados
 
-La pestañan Diagrama muestra el diagrama de estados del proceso de negocio. Los Statechart también conocidos como Diagramas de Estado o Diagramas de Transición de Estado, muestran el comportamiento dinámico del proceso de negocio. El uso más efectivo de los Diagramas de Estado es definir los estados de un proceso. Las transiciones de estado de una alarma pueden ser críticas para comprender el comportamiento general del proceso de negocio.
+La pestaña Diagrama muestra el diagrama de estados del proceso de negocio. Los Statechart también conocidos como Diagramas de Estado o Diagramas de Transición de Estado, muestran el comportamiento dinámico del proceso de negocio. El uso más efectivo de los Diagramas de Estado es definir los estados de un proceso. Las transiciones de estado de una alarma pueden ser críticas para comprender el comportamiento general del proceso de negocio.
 
 ![Figura 8. Diagrama de Estados del Proceso de negocio Solicitud de Auto.](img/process6.png)
 
@@ -68,7 +68,7 @@ Las líneas dirigidas que representan las transiciones se rotula con el nombre d
 
 Al diseñar o mapear procesos con símbolos, por ejemplo BPMN, existen algunos que tienen un significado importante que abordaremos en esta sección, los símbolos de toma de decisiones, almacenamiento en base de datos, etc.
 
-Como ya mencionamos, las transiciones desde un estado al siguiente se denotan por líneas con flechas. Una transición puede tener un disparador, una guarda y un efecto.
+Como ya mencionamos, las transiciones desde un estado al siguiente se denotan por líneas con flechas. Una transición puede tener un disparador, un guardián y un efecto.
 
 ![Figura 9. Implementación de validadores de evento en las transiciones de estado.](img/process11.png)
 
@@ -76,7 +76,7 @@ Típicamente, en SWBForms los disparadores son un eventos, un cambio en alguna c
 
 ![Figura 9. Formulario de la transiciones de estado.](img/process12.png)
 
-Las guardas son condiciones que deben ser verdaderas para que el disparador cause la transición; en SWBForms podemos implementar las guardas por medio de JavaScript que se agrega al formulario de la transición. Otra posibilidad es utilizar el DataProcessor del estado actual y realizar algun tipo de lógica contra el estado siguiente.
+Los guardianes son condiciones que deben ser verdaderas para que el disparador cause la transición; en SWBForms podemos implementarlos por medio de JavaScript que se agrega al formulario de la transición. Otra posibilidad, es utilizar el DataProcessor del estado actual y realizar algún tipo de lógica contra el estado siguiente.
 
 ![Figura 10. Implementación de guardas de las transiciones de estado.](img/process13.png)
 
