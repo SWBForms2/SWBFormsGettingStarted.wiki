@@ -3,7 +3,7 @@ SWBForms cuenta con la facilidad de exportar las aplicaciones desarrolladas haci
 ![Figura 1. Export-Data](img/utils1.png)
 **Figura 1**. Export-Data
 
-Pero SWBForms va más allá, no solo permite exportar los DataSources de nuestra aplicación web sino también los cambios hechos a nivel sistema, es decir, cualquier cambio que hagamos en la ingeniería base de SWBForms, en nuestro ambiente local de desarrollo, lo podemos replicar en otros ambientes, como por ejemplo, un ambiente de desarrollo e integración. De esta forma, los cambios hechos a nivel sistema son fácilmente portados a otros ambientes. A continuación, se listan los artefactos de sistema, que podemos exportar. La Figura 2, muestra las listas desplegables de selección:
+Pero SWBForms va más allá, no solo permite exportar los DataSources de nuestra aplicación web sino también los cambios hechos a nivel sistema, es decir, cualquier cambio que hagamos en la ingeniería base de SWBForms, en nuestro ambiente local de desarrollo, lo podemos replicar en otros ambientes, como por ejemplo, un ambiente de desarrollo e integración. De esta forma, los cambios hechos a nivel sistema son fácilmente portados a otros ambientes. A continuación, se listan los artefactos de sistema, que podemos exportar. La Figura 2, muestra los archivos seleccionados en las listas desplegables de selección.:
 
 * DataExtractor
 * DataProcessor
