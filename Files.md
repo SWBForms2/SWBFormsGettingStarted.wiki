@@ -45,5 +45,5 @@ El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite e
 
 Otra característica importante que encontramos en este archivo es la configuración del servidor de correos para nuestra aplicación web.
 
-![Archivo app_datasource.js.](img/files4.png)
-_**Figura 4.** Archivo app_datasource.js_
+![Archivo global_base.js.](img/files4.png)
+_**Figura 4.** Archivo global_base.js_
