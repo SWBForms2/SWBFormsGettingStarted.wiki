@@ -1,4 +1,4 @@
-Como actividad de evaluación sobre el curso de Programación en SWBForms, se le pide al estudiante implementar en **SWBForms** un sistema de información para gestionar los recursos de una tienda de conveniencia, como una aplicación web.
+Como actividad de evaluación sobre el curso de **Programación en SWBForms**, se le pide al estudiante implementar en **SWBForms** un sistema de información para gestionar los recursos de una tienda de conveniencia, como una aplicación web.
 
 La tienda oferta una variedad de productos de abarrotes, botanas, conservas, perecederos, confitería, bebidas, limpieza del hogar, farmacia, perfumería e higiene personal, en donde sus clientes son personas físicas residentes en el entorno próximo y con menor frecuencia, personas que visitan la zona. En cuanto a las bebidas, ofrece un surtido de agua embotellada, refrescos, bebidas energéticas, tés, incluso vinos, licores y cervezas. La tienda cuenta con una bodega para el almacenamiento de todas estas mercancías.
 
