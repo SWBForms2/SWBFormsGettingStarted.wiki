@@ -3,5 +3,5 @@ Como contraparte, SWBForms también cuenta con la facilidad de importar las apli
 ![Import-Data](img/utils2.png)
 **Figura 1**. Interfaz para importar archivos json.
 
-Los archivos json contienen toda la información necesaria para configurar todos los artefactos que componen las aplicaciones desarrolladas. En este caso, todo el sistema se encuentra confinado en un solo archivo
+Los archivos json contienen toda la información necesaria para configurar todos los artefactos que componen las aplicaciones desarrolladas. En este caso, todo el sistema se encuentra confinado en un solo archivo json.
 
