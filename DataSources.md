@@ -11,11 +11,13 @@ Propiedades:
 
 A continuación, la Figura 1, muestra una representación del código JavaScript del DataSource Person.
 
-![Figura 1. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person](img/datasources2.png)
+![Figura 1. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person.](img/datasources2.png)
+**Figura 1**. Se muestra el código JavaScript de un DataSource, en este caso el DataSource Person.
 
 SWBForms facilita el manejo de DataSources por medio de la interfaz DataSources, como se puede observar en la Figura 2. 
 
 ![Figura 2. La Ficha Programación permite gestionar los DataSources que conforman cualquier aplicación desarrollada con SWBForms.](img/ds1.png)
+**Figura 2**. La Ficha Programación permite gestionar los DataSources que conforman cualquier aplicación desarrollada con SWBForms.
 
 Para crear un DataSource nuevo o editar uno ya existente, podemos seguir estos pasos:
 
@@ -30,7 +32,8 @@ Cuando hagas clic sobre esta opción, se abrirá la pantalla DataSources.
 
 La Figura 3, muestra cómo se ve esta pantalla.
 
-![Figura 3. Interfaz para gestionar, es decir, crear, modificar y eliminar DataSources](img/ds2.png)
+![Figura 3. Interfaz para gestionar, es decir, crear, modificar y eliminar DataSources.](img/ds2.png)
+**Figura 3**. Interfaz para gestionar, es decir, crear, modificar y eliminar DataSources.
 
 ### Crear un DataSource nuevo
 
@@ -39,6 +42,7 @@ Vamos a explicar los campos que debemos capturar para crear un nuevo DataSource.
 * **Identificador**, nos permite asignarle un nombre al DataSource a nivel de Sistema, es decir, la manera en que identificará en la estructura de clases estáticas. Es importante evitar el uso de acentos, tildes y espacios en blanco. También es conveniente mencionar que SWBForms recomienda mantener los mismos valores para los campos Identificador y Nombre de Colección, eso no implica que Nombre de Colección no pueda cambiar de valor.
 
 ![Figura 4. Crear un DataSource nuevo.](img/ds3.png)
+**Figura 4**. Crear un DataSource nuevo.
 
 * **Descripción**, en este campo podemos agregar un texto que facilite el entendimiento del propósito del DataSource.
 
@@ -65,10 +69,12 @@ Vamos a explicar los campos que debemos capturar para crear un nuevo DataSource.
 A continuación, mostramos cómo crear el DataSource Departamento:
 
 ![Figura 5. Agregar DataSource.](img/ds4.png)
+**Figura 5**. Agregar un nuevo DataSource.
 
 Para acceder al formulario para crear nuevos DataSources, seleccionamos el botón +, como se ilustra en la Figura 3. Una vez completado el llenado del formulario, hacemos clic en el botón Guardar. SWBForms crea el nuevo DataSource, y muestra un cuadro de diálogo informando que los datos fueron registrados correctamente. El botón Regresar nos permite volver a la lista de DataSources actualizada con el nuevo DataSource que acabamos de crear en nuestro sistema.
 
 ![Figura 6. Crear el DataSource Departamento.](img/ds5.png)
+**Figura 6**. Crear el DataSource Departamento.
 
 Ahora la pantalla del DataSource Departamento, muestra tres pestañas más, aparte de la pestaña Información. La Figura 7, muestra estas pestañas:
 
@@ -81,10 +87,12 @@ Ahora la pantalla del DataSource Departamento, muestra tres pestañas más, apar
 * **Importar**. Nos provee una interfaz de usuario para cargar archivos CSV con el layout (estructura) de nuestro DataSource para cargar nuevos registros a la base de datos.
 
 ![Figura 7. La pestaña Propiedades nos permite definir las propiedades de un DataSource.](img/ds6.png)
+**Figura 7**. La pestaña Propiedades nos permite definir las propiedades de un DataSource.
 
 La siguiente pestaña, Propiedades, nos permite definir las propiedades del DataSource junto con todos sus atributos. Recordemos que, en el paso anterior, asignamos nombreProducto como Campo de Despliegue, ahora es momento de definir esta propiedad. La descripción de cada campo nos ayudará a entenderlos. Si aún siguen sin entenderse, puede consultar el Manual de SWBForms. 
 
-![Figura 8. Gestionar las propiedades de DataSource](img/ds7.png)
+![Figura 8. Gestionar las propiedades de DataSource.](img/ds7.png)
+**Figura 8**. Gestionar las propiedades de DataSource.
 
 Hacemos clic en el botón + ,vease la Figura 8, para agregar una nueva propiedad. Cuando terminemos de agregar los atributos principales, damos Enter para guardar los cambios. Esta pantalla no incluye un botón Guardar, en lugar de eso para persistir los cambios realizados, simplemente damos Enter y SWBForms guarda automáticamente todos los cambios realizados.
 
@@ -107,19 +115,24 @@ Propiedades:
 * **Orden**. Especifica el lugar en el que se desplegará la propiedad (campo) en un formulario.
 
 ![Figura 9. Definición de la propiedad nombreProducto.](img/ds8.png)
+**Figura 9**. Definición de la propiedad nombreProducto.
 
 Una vez ingresado el Orden, damos Enter y automáticamente, se guardan los cambios.
 
 ![Figura 10. No existe un botón guardar, una vez registrada una propiedad, SWBForms los registra automáticamente.](img/ds9.png)
+**Figura 10**. No existe un botón guardar, una vez registrada una propiedad, SWBForms los registra automáticamente.
 
 La pestaña Índices, nos permite definir índices de base de datos. Para el caso particular de MongoDB, los índices son “estructuras de datos especiales que almacenan una pequeña porción de los datos de la colección de tal forma que sea fácil de recorrer. El índice almacena el valor de un campo específico o de un conjunto de campos, ordenados por el valor de dichos campos. El orden de cada una de las entradas del índice permite realizar consultas de igualdad o rango de manera eficiente. Es así como la documentación de MongoDB define los índices. MongoDB genera los índices en forma de Árboles-B balanceados. Esto incrementa la velocidad a la hora de buscar y devolver resultados ya ordenados.
 
 ![Figura 11. Administración de índices para el DataSource.](img/ds10.png)
+**Figura 11**. Administración de índices para el DataSource.
 
 La pestaña Datos, presenta la vista de los datos del DataSource, almacenados en la base de datos. Permite crear nuevos registros, modificar o eliminar los existentes.
 
 ![Figura 12. Datos del DataSource.](img/ds11.png)
+**Figura 12**. Datos del DataSource.
 
 La pestaña Importar, presenta una interfaz de usuario para importar datos al DataSource.
 
 ![Figura 13. Importar registros.](img/ds12.png)
+**Figura 13**. Importar registros.
