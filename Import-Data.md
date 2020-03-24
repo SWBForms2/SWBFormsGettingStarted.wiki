@@ -13,7 +13,7 @@ Para importar una aplicación, lo seleccionamos y hacemos clic en el botón Envi
 ![Import-Data](img/importData3.png)
 **Figura 3**. Importar la aplicación Demo_Autos.json que es la aplicación que hemos estado.
 
-En ese momento inicia la instalación de la aplicación, como se muestra en la Figura 4.
+En ese momento inicia la instalación de la aplicación, como se muestra en la Figura 4. Para ver los cambios, recarga la página, los artefactos de la aplicación se muestran en el recuadro rojo de la Figura 4.
 
 ![Import-Data](img/importData4.png)
 **Figura 4**. Instalación de la aplicación de Préstamo de Automóviles.
