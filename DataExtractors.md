@@ -9,5 +9,5 @@ SWBForms cuenta con DataExtractors que permiten calendarizar procesos de recuper
 ![[Figura 3. Import-Data](img/dextractor3.png)
 **Figura 3**. La consola muestra los mensajes que envía un DataExtractor cada 10 segundos.
 
-![[Figura 4. Import-Data](img/dextractor3.png)
+![[Figura 4. Import-Data](img/dextractor4.png)
 **Figura 4**. Para detener el DataExtractor, se desactiva. Al momento de que DataStore lo detecta, se ejecuta el código en la sección Stop.
