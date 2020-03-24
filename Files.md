@@ -29,12 +29,15 @@ Para personalizar nuestra aplicación con el nombre de la aplicación, modificar
 * La propiedad eng.config.version=1.0 es para indicar la versión de la aplicación.
 * La propiedad eng.config.compileDS=false sirve para compilar la definición de "admin_db.js" de la aplicación definida del modelo en los DataSorces.
 
-También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. 
+También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. En la Figura 2 se muestra el contenido de este archivo.
 
-El archivo app_datasource.js es nuestro archivo para codificar DataSources, Validators, ValueMaps, etc. La Figura 2, muestra el archivo app_datasource.js.
+![Archivo app_config.ds.](img/files1.png)
+_**Figura 2.** Archivo app_config.ds._
+
+El archivo app_datasource.js es nuestro archivo para codificar DataSources, Validators, ValueMaps, etc. La Figura 3, muestra el archivo app_datasource.js.
 
 ![Archivo app_datasource.js.](img/files2.png)
-_**Figura 2.** Archivo app_datasource.js_
+_**Figura 3.** Archivo app_datasource.js_
 
 ### global_base.js
 
@@ -43,4 +46,4 @@ El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite e
 Otra característica importante que encontramos en este archivo es la configuración del servidor de correos para nuestra aplicación web.
 
 ![Archivo app_datasource.js.](img/files3.png)
-_**Figura 3.** Archivo app_datasource.js_
+_**Figura 4.** Archivo app_datasource.js_
