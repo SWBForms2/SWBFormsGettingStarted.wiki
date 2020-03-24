@@ -11,4 +11,4 @@ _**Figura 2**. Definición de un GlobalScript._
 GlobalScript permite definir objetos JSON y funciones JavaScript.
 
 ![Figura 3. GlobalScript](img/gscript2.png)
-_**Figura 3**. Ejemplo completo del GlobalScript definido en la figura anterior._
+_**Figura 3**. Ejemplo completo de la definición del GlobalScript bitcoinHandler._
