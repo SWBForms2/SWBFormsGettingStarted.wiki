@@ -6,8 +6,8 @@ Existen dos manera de realizar la validación de restricciones en un formulario,
 
 La etiqueta eng.validator permite definir restricciones en los valores y el formato de los valores que un usuario puede introducir en un campo. Por ejemplo, en la Figura 1, se muestra un script del uso de la etiqueta eng.validators que se aplica para restringir lo valores posibles de un campo de correo electrónico y define un mensaje de error si el usuario no cumple con las reglas de formación de una dirección de correo electrónico. Para indicar los valores y el formato de un campo se hace uso de expresiones regulares.
 
-(img/validator1.png)
-![Figura 1. Ejemplo de uso de la etiqueta eng.validators.]
+![Figura 1. Ejemplo de uso de la etiqueta eng.validators.](img/validator1.png)
+Figura 1. Ejemplo de uso de la etiqueta eng.validators.
 
 Una vez definido un Validator (Validador), este puede ser utilizado en la definición de cualquier campo que tenga la misma restricción, como se muestra en la Figura 2, en donde se utiliza este mismo validador creado, con la instrucción de la figura 73, al campo email de la clase Clientes.
 
