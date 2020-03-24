@@ -14,5 +14,3 @@ En el caso de que alguna tabla seleccionada, vease la Figura 2, esté relacionad
 Adicionalmente, SWBForms respeta los primary keys definidos originalmente, conservando sus nombres y valores y sus restricciones o constraints. Cabe señalar que, SWBForms maneja internamente un identificador que funciona como primary key, denominado _id.
 
 Es decir, SWBForms traspasa las referencias primarias en los primary keys de la base de datos relacional, a los primary keys en los nuevos DataSources, conservando las referencias relacionales con las otras tablas, de manera análoga.
-
-Por otro lado, para conservar 
