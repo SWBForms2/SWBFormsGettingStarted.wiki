@@ -52,4 +52,4 @@
 
 **Ejercicio**
 
-* [Actividad de evaluación](/SWBForms2/SWBFormsGettingStarted/wiki/ejercicio)
+* [Actividad de evaluación](/SWBForms2/SWBFormsGettingStarted/wiki/Ejercicio)
