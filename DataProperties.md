@@ -135,4 +135,4 @@ _**Figura 13**. Definición de dos atributos extendidos, stype y dataSource._
 
 seleccionar uno o varias instancias del DataSource referenciado.
 
-![Figura 14.](img/dataprop300.png)
+![](img/dataprop300.png)
