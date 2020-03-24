@@ -3,6 +3,10 @@ SWBForms cuenta con DataExtractors que permiten calendarizar procesos de recuper
 ![Figura 1. DataExtractors](img/dextractor1.png)
 **Figura 1**. DataExtractors.
 
+A continuación, se describen cada una de las propiedades de un DataExtractor:
+
+Propiedades:
+
 * Identificador, nos permite asignale un identificador al DataExtractor. Es importante evitar el uso de acentos, tildes y espacios en blanco.
 * Descripción, en este campo podemos agregar un texto que facilite el entendimiento del propósito del DataSource.
 * ScriptEngine, contexto del DataExtractor.
