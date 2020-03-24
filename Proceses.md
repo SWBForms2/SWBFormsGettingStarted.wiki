@@ -54,7 +54,7 @@ transición de terminación. Este es el caso para la transción Entregar Auto, s
 
 Como se ilustra en el Figura 6, para agregar una nueva transición, hacemos clic en el botón + . Algo parece es necesario para agregar una nueva acción a una transición existente. Es importante diferenciar cuando queremos crear una acción de una transición.
 
-![Figura 6. Agregar una nueva acción.](img/process9.png)
+![Figura 7. Agregar una nueva acción.](img/process9.png)
 
 ### Diagrama de estados
 
@@ -72,14 +72,14 @@ Como ya mencionamos, las transiciones desde un estado al siguiente se denotan po
 
 Típicamente, en SWBForms los disparadores son un eventos, un cambio en alguna condición, o el paso del tiempo; en SWBForms implementamos los disparadores por medio del DataProcessor del estado actual.
 
-![Figura 9. Implementación de validadores de evento en las transiciones de estado.](img/process7.png)
+![Figura 9. Implementación de validadores de evento en las transiciones de estado.](img/process11.png)
 
 Las guardas son condiciones que deben ser verdaderas para que el disparador cause la transición; en SWBForms podemos implementar las guardas por medio de JavaScript que se agrega al formulario de la transición. Otra posibilidad es utilizar el DataProcessor del estado actual y realizar algun tipo de lógica contra el estado siguiente.
 
-![Figura 10. Implementación de guardas de las transiciones de estado.](img/process8.png)
+![Figura 10. Implementación de guardas de las transiciones de estado.](img/process12.png)
 
 Los efectos son acciones que se invocarán directamente como resultado de la transición, sobre la instancia misma del DataSource, estos se implementan por medio del DataService del estado actual.
 
-![Figura 11. Implementación de efecto de las transiciones de estado.](img/process9.png)
+![Figura 11. Implementación de efecto de las transiciones de estado.](img/process13.png)
 
 La implementación específica de cada uno de esto artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos.
