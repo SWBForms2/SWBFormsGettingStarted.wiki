@@ -3,7 +3,7 @@ Los ValueMaps son estructuras de datos bidimensionales compuestos de nombre de p
 ![Figura 1. ValueMaps.](img/vmaps1.png)
 _**Figura 1**. ValueMaps._
 
-Con los ValueMaps, SWBForms nos permite definir y clasificar elementos de valores.
+Con los ValueMaps, SWBForms nos permite definir y clasificar elementos de valores para construir listas de selección de manera ágil.
 
 ![Figura 2. Modificar los valores del ValueMaps vm_TipoMotor.](img/vmaps2.png)
 _**Figura 2**. Modificar los valores del ValueMaps vm_TipoMotor._
