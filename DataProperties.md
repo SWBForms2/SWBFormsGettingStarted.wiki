@@ -52,17 +52,20 @@ _**Figura 8**. Código completo para la creación del formulario de alta y edici
 
 Como se puede observar en las figuras 9, 11 y 12, podemos observar el uso de la etiqueta stype la cual tiene varias funciones dentro de SWBForms. La primera de ellas es permitir que se visualicen múltiples formularios dentro de una pantalla mediante pestañas (las pestañas son elementos visuales que permiten intercambiar entre múltiples formularios en una misma página, ver figura 49),
 
-![Figura 13. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo.](img/dataprop123.png)
+![Figura 9. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo.](img/dataprop123.png)
+_**Figura 9**. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo._
 
 Para desarrollar una pantalla como la que se muestra en la figura 49 que corresponde a la pantalla de alta y modificación de un producto de una tienda de conveniencia se hace uso de una instrucción stype como se indica en la Figura 14. 
 
-![Figura 14. Instrucción stype para la creación de una pestaña dentro de un formulario para el  manejo de múltiples formularios.](img/dataprop14.png)
+![Figura 10. Instrucción stype para la creación de una pestaña dentro de un formulario para el  manejo de múltiples formularios.](img/dataprop14.png)
+_**Figura 10**. Instrucción stype para la creación de una pestaña dentro de un formulario para el  manejo de múltiples formularios._
 
 El código completo que permite implementar el formulario mostrado en la figura 49 se muestra en las figuras 11 y 12, donde se puede apreciar el uso de la etiqueta stype: “tab” en dos ocasiones para generar dos pestañas adicionales que junto con la definición del formulario inicial permiten visualizar 3 formularios en una misma página web. 
 
 Otro de los usos de la etiqueta stype es permitir que una fuente de datos proporcione datos e información a otro formulario. Esto se realiza mediante la etiqueta stype: “select” como se observa en la Figura 15. 
 
-![Figura 15. Definición de la fuente de datos CDFI y sus fuentes asociadas (CFDIType, CFDIDivision, CFDIGroup y CFDIClass) .](img/dataprop15.png)
+![Figura 11. Definición de la fuente de datos CDFI y sus fuentes asociadas (CFDIType, CFDIDivision, CFDIGroup y CFDIClass).](img/dataprop15.png)
+_**Figura 11**. Definición de la fuente de datos CDFI y sus fuentes asociadas (CFDIType, CFDIDivision, CFDIGroup y CFDIClass)._
 
 En el código de la Figura 16, el dataSource ProductPrice tiene únicamente un campo llamado list que es alimentado con la información del dataSource ProductPriceList y visualizado en forma de tabla en la Figura 17. Observese que, únicamente se están mostrando los campos Lista de precio y valor ya que en el código de la Figura 12, se indica que únicamente se visualicen dichos campos y no todos mediante la etiqueta fields.
 
@@ -120,14 +123,16 @@ SWBForms proporciona los siguientes modificadores para los campos dentro de un f
 
 El cuadro de diálogo de Atributos Extendidos nos permite gestionar de entre una amplia lista de atributos extendidos.
 
-![Figura 1. Definición de atributos extendidos para la propiedad nombreProducto.](img/dataprop22.png)
+![Figura 12. Definición de atributos extendidos para la propiedad nombreProducto.](img/dataprop22.png)
+_**Figura 12**. Definición de atributos extendidos para la propiedad nombreProducto._
 
 Los atributos extendidos más complejos son stype y dataSource. A continuación, revisaremos para qué sirven estos atributos extendidos.
 
 Estos atributos se emplean para referenciar instancias de otro DataSource desde el DataSource que estamos definiendo. El resultado final es que SWBForms construye una lista desplegable para 
 
-![Figura 2. Definición de dos atributos extendidos, stype y dataSource.](img/dataprop200.png)
+![Figura 13. Definición de dos atributos extendidos, stype y dataSource.](img/dataprop200.png)
+_**Figura 13**. Definición de dos atributos extendidos, stype y dataSource._
 
 seleccionar uno o varias instancias del DataSource referenciado.
 
-![test](img/dataprop300.png)
+![Figura 14.](img/dataprop300.png)
