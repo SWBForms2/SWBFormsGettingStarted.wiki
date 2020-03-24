@@ -20,8 +20,16 @@ Por supuesto que no existe una delimitación rigurosa en esta clasificación, ex
 ### Personalización de la aplicación web
 
 Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js.
+* La propiedad _modelid="SWBForms" sirve para indicar el nombre del modelo o base de datos a utilizar.
+* La propiedad _dataStore="mongodb" sirve para configurar el tipo de DataStore que se utilizará, en este caso se indica que la base de datos es de tipo MongoDB.
+* La propiedad roles, sirve para definir los roes que se utilizaran dentro de la aplicación.
+* La propiedad eng.config.appURL="https://github.com/SWBForms2" es una liga a la aplicación.
+* La propiedad eng.config.appName="SWBForms" permite establecer el nuevo nombre para nuestra aplicación.
+* La propiedad eng.config.appSkin="skin-blue" sirve para indicar el color de la interfaz, puede ser skin-green o skin-blue.
+* La propiedad eng.config.version=1.0 es para indicar la versión de la aplicación.
+* La propiedad eng.config.compileDS=false sirve para compilar la definición de "admin_db.js" de la aplicación definida del modelo en los DataSorces.
 
-La propiedad eng.config.appName="SWBForms" permite establecer el nuevo nombre para nuestra aplicación.
+También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. 
 
 El archivo app_datasource.js es nuestro archivo para codificar DataSources, Validators, ValueMaps, etc. La Figura 2, muestra el archivo app_datasource.js.
 
