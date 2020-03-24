@@ -4,42 +4,49 @@ Entonces, el primer paso para la creación de un formulario mediante SWBForms, e
 Una vez creado el DataSource, es posible visualizar todas las propiedades que lo componen en Data Manager > DataSources > DataProperties.
 
 ![Figura 1. Ejemplo de uso de la instrucción eng.createForm para la creación de un formulario en SWBForms.](img/dataprop24.png)
+_**Figura 1**. Ejemplo de uso de la instrucción eng.createForm para la creación de un formulario en SWBForms._
 
 Es posible modificar los atributos de una propiedad, haciendo doble clic en cualquier punto del renglón sombreado.
 
 ![Figura 2. Modificar una propiedad.](img/dataprop25.png)
-
+_**Figura 2**. Modificar una propiedad._
 
 Lo mismo para el caso de los atributos extendidos, expandimos el cuadro deslizable, como se muestra en la Figura 3 y hacemos doble clic en el atributo a modificar. Para el caso de agregar uno nuevo, empleamos el botón + con el que ya estamos familiarizados.
 
 ![Figura 3. Modificar los atributos extendidos de una propiedad.](img/dataprop26.png)
+_**Figura 3**. Modificar los atributos extendidos de una propiedad._
 
 Para ejemplificar cómo se crean los formularios asociados a DataSources, consideremos la creación de un formulario para gestionar los departamentos de la organización. Para crear este formulario y en general cualquier formulario en SWBForms se hace uso de la etiqueta eng.createForm.
 
 ![Figura 4. Ejemplo de uso de la instrucción eng.createForm para la creación de un formulario en SWBForms.](img/dataprop7.png)
+_**Figura 4**. Ejemplo de uso de la instrucción eng.createForm para la creación de un formulario en SWBForms._
 
 Como se puede observar en la Figura 4, la instrucción eng.createForm termina en la última instrucción donde se define el dataSource asociado al formulario, en este ejemplo, Departamento. 
 
 ### Etiqueta fields
 
-En la Figura 3, se puede observar adicionalmente la operación de la etiqueta fields que define qué campos serán visibles dentro de un formulario de los definidos en la fuente de datos asociada al formulario.
+En la Figura 5, se puede observar adicionalmente la operación de la etiqueta fields que define qué campos serán visibles dentro de un formulario de los definidos en la fuente de datos asociada al formulario.
 
-![Figura 3. Uso de campo fields para la definición de los campos a desplegar en un formulario. ](img/dataprop8.png)
+![Figura 5. Uso de campo fields para la definición de los campos a desplegar en un formulario.](img/dataprop8.png)
+_**Figura 5**. Uso de campo fields para la definición de los campos a desplegar en un formulario._
 
 Si la etiqueta fields es omitida, el formulario tendrá como campos todos los datos definidos en la fuente de datos asociada al formulario, en este ejemplo “Product”, ver figura 43 y 45. En la figura 45 se muestra la definición completa de la clase Product que se ocupa para almacenar los datos de los productos que se comercializan en el sistema de conveniencia que se desarrolla a lo largo de este manual.
 
-![Figura 9. Definición de la fuente de datos Product.](img/dataprop9.png)
+![Figura 6. Definición del DataSource Product.](img/dataprop9.png)
+_**Figura 6**. Definición del DataSource Product._
 
 ### Etiqueta links
 
 La etiqueta links permite asociar diversas fuentes de datos en un mismo formulario, de esta forma por ejemplo con el código de la figura 46 es posible vincular las fuentes de datos Product, OptionalProductData y ProductPrice. Con esta vinculación se puede manejar en distintas fuentes de datos información relacionada como la información de un producto, obteniéndose con esto una mayor flexibilidad en el desarrollo de aplicaciones Web.
 
-![Figura 10. Uso de la etiqueta links para la vinculación de múltiples fuentes de datos ](img/dataprop10.png)
+![Figura 7. Uso de la etiqueta links para la vinculación de múltiples fuentes de datos.](img/dataprop10.png)
+_**Figura 7**. Uso de la etiqueta links para la vinculación de múltiples fuentes de datos._
 
-En las figuras 11 y 12 se puede apreciar la integración del código previamente comentado que en su conjunto permite la creación del formulario de la figura 38. Este formulario permite  el alta y edición de los datos de los productos que se venden en una tienda de conveniencia. 
+En las figuras 8 y 9 se puede apreciar la integración del código previamente comentado que en su conjunto permite la creación del formulario de la figura 38. Este formulario permite  el alta y edición de los datos de los productos que se venden en una tienda de conveniencia. 
 
-![Figura 11. Código completo para la creación del formulario de alta y edición de productos de la tienda de conveniencia, parte 1. ](img/dataprop11.png)
-![Figura 12. Código completo para la creación del formulario de alta y edición de productos de la tienda de conveniencia, parte 2. ](img/dataprop12.png)
+![](img/dataprop11.png)
+![](img/dataprop12.png)
+_**Figura 8**. Código completo para la creación del formulario de alta y edición de productos de la tienda de conveniencia, parte 1._
 
 ### stype
 
