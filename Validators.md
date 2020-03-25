@@ -1,8 +1,9 @@
 Típicamente, antes de enviar un formulario, SWBForms valida de manera automática los valores del formulario de acuerdo a ciertas restricciones que obedecen a reglas de negocio. Estas restricciones se pueden especificar para cada elemento del formulario. Estas restricciones se conocen como Validators en SWBForms. La validación de estas restricciones, del lado del cliente, puede detectar muchos errores de entrada comunes antes de enviar los datos al servidor, mejorando la capacidad de respuesta de la aplicación y simplificando la programación del lado del servidor. 
 
-Existen dos manera de realizar la validación de restricciones en un formulario, el primero es cuando un campo validado pierde el foco por acción del usuario y el segundo cuando el usuario intenta enviar los datos del formulario. En cada uno de los casos, SWBForms valida automáticamente los valores del formulario y:
-• Envía el formulario
-• Aparecen mensajes de error en cualquier elemento cuyos valores causaron errores de validación.
+Existen dos maneras de realizar la validación de restricciones en un formulario, el primero es cuando un campo validado pierde el foco por acción del usuario y el segundo cuando el usuario intenta enviar los datos del formulario. En cada uno de los casos, SWBForms valida automáticamente los valores del formulario y:
+
+*  Envía el formulario
+*  Aparecen mensajes de error en cualquier elemento cuyos valores causaron errores de validación.
 
 La etiqueta eng.validator permite definir restricciones en los valores y el formato de los valores que un usuario puede introducir en un campo. Por ejemplo, en la Figura 1, se muestra un script del uso de la etiqueta eng.validators que se aplica para restringir lo valores posibles de un campo de correo electrónico y define un mensaje de error si el usuario no cumple con las reglas de formación de una dirección de correo electrónico. Para indicar los valores y el formato de un campo se hace uso de expresiones regulares.
 
