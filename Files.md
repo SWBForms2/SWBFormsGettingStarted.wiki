@@ -35,15 +35,22 @@ Para personalizar nuestra aplicación con el nombre de la aplicación, modificar
 
 También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. En la Figura 2 se muestra el contenido de este archivo.
 
-El archivo app_catalogs.js se encuentran definiciones de validadores y de catálogos. Aquí se pueden agregar más validadores o catálogos según se requiera.
-
 ![Archivo app_config.ds.](img/files2.png)
 _**Figura 2.** Archivo app_config.ds._
+
+
+El archivo app_catalogs.js se encuentran definiciones de Validators y de catálogos. Aquí se pueden agregar más Validators o catálogos según se requiera.
 
 El archivo app_datasource.js es nuestro archivo para codificar DataSources, Validators, ValueMaps, etc. La Figura 3, muestra el archivo app_datasource.js.
 
 ![Archivo app_datasource.js.](img/files3.png)
 _**Figura 3.** Archivo app_datasource.js_
+
+Archivos que se encuentran dentro de la carpeta de Admin/jsp son los que se utilizan para el funcionamiento de la aplicación.
+
+### Carpeta API
+
+Contiene el archivo de getData.jsp que nos permite obtener datos a través de un token de autenticación, un topic y tipo de contenido de la forma siguiente: GET **_/api/getData/[Authentication Token]/[Topic]/[Content_Type]_**
 
 ### global_base.js
 
