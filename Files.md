@@ -50,7 +50,9 @@ Archivos que se encuentran dentro de la carpeta de Admin/jsp son los que se util
 
 ### Carpeta API
 
-Contiene el archivo de getData.jsp que nos permite obtener datos a través de un token de autenticación, un topic y tipo de contenido de la forma siguiente: GET **_/api/getData/[Authentication Token]/[Topic]/[Content_Type]_**
+Contiene el archivo de getData.jsp que nos permite obtener datos a través de un token de autenticación, un topic y tipo de contenido de la forma siguiente: 
+
+* GET **_/api/getData/[Authentication Token]/[Topic]/[Content_Type]_**
 
 ### global_base.js
 
