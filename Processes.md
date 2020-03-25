@@ -41,7 +41,7 @@ _**Figura 4**. El DataSource subyacente del proceso, también se establece en la
 Un estado simple es aquél sin subestructura. No tener subestructura significa que el estado se puede representar internamente con un valor numérico entero o literal, esto se establece en la propiedad Valor del mismo estado, la Figura 5 muestra la columna Valor.
 
 ![Figura 5. Transiciones de un proceso de negocio.](img/process4.png)
-_**Figura 5**. En la columna Valor establecemos los valores para cada estado._
+_**Figura 5**. En la columna Valor se han establecido los valores de cada estado como valores literales: SOLICITADO, APROBADO, VALIDADO, RECOGIDO, ENTREGADO, CANCELADO Y RECHAZADO, respectivamente._
 
 ### La pestaña Transiciones
 
