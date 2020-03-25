@@ -66,10 +66,32 @@ Contiene archivos de configuración de la aplicación Web, como el archivo web.x
 
 ### Archivo global_base.js
 
-El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite establecer el nombre de la base de datos y el Data Store o motor de base de datos.
+El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite establecer el nombre de la base de datos y el tipo de Data Store o motor de base de datos.
 
 Otra característica importante que encontramos en este archivo es la configuración del servidor de correos para nuestra aplicación web.
 
 ![Archivo global_base.js.](img/files5.png)
 _**Figura 5.** Archivo global_base.js_
 
+En este mismo archivo se define las bases de datos que se van a utilizar, es decir, el DataStore, puede ser uno o varios.
+
+`//******* DataStores ***************
+eng.dataStores["mongodb"] = {
+    host: "localhost",
+    port: 27017,
+    //clientURI="mongodb://user1:pwd1@host1/?authSource=db1&ssl=true",                              //Connection by clientURI
+    //clientURI: "mongodb://XXXXXXXX.documents.azure.com:10255/?ssl=true&replicaSet=globaldb",      //CosmosDB  Microsoft
+    //envHost="host";                                                                               //host defined by enviroment variable
+    //envPort="port";                                                                               //port defined by enviroment variable
+    //envClientURI="clientURI";                                                                     //clientURI defined by enviroment variable
+    class: "org.semanticwb.datamanager.datastore.DataStoreMongo",
+};
+
+//******* DataStores ***************
+eng.dataStores["embedmongodb"] = {
+    host: "localhost",
+    port: 27017,
+    dbPath: "{appPath}/../embedmongo",
+    dbDataPath: "{appPath}/../embedmongo/data",  
+    class: "org.semanticwb.datamanager.datastore.DataStoreEmbedMongo"
+};`
