@@ -5,7 +5,7 @@ Todo un sistema de información puede visualizarse como un proceso de alto nivel
 **SWBForms** permite implementar los procesos de negocio por medio de **Process Manager**, definiendo las funciones con la ayuda de flujos de datos de entrada y salida. Los procesos de **SWBForms** son máquinas de estado que transforman el valor de los datos de los procesos de negocio en una intefaz agradable y fácilmente usable. La Figura 1, muestra la pantalla principal de operación del proceso de negocio Solicitudes de Auto.
 
 ![Figura 1. Process Manager.](img/process0.png)
-_**Figura 1**. Process Manager._
+_**Figura 1**. Intefaz de operación del proceso de negocio Solicitudes de Auto._
 
 En la Figura 2, se puede apreciar la interfaz de **Process Manager**. Aquí, se muestra el listado de procesos de negocio del sistema. Cada proceso tiene un identificador único, un nombre, una descripción, al menos un flujo de datos de entrada y al menos un flujo de datos de salida.
 
