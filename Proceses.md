@@ -19,7 +19,7 @@ _**Figura 2**. Gestión de procesos con Process Manager. Aquí se aprecia tanto 
 En **SWBForms**, los flujos de datos de entrada se definen a través de formularios asociados a DataSources y los flujos de salida, son estados finales. La Figura 3, muestra que el proceso **Solicitud de Auto**, tiene asociado el **DataSource PrestamosAuto**.
 
 ![Figura 3. Proceso Solicitud de auto.](img/process3.png)
-_**Figura 3**. Proceso Solicitud de auto._
+_**Figura 3**. Proceso Solicitud de Auto._
 
 Process Manager, solicita un DataSource para generar el flujo de datos de entrada en base a el, de lo contrario es imposible producir una salida sin entrada.
 
