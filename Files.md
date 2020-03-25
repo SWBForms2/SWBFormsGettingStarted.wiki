@@ -73,7 +73,7 @@ Otra característica importante que encontramos en este archivo es la configurac
 ![Archivo global_base.js.](img/files5.png)
 _**Figura 5.** Archivo global_base.js_
 
-En este mismo archivo se define las bases de datos que se van a utilizar, es decir, el DataStore, puede ser uno o varios.  En la Figura 6 vemos ejemplos de la definición.
+En este mismo archivo se define las bases de datos que se van a utilizar, es decir, el DataStore, puede ser uno o varios.  En la Figura 6 podemos ver ejemplos de la definición.
 
 ![Archivo global_base.js - Definiciones de DataStore.](img/files6.png)
 _**Figura 6.** Archivo global_base.js - Definiciones de DataStore._
