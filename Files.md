@@ -35,6 +35,8 @@ Para personalizar nuestra aplicación con el nombre de la aplicación, modificar
 
 También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. En la Figura 2 se muestra el contenido de este archivo.
 
+El archivo app_catalogs.js se encuentran definiciones de validadores y de catálogos. Aquí se pueden agregar más validadores o catálogos según se requiera.
+
 ![Archivo app_config.ds.](img/files2.png)
 _**Figura 2.** Archivo app_config.ds._
 
