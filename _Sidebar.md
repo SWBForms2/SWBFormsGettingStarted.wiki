@@ -31,7 +31,7 @@
 
 **Process Manager**
 
-* [Processes](/SWBForms2/SWBFormsGettingStarted/wiki/Proceses)
+* [Processes](/SWBForms2/SWBFormsGettingStarted/wiki/Processes)
 
 **Documentation**
 
