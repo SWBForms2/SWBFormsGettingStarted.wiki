@@ -3,6 +3,7 @@
 Vamos a ver los elementos básicos de SWBForms. Al iniciar sesión en SWBForms aparece una pantalla inicial como esta:
 
 ![Figura 1. SWBForms.](img/basics1.png)
+_**Figura 1**. SWBForms._
 
 Empezaremos con los componentes fundamentales, de esta forma conoceremos los nombres de los diferentes elementos y será más fácil entender el resto del manual. La pantalla anterior puede no coincidir exactamente con la que ves en tu computadora, ya que eso depende de la distribución del war.
 
@@ -11,6 +12,7 @@ Empezaremos con los componentes fundamentales, de esta forma conoceremos los nom
 Contiene la estructura de opciones que se agregan desde la paleta Programación. Cuando agregamos opciones de menú se visualizan en esta área, una vez refrescada la pantalla.
 
 ![Figura 2. SWBForms.](img/basics2.png)
+_**Figura 2**. Partes de SWBForms._
 
 ### Área de trabajo
 
@@ -31,6 +33,7 @@ Un DataSource representa un concepto o entidad, como los sustantivos en un domin
 Pongamos un ejemplo para ilustrar lo antes dicho, supongamos un DataSource llamado Producto. Cada vez que se crea un nuevo producto a partir del DataSource Producto estamos creando una instancia de ese DataSource. Un producto tiene: nombre del producto, clave de producto, número de lote, costo, precio público, peso, tamaño, color, etc. Todos estos datos son las propiedades del producto y constituyen el estado de ese producto en particular.
 
 ![Figura 3. DataObject.](img/basics3.png)
+_**Figura 3**. DataSources en SWBForm._
 
 ### Base de Datos MongoDB
 
