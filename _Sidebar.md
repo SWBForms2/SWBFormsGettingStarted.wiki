@@ -48,7 +48,7 @@
 
 **Documentos del servidor**
 
-* [Archivos de sistema](/SWBForms2/SWBFormsGettingStarted/wiki/Files)
+* [Files](/SWBForms2/SWBFormsGettingStarted/wiki/Files)
 
 **Ejercicio**
 
