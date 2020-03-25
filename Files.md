@@ -73,25 +73,7 @@ Otra característica importante que encontramos en este archivo es la configurac
 ![Archivo global_base.js.](img/files5.png)
 _**Figura 5.** Archivo global_base.js_
 
-En este mismo archivo se define las bases de datos que se van a utilizar, es decir, el DataStore, puede ser uno o varios.
+En este mismo archivo se define las bases de datos que se van a utilizar, es decir, el DataStore, puede ser uno o varios.  En la Figura 6 vemos ejemplos de la definición.
 
-`//******* DataStores ***************
-eng.dataStores["mongodb"] = {
-    host: "localhost",
-    port: 27017,
-    //clientURI="mongodb://user1:pwd1@host1/?authSource=db1&ssl=true",                              //Connection by clientURI
-    //clientURI: "mongodb://XXXXXXXX.documents.azure.com:10255/?ssl=true&replicaSet=globaldb",      //CosmosDB  Microsoft
-    //envHost="host";                                                                               //host defined by enviroment variable
-    //envPort="port";                                                                               //port defined by enviroment variable
-    //envClientURI="clientURI";                                                                     //clientURI defined by enviroment variable
-    class: "org.semanticwb.datamanager.datastore.DataStoreMongo",
-};
-
-//******* DataStores ***************
-eng.dataStores["embedmongodb"] = {
-    host: "localhost",
-    port: 27017,
-    dbPath: "{appPath}/../embedmongo",
-    dbDataPath: "{appPath}/../embedmongo/data",  
-    class: "org.semanticwb.datamanager.datastore.DataStoreEmbedMongo"
-};`
+![Archivo global_base.js - Definiciones de DataStore.](img/files5.png)
+_**Figura 5.** Archivo global_base.js - Definiciones de DataStore._
