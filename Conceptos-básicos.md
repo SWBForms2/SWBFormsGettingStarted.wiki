@@ -12,7 +12,7 @@ Empezaremos con los componentes fundamentales, de esta forma conoceremos los nom
 Contiene la estructura de opciones que se agregan desde la paleta Programación. Cuando agregamos opciones de menú se visualizan en esta área, una vez refrescada la pantalla.
 
 ![Figura 2. SWBForms.](img/basics2.png)
-_**Figura 2**. Partes de SWBForms._
+_**Figura 2**. Partes de SWBForms: Menú principal, Área de trabajo, Ficha de Programación._
 
 ### Área de trabajo
 
