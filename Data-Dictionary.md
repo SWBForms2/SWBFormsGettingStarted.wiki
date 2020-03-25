@@ -6,7 +6,8 @@ Store o Data Store, es el almacén de datos que compone el punto de partida para
 
 Si los analistas desean conocer cuántos caracteres abarca un determinado dato o qué propiedad emplea para mostrarse en la aplicación, o dónde se utiliza, encontrarán las respuestas en el diccionario de datos generado de manera automática y de forma apropiada por SWBForms. La Figura 1, muestra el Data Dictionary de nuestra aplicación.
 
-![Data Dictionary de la Aplicación Solicitud de Autos.](img/dd1.png)
+![Figura 1. Data Dictionary de la Aplicación Solicitud de Autos.](img/dd1.png)
+_**Figura 1**. Data Dictionary de la Aplicación Solicitud de Autos._
 
 El diccionario de datos, auxilia a los analistas que participan en la determinación de los requerimientos de sistemas para verificar su trazo.
 
@@ -18,6 +19,7 @@ Cuando se han identificado los datos elementales, en la definición de las propi
 
 Para ello, recordemos que contamos con la sección DataProperties, que nos despliega el listado de todas las propiedades de los DataSources del sistema. Vease la Figura 2.
 
-![SWBForms genera de manera automática el Data Dictionary de la Aplicación Solicitud de Autos.](img/dd2.png)
+![Figura 2. SWBForms genera de manera automática el Data Dictionary de la Aplicación Solicitud de Autos.](img/dd2.png)
+_**Figura 2**. SWBForms genera de manera automática el Data Dictionary de la Aplicación Solicitud de Autos._
 
 Cada entrada en el diccionario consiste de un conjunto de detalles que describen los datos utilizados o producidos por el sistema.
