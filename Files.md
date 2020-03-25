@@ -61,7 +61,8 @@ Contiene archivos que nos brindan utilerías como permitir una sesión sin usuar
 ![Carpeta Utils.](img/files4.png)
 _**Figura 4.** Lista de archivos en la carpeta Utils_
 
-### Carpeta WEB-INF/global_base.js
+### Carpeta WEB-INF
+
 Contiene archivos de configuración de la aplicación Web, como el archivo web.xml, global_base.js, global.js, admindb.json y un jar que tiene librerías utilizadas para la interfaz de la aplicación.
 
 ### Archivo global_base.js
