@@ -17,22 +17,56 @@ Los archivos de aplicación, se encuentrán en:
 
 Por supuesto que no existe una delimitación rigurosa en esta clasificación, existen algunos archivos de aplicación que se encontrarán en algunas carpetas de sistema.
 
+### Carpeta Admin
+
+Aquí se encuentran archivos de login.jsp, passwordRecovery.jsp, register.jsp y validator.jsp. Estos son utilizados para la validación de las credenciales del usuario, para la recuperación de contraseña del usuario, para el registro de nuevos usuarios y para validaciónes.
+
 ### Personalización de la aplicación web
 
-Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js.
+Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js que se localiza dentro de la carpeta "Admin/ds".
+* La propiedad _modelid="SWBForms" sirve para indicar el nombre del modelo o base de datos a utilizar.
+* La propiedad _dataStore="mongodb" sirve para configurar el tipo de DataStore que se utilizará, en este caso se indica que la base de datos es de tipo MongoDB.
+* La propiedad roles, sirve para definir los roes que se utilizaran dentro de la aplicación.
+* La propiedad eng.config.appURL="https://github.com/SWBForms2" es una liga a la aplicación.
+* La propiedad eng.config.appName="SWBForms" permite establecer el nuevo nombre para nuestra aplicación.
+* La propiedad eng.config.appSkin="skin-blue" sirve para indicar el color de la interfaz, puede ser skin-green o skin-blue.
+* La propiedad eng.config.version=1.0 es para indicar la versión de la aplicación.
+* La propiedad eng.config.compileDS=false sirve para compilar la definición de "admin_db.js" de la aplicación definida del modelo en los DataSorces.
 
-La propiedad eng.config.appName="SWBForms" permite establecer el nuevo nombre para nuestra aplicación.
+También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. En la Figura 2 se muestra el contenido de este archivo.
 
-El archivo app_datasource.js es nuestro archivo para codificar DataSources, Validators, ValueMaps, etc. La Figura 2, muestra el archivo app_datasource.js.
+![Archivo app_config.ds.](img/files2.png)
+_**Figura 2.** Archivo app_config.ds._
 
-![Archivo app_datasource.js.](img/files2.png)
-_**Figura 2.** Archivo app_datasource.js_
 
-### global_base.js
+El archivo app_catalogs.js se encuentran definiciones de Validators y de catálogos. Aquí se pueden agregar más Validators o catálogos según se requiera.
+
+El archivo app_datasource.js es nuestro archivo para codificar DataSources, Validators, ValueMaps, etc. La Figura 3, muestra el archivo app_datasource.js.
+
+![Archivo app_datasource.js.](img/files3.png)
+_**Figura 3.** Archivo app_datasource.js_
+
+Archivos que se encuentran dentro de la carpeta de Admin/jsp son los que se utilizan para el funcionamiento de la aplicación.
+
+### Carpeta API
+
+Contiene el archivo de getData.jsp que nos permite obtener datos a través de un token de autenticación, un topic y tipo de contenido de la forma siguiente: 
+
+* GET **_/api/getData/[Authentication Token]/[Topic]/[Content_Type]_**
+
+Carpeta Utils
+
+Contiene archivos que nos brindan utilerías como permitir una sesión sin usuario para revisar configuraciones de la aplicación en general, también existen herramientas para la creación de un usuario administrador, exportación e importación de datos de la aplicación y de datos de la administración. Existen herramientas de monitoreo y de revisión de threads. En la Figura 4 se muestra el listado de archivos dentro de esta carpeta.
+
+![Carpeta Utils.](img/files4.png)
+_**Figura 4.** Lista de archivos en la carpeta Utils_
+
+### WEB-INF/global_base.js
 
 El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite establecer el nombre de la base de datos y el Data Store o motor de base de datos.
 
 Otra característica importante que encontramos en este archivo es la configuración del servidor de correos para nuestra aplicación web.
 
-![Archivo app_datasource.js.](img/files3.png)
-_**Figura 3.** Archivo app_datasource.js_
+![Archivo global_base.js.](img/files5.png)
+_**Figura 5.** Archivo global_base.js_
+
