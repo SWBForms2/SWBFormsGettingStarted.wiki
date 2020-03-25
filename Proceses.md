@@ -14,7 +14,7 @@ Un flujo de datos es una única pieza de dato, por ejemplo fecha de inicio, o un
 Cada proceso debe crear al menos un flujo de datos de salida, porque si no hay salida, el proceso no hace nada.
 
 ![Figura 2. Process Manager.](img/process2.png)
-_**Figura 2**. Process Manager._
+_**Figura 2**. Gestión de procesos con Process Manager. Aquí se aprecia tanto la vista de usuario final como la del programador._
 
 En **SWBForms**, los flujos de datos de entrada se definen a través de formularios asociados a DataSources y los flujos de salida, son estados finales. La Figura 3, muestra que el proceso **Solicitud de Auto**, tiene asociado el **DataSource PrestamosAuto**.
 
