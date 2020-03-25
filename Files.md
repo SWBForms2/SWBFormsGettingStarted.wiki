@@ -24,20 +24,19 @@ Aquí se encuentran archivos de login.jsp, passwordRecovery.jsp, register.jsp y 
 ### Personalización de la aplicación web
 
 Para personalizar nuestra aplicación con el nombre de la aplicación, modificaremos el archivo app_config.js que se localiza dentro de la carpeta "Admin/ds".
-* La propiedad _modelid="SWBForms" sirve para indicar el nombre del modelo o base de datos a utilizar.
-* La propiedad _dataStore="mongodb" sirve para configurar el tipo de DataStore que se utilizará, en este caso se indica que la base de datos es de tipo MongoDB.
-* La propiedad roles, sirve para definir los roes que se utilizaran dentro de la aplicación.
-* La propiedad eng.config.appURL="https://github.com/SWBForms2" es una liga a la aplicación.
-* La propiedad eng.config.appName="SWBForms" permite establecer el nuevo nombre para nuestra aplicación.
-* La propiedad eng.config.appSkin="skin-blue" sirve para indicar el color de la interfaz, puede ser skin-green o skin-blue.
-* La propiedad eng.config.version=1.0 es para indicar la versión de la aplicación.
-* La propiedad eng.config.compileDS=false sirve para compilar la definición de "admin_db.js" de la aplicación definida del modelo en los DataSorces.
+* La propiedad **_modelid="SWBForms"** sirve para indicar el nombre del modelo o base de datos a utilizar.
+* La propiedad **_dataStore="mongodb"** sirve para configurar el tipo de DataStore que se utilizará, en este caso se indica que la base de datos es de tipo MongoDB.
+* La propiedad **roles**, sirve para definir los roes que se utilizaran dentro de la aplicación.
+* La propiedad **eng.config.appURL="https://github.com/SWBForms2"** es una liga a la aplicación.
+* La propiedad **eng.config.appName="SWBForms"** permite establecer el nuevo nombre para nuestra aplicación.
+* La propiedad **eng.config.appSkin="skin-blue"** sirve para indicar el color de la interfaz, puede ser skin-green o skin-blue.
+* La propiedad **eng.config.version=1.0** es para indicar la versión de la aplicación.
+* La propiedad **eng.config.compileDS=false** sirve para compilar la definición de "admin_db.js" de la aplicación definida del modelo en los DataSorces.
 
 También se pueden configurar otros parámetros de la aplicación. Como el tipo de autenticación del usuario, esta podría ser "DEFAULT" o "LDAP", si es de tipo "LDAP" se tendrían que configurar los parámetros que se describen en el mismo archivo. En la Figura 2 se muestra el contenido de este archivo.
 
 ![Archivo app_config.ds.](img/files2.png)
 _**Figura 2.** Archivo app_config.ds._
-
 
 El archivo app_catalogs.js se encuentran definiciones de Validators y de catálogos. Aquí se pueden agregar más Validators o catálogos según se requiera.
 
