@@ -32,7 +32,7 @@ Se deberá contar con un DataSource llamado Producto. Cada vez que se crea un nu
 
 Además, se deberá definir un elemento de menú Producto, dentro de la jerarquía Catálogos.
 
-En la Figura 1, se muestra como se deberá ver la pantalla principal del sistema, como mínimo.
+En la Figura 3, se muestra como se deberá ver la pantalla principal del sistema, como mínimo.
 
 ![Figura 3. Pantalla principal del sistema de venta de productos de una tienda de conveniencia.](img/ejercicio1.png)
 _**Figura 3**. Pantalla principal del sistema de venta de productos de una tienda de conveniencia._
