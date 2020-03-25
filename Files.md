@@ -54,12 +54,19 @@ Contiene el archivo de getData.jsp que nos permite obtener datos a través de un
 
 * GET **_/api/getData/[Authentication Token]/[Topic]/[Content_Type]_**
 
-### global_base.js
+Carpeta Utils
+
+Contiene archivos que nos brindan utilerías como permitir una sesión sin usuario para revisar configuraciones de la aplicación en general, también existen herramientas para la creación de un usuario administrador, exportación e importación de datos de la aplicación y de datos de la administración. Existen herramientas de monitoreo y de revisión de threads. En la Figura 4 se muestra el listado de archivos dentro de esta carpeta.
+
+![Carpeta Utils.](img/files4.png)
+_**Figura 4.** Lista de archivos en la carpeta Utils_
+
+### WEB-INF/global_base.js
 
 El archivo global_base.js, se ubica dentro de la carpeta WEB-INF y nos permite establecer el nombre de la base de datos y el Data Store o motor de base de datos.
 
 Otra característica importante que encontramos en este archivo es la configuración del servidor de correos para nuestra aplicación web.
 
-![Archivo global_base.js.](img/files4.png)
-_**Figura 4.** Archivo global_base.js_
+![Archivo global_base.js.](img/files5.png)
+_**Figura 5.** Archivo global_base.js_
 
