@@ -1,6 +1,6 @@
 Típicamente, antes de enviar un formulario, SWBForms valida de manera automática los valores del formulario de acuerdo a ciertas restricciones que obedecen a reglas de negocio. Estas restricciones se pueden especificar para cada elemento del formulario. Estas restricciones se conocen como Validators en SWBForms. La validación de estas restricciones, del lado del cliente, puede detectar muchos errores de entrada comunes antes de enviar los datos al servidor, mejorando la capacidad de respuesta de la aplicación y simplificando la programación del lado del servidor. 
 
-Existen dos maneras de realizar la validación de restricciones en un formulario, el primero es cuando un campo validado pierde el foco por acción del usuario y el segundo cuando el usuario intenta enviar los datos del formulario. En cada uno de los casos, SWBForms valida automáticamente los valores del formulario y aparecen mensajes de error en cualquier elemento cuyos valores causaron errores de validación.
+Existen dos maneras de realizar la validación de restricciones en un formulario, la primera es cuando un campo validado pierde el foco por acción del usuario y la segunda cuando el usuario intenta enviar los datos del formulario. En cada uno de los casos, SWBForms valida automáticamente los valores del formulario y aparecen mensajes de error en cualquier elemento cuyos valores causaron errores de validación.
 
 La etiqueta eng.validator permite definir restricciones en los valores y el formato de los valores que un usuario puede introducir en un campo. Por ejemplo, en la Figura 1, se muestra un script del uso de la etiqueta eng.validators que se aplica para restringir lo valores posibles de un campo de correo electrónico y define un mensaje de error si el usuario no cumple con las reglas de formación de una dirección de correo electrónico. Para indicar los valores y el formato de un campo se hace uso de expresiones regulares.
 
@@ -16,12 +16,12 @@ La validación más común de un campo de entrada del formulario es garantizar q
 
 required: true|false		Indica si el campo debe contener un valor no vacío o no.
 
-SWBForms a través de la plataforma permite agregar validaciones de una forma sencilla, esta es por medio del Menu del Programador. En la siguiente imagen se muestra en dónde se pueden agregar las validaciones dentro del menú Data Manager / Validators.
+SWBForms a través de la plataforma permite agregar validaciones de una forma sencilla, ésta es por medio del Menu del Programador. En la siguiente imagen se muestra en dónde se pueden agregar las validaciones dentro del menú Data Manager / Validators.
 
 ![Figura 3. Lista de validaciones existentes y definición de nuevas validaciones.](img/validator3.png)
 _**Figura 3.** Lista de validaciones existentes y definición de nuevas validaciones._
 
-Existen una lista de validaciones predefinidas con el fin de hacer más fácil su uso como un tipo de dato en específico, como un número o una cadena, que cumpla también con una expresión regular o que se encuentre un valor en dentro de cierto rango.
+Existe una lista de validaciones predefinidas con el fin de hacer más fácil su uso como un tipo de dato en específico, como un número o una cadena, que cumpla también con una expresión regular o que se encuentre un valor dentro de cierto rango.
 
 ![Figura 4. Lista de validaciones predefinidas.](img/validator4.png)
 _**Figura 4.** Lista de validaciones predefinidas._
