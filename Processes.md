@@ -21,13 +21,13 @@ En **SWBForms**, los flujos de datos de entrada se definen a través de formular
 ![Figura 3. Proceso Solicitud de auto.](img/process3.png)
 _**Figura 3**. Proceso Solicitud de Auto._
 
-Process Manager, solicita un DataSource para generar el flujo de datos de entrada en base a el, de lo contrario es imposible producir una salida sin entrada.
+Process Manager, solicita un DataSource para generar el flujo de datos de entrada en base a él, de lo contrario es imposible producir una salida sin entrada.
 
 Una vez creado el proceso, SWBForms muestra tres pestañas adicionales a la pestaña Información, Estados, Transiciones y Diagrama, como se puede apreciar en la Figura 3.
 
 ## Definición de Estados y Transiciones
 
-Todos los procesos tienen un estado en un instante dado; el estado es el resultado de acciones previas realizadas por el proceso mismo. Un estado es una condición durante la vida de un proceso en la cual satisface alguna condición, realiza alguna acción, o espera un evento. El estado de un proceso puede ser caracterizado por el valor de uno o más de las propiedades del DataSource subyacente. Mirando el estado de un proceso podemos conocer cual es su situación. Es decir, estar en un estado depende de la existencia de un enlace a otro estado.
+Todos los procesos tienen un estado en un instante dado; el estado es el resultado de acciones previas realizadas por el proceso mismo. Un estado es una condición durante la vida de un proceso en la cual satisface alguna condición, realiza alguna acción, o espera un evento. El estado de un proceso puede ser caracterizado por el valor de una o más de las propiedades del DataSource subyacente. Mirando el estado de un proceso podemos conocer cuál es su situación. Es decir, estar en un estado depende de la existencia de un enlace a otro estado.
 
 ### Definición de Estados
 
@@ -95,4 +95,4 @@ Los efectos son acciones que se invocarán directamente como resultado de la tra
 ![Figura 12. Implementación de efecto de las transiciones de estado.](img/process14.png)
 _**Figura 12**. Implementación de efecto de las transiciones de estado._
 
-La implementación específica de cada uno de esto artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos.
+La implementación específica de cada uno de estos artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos, en las siguientes ligas DataProcessors y DataServices.
