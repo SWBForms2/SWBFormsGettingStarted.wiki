@@ -24,7 +24,7 @@ _**Figura 1**. Reporte Estado de resultados._
 El sistema contará con los reportes contables que se ilustran en la siguiente figura.
 
 ![Figura 2. Reporte contables.](img/ejercicio4.png)
-_**Figura 2**. Reporte contables._
+_**Figura 2**. Reportes contables: 1)Proyección Productos-Ingresos Mensuales. 2)Contabilidad._
 
 ### Notas de implementación
 
