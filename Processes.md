@@ -33,8 +33,7 @@ Todos los procesos tienen un estado en un instante dado; el estado es el resulta
 
 La pestaña Estados nos permite definir los estados de la máquina de estados que compone el proceso de negocio.
 
-Un estado simple es aquél sin subestructura. No tener subestructura significa que el estado
-no está dividido en regiones y que no hay subestados.
+Un estado simple es aquél sin subestructura. No tener subestructura significa que el estado se puede representar internamente con un valor numérico entero o literal.
 
 ### La pestaña Transiciones
 
