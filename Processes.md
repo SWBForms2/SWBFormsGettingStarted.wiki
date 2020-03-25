@@ -52,14 +52,13 @@ un efecto. Por último, se ejecuta la actividad de entrada del objetivo.
 ![Figura 5. Transición terminal.](img/process8.png)
 _**Figura 5**. Transición terminal._
 
-Si finalizan las actividades en un estado, entonces el resultado se conoce como
-transición de terminación. Este es el caso para la transición Entregar Auto, su estado destino es Entregado y no existe ninguna transición que lo tenga como estado origen. La Figura 6, ilustra este hecho. Algo análogo ocurre con las transiciones iniciales, no poseen estado origen.
+Si finalizan las actividades en un estado, entonces el resultado se conoce como transición de terminación. Este es el caso para la transición Entregar Auto, su estado destino es Entregado y no existe ninguna transición que lo tenga como estado origen. La Figura 6, ilustra este hecho. Algo análogo ocurre con las transiciones iniciales, no poseen estado origen.
 
 ![Figura 6. Transición terminal.](img/process10.png)
 _**Figura 6.** Una transición tiene un estado origen, un evento de transición, un guardián, un efecto y
 un estado destino._
 
-Como se ilustra en el Figura 6, para agregar una nueva transición, hacemos clic en el botón + . Algo parece es necesario para agregar una nueva acción a una transición existente. Es importante diferenciar cuando queremos crear una acción de una transición.
+Como se ilustra en la Figura 6, para agregar una nueva transición, hacemos clic en el botón + . Algo parecido es necesario realizar para agregar una nueva acción a una transición existente. Es importante diferenciar cuando queremos crear una acción de una transición, la Figura 7 lo ilustra.
 
 ![Figura 7. Agregar una nueva acción.](img/process9.png)
 _**Figura 7**. Agregar una nueva acción._
@@ -71,7 +70,7 @@ La pestaña Diagrama muestra el diagrama de estados del proceso de negocio. Los 
 ![Figura 8. Diagrama de Estados del Proceso de negocio Solicitud de Auto.](img/process6.png)
 _**Figura 8**. Diagrama de Estados del Proceso de negocio Solicitud de Auto._
 
-Las líneas dirigidas que representan las transiciones se rotula con el nombre de la transición. , evento opcional de disparo y el efecto.
+Las líneas dirigidas que representan las transiciones se rotulan con el nombre de la transición, evento opcional de disparo y el efecto.
 
 ### Restricciones y Condiciones
 
