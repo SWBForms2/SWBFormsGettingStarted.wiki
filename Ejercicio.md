@@ -18,11 +18,13 @@ El líder deberá cargar los layouts de la mercancía recibida, estos layout deb
 
 El sistema contará con un reporte de Estado de Resultados, como se muestra en la siguiente figura.
 
-![Reporte Estado de resultados.](img/ejercicio3.png)
+![Figura 1. Reporte Estado de resultados.](img/ejercicio3.png)
+_**Figura 1**. Reporte Estado de resultados._
 
 El sistema contará con los reportes contables que se ilustran en la siguiente figura.
 
-![Reporte contables.](img/ejercicio4.png)
+![Figura 2. Reporte contables.](img/ejercicio4.png)
+_**Figura 2**. Reporte contables._
 
 ### Notas de implementación
 
@@ -32,11 +34,13 @@ Además, se deberá definir un elemento de menú Producto, dentro de la jerarqu�
 
 En la Figura 1, se muestra como se deberá ver la pantalla principal del sistema, como mínimo.
 
-![Pantalla principal del sistema de venta de productos de una tienda de conveniencia.](img/ejercicio1.png)
+![Figura 3. Pantalla principal del sistema de venta de productos de una tienda de conveniencia.](img/ejercicio1.png)
+_**Figura 3**. Pantalla principal del sistema de venta de productos de una tienda de conveniencia._
 
 Para el desarrollo de aplicaciones, mediante **SWBForms**, se debe primero entender que en esta plataforma de existe una estrecha relación entre el diseño de un formulario y los datos que procesa por dicho formulario, el DataSource correspondiente.
 
-![Formulario para alta de un producto dentro del sistema de ventas de productos por internet de una tienda de conveniencia.](img/ejercicio2.png)
+![Figura 4. Formulario para alta de un producto dentro del sistema de ventas de productos por internet de una tienda de conveniencia.](img/ejercicio2.png)
+_**Figura 4**. Formulario para alta de un producto dentro del sistema de ventas de productos por internet de una tienda de conveniencia._
 
 Las implementaciones de integración de los dispositivos impresora de tickets y el datafono que forman parte de cada una de las terminales punto de venta, quedan fuera del alcance de este ejercicio. En tanto, se puede simular su funcionamiento con mensajes a consola. Lo mismo con la caja registradora (cajón del dinero), es posible simular su funcionamiento.
 
