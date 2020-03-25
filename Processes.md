@@ -95,4 +95,4 @@ Los efectos son acciones que se invocarán directamente como resultado de la tra
 ![Figura 12. Implementación de efecto de las transiciones de estado.](img/process14.png)
 _**Figura 12**. Implementación de efecto de las transiciones de estado._
 
-La implementación específica de cada uno de estos artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos, en las siguientes ligas DataProcessors y DataServices.
+La implementación específica de cada uno de estos artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos, en las siguientes ligas [DataProcessors](/SWBForms2/SWBFormsGettingStarted/wiki/DataProcessors), [DataServices](/SWBForms2/SWBFormsGettingStarted/wiki/DataServices).
