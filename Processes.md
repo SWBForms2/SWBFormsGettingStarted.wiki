@@ -7,7 +7,7 @@ Todo un sistema de información puede visualizarse como un proceso de alto nivel
 ![Figura 1. Process Manager.](img/process0.png)
 _**Figura 1**. Intefaz de operación del proceso de negocio Solicitudes de Auto._
 
-En la Figura 2, se puede apreciar la interfaz de **Process Manager**. Aquí, se muestra el listado de procesos de negocio del sistema. Cada proceso tiene un identificador único, un nombre, una descripción, al menos un flujo de datos de entrada y al menos un flujo de datos de salida.
+En la Figura 2, se puede apreciar la interfaz de **Process Manager**. Aquí, se muestra el listado de procesos de negocio del sistema, en su faceta de implementación. Cada proceso tiene un identificador único, un nombre, una descripción, al menos un flujo de datos de entrada y al menos un flujo de datos de salida.
 
 ![Figura 2. Process Manager.](img/process1.png)
 _**Figura 2**. Process Manager._
