@@ -52,7 +52,7 @@ _**Figura 8**. Código completo para la creación del formulario de alta y edici
 
 Como se puede observar en las figuras 9, 11 y 12, podemos observar el uso de la etiqueta stype la cual tiene varias funciones dentro de SWBForms. La primera de ellas es permitir que se visualicen múltiples formularios dentro de una pantalla mediante pestañas (las pestañas son elementos visuales que permiten intercambiar entre múltiples formularios en una misma página, ver figura 49),
 
-![Figura 9. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo.](img/dataprop123.png)
+![Figura 9. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo.](img/dataprop13.png)
 _**Figura 9**. Múltiples pestañas o tabs en un formulario, se resaltan las pestañas en rojo._
 
 Para desarrollar una pantalla como la que se muestra en la figura 49 que corresponde a la pantalla de alta y modificación de un producto de una tienda de conveniencia se hace uso de una instrucción stype como se indica en la Figura 14. 
