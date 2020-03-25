@@ -4,7 +4,8 @@ Todo un sistema de información puede visualizarse como un proceso de alto nivel
 
 **SWBForms** permite implementar los procesos de negocio por medio de **Process Manager**, definiendo las funciones con la ayuda de flujos de datos de entrada y salida. Los procesos de **SWBForms** son máquinas de estado que transforman el valor de los datos.
 
-![Figura 1. Procesos.](img/process1.png)
+![Figura 1. Process Manager.](img/process1.png)
+_**Figura 1**. Process Manager._
 
 En la Figura 1, se puede apreciar la interfaz de **Process Manager**. Aquí, se muestra el listado de procesos de negocio del sistema. Cada proceso tiene un identificador único, un nombre, una descripción, al menos un flujo de datos de entrada y al menos un flujo de datos de salida.
 
@@ -13,10 +14,12 @@ Un flujo de datos es una única pieza de dato, por ejemplo fecha de inicio, o un
 Cada proceso debe crear al menos un flujo de datos de salida, porque si no hay salida, el proceso no hace nada.
 
 ![Figura 2. Process Manager.](img/process2.png)
+_**Figura 2**. Process Manager._
 
 En **SWBForms**, los flujos de datos de entrada se definen a través de formularios asociados a DataSources y los flujos de salida, son estados finales. La Figura 3, muestra que el proceso **Solicitud de Auto**, tiene asociado el **DataSource PrestamosAuto**.
 
 ![Figura 3. Proceso Solicitud de auto.](img/process3.png)
+_**Figura 3**. Proceso Solicitud de auto._
 
 Process Manager, solicita un DataSource para generar el flujo de datos de entrada en base a el, de lo contrario es imposible producir una salida sin entrada.
 
@@ -37,7 +40,8 @@ no está dividido en regiones y que no hay subestados.
 
 Cada estado define una acción o actividad, es por esta razón que se conocen como estados de acción o estados de actividad. Cuando se completa la acción o la actividad de un estado, el flujo de control pasa inmediatamente al siguiente estado. Este flujo se especifica con transiciones que muestran el camino de un estado al siguiente. En SWBForms, las transiciones se definen como una línea dirigida, como se muestra en la Figura 4.
 
-![Figura 4. Transiciones.](img/process5.png)
+![Figura 4. Transiciones de un proceso de negocio.](img/process5.png)
+_**Figura 4**. Transiciones de un proceso de negocio._
 
 Una transición tiene un estado origen, un evento de transición, un guardián, un efecto y
 un estado destino. Antes de salir del estado origen, ocurre la actividad de salida. Cuando
@@ -46,21 +50,26 @@ para determinar si se toma la transición. Una transición tomada da como result
 un efecto. Por último, se ejecuta la actividad de entrada del objetivo.
 
 ![Figura 5. Transición terminal.](img/process8.png)
+_**Figura 5**. Transición terminal._
 
 Si finalizan las actividades en un estado, entonces el resultado se conoce como
 transición de terminación. Este es el caso para la transición Entregar Auto, su estado destino es Entregado y no existe ninguna transición que lo tenga como estado origen. La Figura 6, ilustra este hecho. Algo análogo ocurre con las transiciones iniciales, no poseen estado origen.
 
 ![Figura 6. Transición terminal.](img/process10.png)
+_**Figura 6.** Una transición tiene un estado origen, un evento de transición, un guardián, un efecto y
+un estado destino._
 
 Como se ilustra en el Figura 6, para agregar una nueva transición, hacemos clic en el botón + . Algo parece es necesario para agregar una nueva acción a una transición existente. Es importante diferenciar cuando queremos crear una acción de una transición.
 
 ![Figura 7. Agregar una nueva acción.](img/process9.png)
+_**Figura 7**. Agregar una nueva acción._
 
 ### Diagrama de estados
 
 La pestaña Diagrama muestra el diagrama de estados del proceso de negocio. Los Statechart también conocidos como Diagramas de Estado o Diagramas de Transición de Estado, muestran el comportamiento dinámico del proceso de negocio. El uso más efectivo de los Diagramas de Estado es definir los estados de un proceso. Las transiciones de estado de una alarma pueden ser críticas para comprender el comportamiento general del proceso de negocio.
 
 ![Figura 8. Diagrama de Estados del Proceso de negocio Solicitud de Auto.](img/process6.png)
+_**Figura 8**. Diagrama de Estados del Proceso de negocio Solicitud de Auto._
 
 Las líneas dirigidas que representan las transiciones se rotula con el nombre de la transición. , evento opcional de disparo y el efecto.
 
@@ -71,17 +80,21 @@ Al diseñar o mapear procesos con símbolos, por ejemplo BPMN, existen algunos q
 Como ya mencionamos, las transiciones desde un estado al siguiente se denotan por líneas con flechas. Una transición puede tener un disparador, un guardián y un efecto.
 
 ![Figura 9. Implementación de validadores de evento en las transiciones de estado.](img/process11.png)
+_**Figura 9**. Implementación de validadores de evento en las transiciones de estado._
 
 Típicamente, en SWBForms los disparadores son un eventos, un cambio en alguna condición, o el paso del tiempo; en SWBForms implementamos los disparadores por medio del DataProcessor del estado actual.
 
-![Figura 9. Formulario de la transiciones de estado.](img/process12.png)
+![Figura 10. Formulario de la transiciones de estado.](img/process12.png)
+_**Figura 10**. Formulario de la transiciones de estado._
 
 Los guardianes son condiciones que deben ser verdaderas para que el disparador cause la transición; en SWBForms podemos implementarlos por medio de JavaScript que se agrega al formulario de la transición. Otra posibilidad, es utilizar el DataProcessor del estado actual y realizar algún tipo de lógica contra el estado siguiente.
 
-![Figura 10. Implementación de guardas de las transiciones de estado.](img/process13.png)
+![Figura 11. Implementación de guardas de las transiciones de estado.](img/process13.png)
+_**Figura 11**. Implementación de guardas de las transiciones de estado._
 
 Los efectos son acciones que se invocarán directamente como resultado de la transición, sobre la instancia misma del DataSource, estos se implementan por medio del DataService del estado actual.
 
-![Figura 11. Implementación de efecto de las transiciones de estado.](img/process14.png)
+![Figura 12. Implementación de efecto de las transiciones de estado.](img/process14.png)
+_**Figura 12**. Implementación de efecto de las transiciones de estado._
 
 La implementación específica de cada uno de esto artefactos, se encuentran en este mismo Wiki, pueden ser consultadas para elaborarlos.
