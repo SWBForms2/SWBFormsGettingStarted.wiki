@@ -1,0 +1,4 @@
+Se utilizaron scripts de transformación para el mapeo de datos a una estructura definida que se utilizó en un proyecto. El Script de mapeo es en código de JavaScript, se hacía una extracción de datos, se guardaban todos los datos en una base de datos propia de la fuente de datos para después hacer un procesamiento de la información de cada registro utilizando el Script por cada fuente de datos, ya que manejaban los metadatos de diferente forma. Con ésto se transformaban los datos quedando todos de una misma forma para su despliegue. En la Figura 1 se muestra la aplicación en donde se administraban estos extractores y cada uno con su Script de transformación.  
+
+![Figura 1. Script de transformación](img/mapeo1.png)
+_**Figura 1.** Script de transformación_
