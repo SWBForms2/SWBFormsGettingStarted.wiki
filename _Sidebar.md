@@ -60,3 +60,4 @@
 * [Servicios REST](/SWBForms2/SWBFormsGettingStarted/wiki/Servicios-REST)
 * [LDAP](/SWBForms2/SWBFormsGettingStarted/wiki/LDAP)
 * [Múltiples perfiles](/SWBForms2/SWBFormsGettingStarted/wiki/M%C3%BAltiples-Perfiles)
+* [Notificaciones](/SWBForms2/SWBFormsGettingStarted/wiki/Notificaciones)
