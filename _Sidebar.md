@@ -62,3 +62,4 @@
 * [Múltiples perfiles](/SWBForms2/SWBFormsGettingStarted/wiki/M%C3%BAltiples-Perfiles)
 * [Notificaciones](/SWBForms2/SWBFormsGettingStarted/wiki/Notificaciones)
 * [Extractores](/SWBForms2/SWBFormsGettingStarted/wiki/Extractores)
+* [SemanticWebBuilder](/SWBForms2/SWBFormsGettingStarted/wiki/SemanticWebBuilder)
