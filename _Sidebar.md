@@ -55,3 +55,6 @@
 * [Actividad de evaluación](/SWBForms2/SWBFormsGettingStarted/wiki/Ejercicio)
 
 **[Prácticas Avanzadas](/SWBForms2/SWBFormsGettingStarted/wiki/Prácticas-Avanzadas)**
+
+* [ElasticSearch](/SWBForms2/SWBFormsGettingStarted/wiki/ElasticSearch)
+* [Múltiples perfiles](/SWBForms2/SWBFormsGettingStarted/wiki/M%C3%BAltiples-Perfiles)
