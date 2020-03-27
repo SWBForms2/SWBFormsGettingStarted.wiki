@@ -1,0 +1,3 @@
+Estos Extractores de datos se pueden definir a través de la misma herramienta y ser ejecutados cada determinado tiempo. Permitiendo recuperar información de servicios y actualizar información en la aplicación dependiendo de la información obtenida. En la siguiente liga se encuentra una mejor explicación de la definición y uso de los extractores.
+
+[Explicación de los Extractores de datos o DataExtractors](/SWBForms2/SWBFormsGettingStarted/wiki/DataExtractors)
