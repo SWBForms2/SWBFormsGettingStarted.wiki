@@ -63,3 +63,5 @@
 * [Notificaciones](/SWBForms2/SWBFormsGettingStarted/wiki/Notificaciones)
 * [Extractores](/SWBForms2/SWBFormsGettingStarted/wiki/Extractores)
 * [SemanticWebBuilder](/SWBForms2/SWBFormsGettingStarted/wiki/SemanticWebBuilder)
+* [Mapeo de Datos](/SWBForms2/SWBFormsGettingStarted/wiki/Mapeo-de-Datos)
+
