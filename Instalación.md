@@ -1,6 +1,6 @@
 Para instalar SWBForms en un ambiente local Windows, siga los siguientes pasos:
 
-1. Descargar el archivo de despliegue de SWBForms, SWBForms-1.0-SNAPSHOT.war, disponible en: https://github.com/SWBForms2/SWBFormsGettingStarted/tree/master/Sitios%20Demo
+1. Descargar el archivo de despliegue de SWBForms, SWBForms-1.0-SNAPSHOT.war, disponible en: [https://github.com/SWBForms2/SWBFormsGettingStarted/tree/master/Sitios Demo](https://github.com/SWBForms2/SWBFormsGettingStarted/tree/master/Sitios%20Demo)
 2. Expandir SWBForms-1.0-SNAPSHOT.war en el sistema de archivos local
 3. Crear un archivo de texto y nombrarlo ROOT.xml
 4. ROOT.xml debe contener únicamente la siguiente información:
