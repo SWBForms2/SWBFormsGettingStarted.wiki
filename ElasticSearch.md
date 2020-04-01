@@ -8,3 +8,12 @@ El API de ElasticSearch utilizado es la de Java en donde se mandaba a Indexar la
 
 ![Figura 2. Uso de API para indexar información.](img/elastic1.png)
 _**Figura 2.** Uso de API para indexar información._
+
+## Pasos para integrar SWBForms con ElasticSearch
+
+1. Revisar versión del ElasticSearch ver.6.0.1 a utilizar e incluirla como dependencia de la aplicación. Revisar que sea API para utilizarla en Java.
+
+Puedes descargarlo en: [https://www.elastic.co/es/downloads/elasticsearch](https://www.elastic.co/es/downloads/elasticsearch)
+
+
+2. Generar clase de Java en donde se hace referencia a ésta librería.
