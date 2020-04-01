@@ -25,9 +25,10 @@ _**Figura 3.** Dependencias Elasticsearch_
 
 _**Figura 4.** Definición DataSource_
 
-En el siguiente segmento de código, se muestra la definición del índice para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
+En el siguiente segmento de código, se muestra la definición del schema del índice para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
 
-`{
+`
+   {
     "settings": {
         "analysis": {
             "filter": {
@@ -725,7 +726,8 @@ En el siguiente segmento de código, se muestra la definición del índice para 
             }
         }
     }
-}`
+}
+`
 
 _Definición Índice_
 
