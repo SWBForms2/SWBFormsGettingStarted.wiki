@@ -27,7 +27,7 @@ _**Figura 4.** Definición DataSource_
 
 En el siguiente segmento de código, se muestra la definición del schema del índice para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
 
-`
+`\\
 {
     "settings": {
         "analysis": {
@@ -664,7 +664,7 @@ En el siguiente segmento de código, se muestra la definición del schema del í
             }
         }
     }
-}
+}\\
 `
 
 _Definición Índice_
