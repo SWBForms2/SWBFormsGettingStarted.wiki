@@ -16,6 +16,7 @@ _**Figura 2.** Uso de API para indexar información._
 Puedes descargarlo en: [https://www.elastic.co/es/downloads/elasticsearch](https://www.elastic.co/es/downloads/elasticsearch)
 
 ![Figura 3. Dependencias Elasticsearch](img/elastic3.png)
+
 _**Figura 3.** Dependencias Elasticsearch_
 
 2. Generar clase de Java en donde se hace referencia a ésta librería.
