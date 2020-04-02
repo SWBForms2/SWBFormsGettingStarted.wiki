@@ -19,7 +19,7 @@ Puedes descargarlo en: [https://www.elastic.co/es/downloads/elasticsearch](https
 
 _**Figura 3.** Dependencias Elasticsearch_
 
-2. Del modelo de los datos a manejar a través del DataSource definido se tendrá que crear un índice que soporte éste modelo. En la Figura 4, se muestra la definición del DataSource. Puedes revisar la documentación para la creación de un DataSource en: [DataSources](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/DataSources). 
+2. Del modelo de los datos a manejar a través del DataSource definido se tendrá que crear un índice que soporte éste modelo. En la Figura 4, se muestra la definición del DataSource. Puedes revisar la documentación para la creación de un DataSource en: [DataSources](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/DataSources). En este modelo de datos contiene muchas propiedades, esto se pensó para poder contener y almacenar información distinta dependiendo del tipo de objeto a almacenar.
 
 ![Figura 4. Definición DataSource](img/elastic4.png)
 
@@ -754,7 +754,7 @@ DELETE [IndexName]
 
 ```
 
-3. Generar clase de Java en donde se hace referencia a ésta librería. En la implementación de la aplicación se importan las librerías de Elasticsearch a utilizar. A continuación se muestran las librerías que se han utilizado en la integración.
+3. Generar clase de Java en donde se hace referencia a ésta librería. En la implementación de la aplicación se importan las librerías de Elasticsearch a utilizar. A continuación se muestran las librerías que se han utilizado en la integración. Aquí se desarrolla la funcionalidad que se requiera mediante esta clase de Java.
 
 ```java
 import org.elasticsearch.action.DocWriteResponse;
