@@ -1,5 +1,6 @@
 Necesidades para reportes con Jasper en SWBForms
 1.- Agregar dependencias Maven de Jasper
+```XML
       <dependency>
             <groupId>net.sf.jasperreports</groupId>
             <artifactId>jasperreports</artifactId>
@@ -10,6 +11,7 @@ Necesidades para reportes con Jasper en SWBForms
             <artifactId>jasperreports-fonts</artifactId>
             <version>6.9.0</version>
         </dependency>
+```
 <!--
 2.- Agregar una carpeta con nombre jrxml (sugerido) a la altura de admin, para guardar el código del reporte de Jasper con extensión .jrxml.
 
