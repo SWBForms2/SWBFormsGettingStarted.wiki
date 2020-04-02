@@ -1,4 +1,6 @@
-Integración con Elasticsearch para la indexación de datos y búsqueda de información. Esta implementación se desarrollo para en conjunto con la indexación de información que proporciona Elasticsearch se complementaba con el desarrollo de servicios REST para la entrega de resultados de consultas de usuarios en un portal implementado con SemanticWebBuilder. Se utilizó el API de ElasticSearch ver.6.0.1, se hizo la definición del Schema del índice para soportar el Modelo de Datos utilizado en la aplicación. También se utilizó una herramienta Kibana 6.1.1 que es de ElasticSearch para hacer consultas y cambios al Schema. En la Figura 1, se muestra una parte de la definición del Schema utilizado.
+Integración con Elasticsearch para la indexación de datos y búsqueda de información. Esta implementación se desarrollo para que en conjunto con la indexación de información que proporciona Elasticsearch se complementaba con el desarrollo de servicios REST para la entrega de resultados de consultas de usuarios en un portal implementado con SemanticWebBuilder. No se integró psrs el funcionamiento interno de SWBForms.
+
+Se utilizó el API de ElasticSearch ver.6.0.1, se hizo la definición del Schema del índice para soportar el Modelo de Datos utilizado en la aplicación. También se utilizó una herramienta Kibana 6.1.1 que es de ElasticSearch para hacer consultas y cambios al Schema. En la Figura 1, se muestra una parte de la definición del Schema utilizado.
 
 ![Figura 1. Definición Schema](img/elastic2.png)
 _**Figura 1.** Definición del Schema del Índice_
