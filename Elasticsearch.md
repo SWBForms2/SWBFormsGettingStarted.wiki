@@ -21,11 +21,80 @@ Puedes descargarlo en: [https://www.elastic.co/es/downloads/elasticsearch](https
 
 _**Figura 3.** Dependencias Elasticsearch_
 
-2. Del modelo de los datos a manejar a través del DataSource definido se tendrá que crear un índice que soporte éste modelo. En la Figura 4, se muestra la definición del DataSource. Puedes revisar la documentación para la creación de un DataSource en: [DataSources](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/DataSources). En este modelo de datos contiene muchas propiedades, esto se pensó para poder contener y almacenar información distinta dependiendo del tipo de objeto a almacenar.
+2. Del modelo de los datos a manejar a través del DataSource definido se tendrá que crear un índice que soporte éste modelo. En la Figura 4, se muestra la definición del DataSource. Puedes revisar la documentación para la creación de un DataSource en: [DataSources](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/DataSources). En este modelo de datos contiene muchas propiedades, esto se pensó para poder contener y almacenar información distinta dependiendo del tipo de objeto a almacenar. En el siguieente segmento de JSON se muestra la definición del DataSource:
 
-![Figura 4. Definición DataSource](img/elastic4.png)
-
-_**Figura 4.** Definición DataSource_
+```json
+eng.dataSources["DataSourceName"] = {
+    scls: "TransObject",
+    modelid: "ModelDataBase",
+    dataStore: "mongodb",
+    displayField: "recordtitle",
+    fields: [
+        {name: "creatorgroup", title: "Grupo creador", type: "string"},
+        {name: "serie", title: "Serie", type: "string"},
+        {name: "dimension", title: "Dimensiones", type: "string"},
+        {name: "category", title: "Categoria", type: "string"},
+        {name: "subcategory", title: "Sub-Categoría", type: "string"},
+        {name: "datecreated", title: "Fecha creación BIC", type: "date"},
+        {name: "datecreatednote", title: "Fecha creación BIC (texto)", type: "string"},
+        {name: "bictype", title: "Tipo de BIC", type: "string"},
+        {name: "collection", title: "Más de la colección", type: "string"},
+        {name: "reccollection", title: "Colección", type: "string"},
+        {name: "lugar", title: "Lugar", type: "string"},
+        {name: "uriid", title: "URI Id", type: "string"},
+        {name: "rights", title: "Derechos", type: "string"},
+        {name: "rightsdescription", title: "Descripción de derechos", type: "string"},
+        {name: "rightsurl", title: "URL derechos", type: "string"},
+        {name: "timelinedate", title: "Año cronología (Nota fecha)", type: "int"},
+        {name: "gprlang", title: "Grupo Idioma", type: "string"},
+        {name: "unidad", title: "Unidad", type: "string"},
+        {name: "publisher", title: "Institución creadora del BIC", type: "string"},
+        {name: "resourcethumbnail", title: "Thumbnail (URL)", type: "string"},
+        {name: "timelinethumbnail", title: "Thumbnail cronología (URL)", type: "string"},
+        {name: "creatornote", title: "Nota creador", type: "string"},
+        {name: "credits", title: "Crédito", type: "string"},
+        {name: "unidadid", title: "Tipo de unidad", type: "string"},
+        {name: "forIndex", title: "Indexar registro", type: "boolean"},
+        {name: "datedigital", title: "Fecha digitalización (año)", type: "int"},
+        {name: "unidadtype", title: "Tipo Unidad", type: "string"},
+        {name: "formatid", title: "Tipo de formato", type: "string"},
+        {name: "resourcetype", title: "Formato", type: "string"},
+        {name: "datestart", title: "Fecha rango Inicial (año)", type: "int"},
+        {name: "dateend", title: "Fecha Rango Final (año)", type: "int"},
+        {name: "bictypeid", title: "Id tipo BIC", type: "string"},
+        {name: "encabezamiento", title: "Encabezamiento", type: "string"},
+        {name: "digitalObjectOriginalName", title: "Nombre Original del Objeto Digital", type: "string"},
+        {name: "digitalObjectName", title: "Nombre Objeto Digital", type: "string"},
+        {name: "important", title: "Destacado", type: "boolean"},
+        {name: "chapter", title: "Capítulo", type: "string"},
+        {name: "availableformats", title: "Formatos disponibles", type: "string"},
+        {name: "reference", title: "Referencia Bibliográfica", type: "string"},
+        {name: "documentalfund", title: "Fondo Documental", type: "string"},
+        {name: "dimensiontypeid", title: "Id Tipo Dimensión", type: "string"},
+        {name: "dimensiontype", title: "Tipo de dimensión", type: "string"},
+        {name: "editorial", title: "Editorial", type: "string"},
+        {name: "digitalObjectURL", title: "Objeto digital URL", type: "string"},
+        {name: "oaiid", title: "Identificador OAIID ", type: "string"},
+        {name: "identifier", title: "Id Original", type: "string"},
+        {name: "identifiertype", title: "Tipo de identificador", type: "string"},
+        {name: "identifiertypeid", title: "Id tipo de identificador", type: "string"},
+        {name: "recordtitle", title: "Título", type: "text", required: true, width: "*"},
+        {name: "description", title: "Descripción", type: "text", width: "*", length: 500},
+        {name: "author", title: "Autor", type: "string", addUnknownValues: true, multiple: true, valueMap: [], editorType: "MultiComboBoxItem"},
+        {name: "generales", title: "Generales", type: "section"},
+        {name: "keywords", title: "Palabras clave", type: "string", required: true, addUnknownValues: true, editorType: "MultiComboBoxItem", multiple: true, valueMap: []},
+        {name: "holderid", title: "Id Institución", type: "string"},
+        {name: "holder", title: "Institución", type: "select", stype: "select", dataSource: "Instituciones"},
+        {name: "digitalObject", title: "Objeto Digital", required: true, stype: "file"},
+        {name: "lang", title: "Lenguaje", type: "select", stype: "select", dataSource: "idiomas", multiple: true},
+        {name: "control", title: "Control", type: "section", defaultValue: "Control"},
+        {name: "deleted", title: "Borrado", type: "boolean"},
+        {name: "forIndex", title: "Indexar ", type: "boolean"},
+        {name: "created", title: "Fecha de Registro", type: "date", editorType: "StaticTextItem"},
+        {name: "creator", title: "Usuario Creador interno", type: "string", editorType: "StaticTextItem"},
+    ],
+};
+```
 
 En el siguiente segmento de código, se muestra la definición del schema del índice y el comando para agregarlo para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
 
