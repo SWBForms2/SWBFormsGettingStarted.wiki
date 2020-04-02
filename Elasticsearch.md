@@ -27,7 +27,7 @@ _**Figura 4.** Definición DataSource_
 
 En el siguiente segmento de código, se muestra la definición del schema del índice y el comando para agregarlo para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
 
-```
+```json
 PUT [Nombre del Índice]
 {
     "settings": {
@@ -673,7 +673,7 @@ PUT [Nombre del Índice]
 
 Para borrar todo el indice por query
 
-```
+```json
  POST [Nombre del índice]/_delete_by_query
    {
     "query": {
@@ -683,7 +683,7 @@ Para borrar todo el indice por query
 ```
 
 Para hacer búsquedas
-```
+```json
   GET _search
   {
     "query": {
