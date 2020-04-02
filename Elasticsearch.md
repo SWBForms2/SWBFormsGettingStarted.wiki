@@ -1,4 +1,4 @@
-Integración con Elasticsearch para la indexación de datos y búsqueda de información. Se utilizó el API de ElasticSearch ver.6.0.1, se hizo la definición del Schema del índice para soportar el Modelo de Datos utilizado en la aplicación. También se utilizó una herramienta Kibana 6.1.1 que es de ElasticSearch para hacer consultas y cambios al Schema. En la Figura 1, se muestra una parte de la definición del Schema utilizado.
+Integración con Elasticsearch para la indexación de datos y búsqueda de información. Esta implementación se desarrollo para en conjunto con la indexación de información que proporciona Elasticsearch se complementaba con el desarrollo de servicios REST para la entrega de resultados de consultas de usuarios en un portal implementado con SemanticWebBuilder. Se utilizó el API de ElasticSearch ver.6.0.1, se hizo la definición del Schema del índice para soportar el Modelo de Datos utilizado en la aplicación. También se utilizó una herramienta Kibana 6.1.1 que es de ElasticSearch para hacer consultas y cambios al Schema. En la Figura 1, se muestra una parte de la definición del Schema utilizado.
 
 ![Figura 1. Definición Schema](img/elastic2.png)
 _**Figura 1.** Definición del Schema del Índice_
@@ -28,7 +28,7 @@ _**Figura 4.** Definición DataSource_
 En el siguiente segmento de código, se muestra la definición del schema del índice y el comando para agregarlo para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
 
 ```json
-PUT [Nombre del Índice]
+PUT [IndexName]
 {
     "settings": {
         "analysis": {
@@ -674,7 +674,7 @@ PUT [Nombre del Índice]
 Para borrar todo el indice por query
 
 ```json
- POST [Nombre del índice]/_delete_by_query
+ POST [IndexName]/_delete_by_query
    {
     "query": {
        "match_all": {}
@@ -754,4 +754,37 @@ DELETE [IndexName]
 
 ```
 
-3. Generar clase de Java en donde se hace referencia a ésta librería.>
+3. Generar clase de Java en donde se hace referencia a ésta librería. En la implementación de la aplicación se importan las librerías de Elasticsearch a utilizar. A continuación se muestran las librerías que se han utilizado en la integración.
+
+```java
+import org.elasticsearch.action.DocWriteResponse;
+import org.elasticsearch.action.get.GetRequest;
+import org.elasticsearch.action.get.GetResponse;
+import org.elasticsearch.action.search.SearchRequest;
+import org.elasticsearch.action.search.SearchResponse;
+import org.elasticsearch.action.update.UpdateRequest;
+import org.elasticsearch.action.update.UpdateResponse;
+import org.elasticsearch.client.RestHighLevelClient;
+import org.elasticsearch.index.query.BoolQueryBuilder;
+import org.elasticsearch.index.query.Operator;
+import org.elasticsearch.index.query.QueryBuilder;
+import org.elasticsearch.index.query.QueryBuilders;
+import org.elasticsearch.rest.RestStatus;
+import org.elasticsearch.script.Script;
+import org.elasticsearch.script.ScriptType;
+import org.elasticsearch.search.SearchHit;
+import org.elasticsearch.search.SearchHits;
+import org.elasticsearch.search.aggregations.AggregationBuilder;
+import org.elasticsearch.search.aggregations.AggregationBuilders;
+import org.elasticsearch.search.aggregations.Aggregations;
+import org.elasticsearch.search.aggregations.bucket.histogram.DateHistogramAggregationBuilder;
+import org.elasticsearch.search.aggregations.bucket.histogram.DateHistogramInterval;
+import org.elasticsearch.search.aggregations.bucket.histogram.Histogram;
+import org.elasticsearch.search.aggregations.bucket.terms.Terms;
+import org.elasticsearch.search.aggregations.bucket.terms.TermsAggregationBuilder;
+import org.elasticsearch.search.builder.SearchSourceBuilder;
+import org.elasticsearch.search.sort.SortOrder;
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+``` 
