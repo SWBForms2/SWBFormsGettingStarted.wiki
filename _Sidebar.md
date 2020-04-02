@@ -64,4 +64,5 @@
 * [Extractores](/SWBForms2/SWBFormsGettingStarted/wiki/Extractores)
 * [SemanticWebBuilder](/SWBForms2/SWBFormsGettingStarted/wiki/SemanticWebBuilder)
 * [Mapeo de Datos](/SWBForms2/SWBFormsGettingStarted/wiki/Mapeo-de-Datos)
+* [Generación de PDFs](/SWBForms2/SWBFormsGettingStarted/wiki/Generación-de-PDFs)
 
