@@ -5,3 +5,39 @@ En el momento que el usuario entre a la aplicación ligada al LDAP, automáticam
 
 ![Figura 1. Configuración LDAP](img/ldap1.png)
 _**Figura 1.** Configuración LDAP_
+
+
+A continuación se muestra dónde se tiene que realizar la configuración del LDAP para poder utilizar esta característica del SWBForms. El archivo a modificar es app_config.js que se localiza en [directorio del SWBForms]/admin/ds/app_config.js
+
+En esta propiedad se define el tipo de Autenticación; la de defecto (DEFAULT) que es directo a la base de datos local o la de Directorio Activo (LDAP)  
+
+```json
+eng.config.AUTH_TYPE="DEFAULT"; //DEFAULT, LDAP 
+```
+
+Cuando es de tipo "LDAP" se tiene que configurar las siguientes propiedades en este mismo archivo. La clase del Context a utilizar se define en la propiedad de "**INITIAL_CONTEXT_FACTORY**". En la propiedad de "**PROVIDER_URL**" se define el servidor, en este caso se puso "_**ldap://[IP Server]**_", las demás configuraciones serán de acuerdo al servidor del Directorio Activo propio.  
+
+```json 
+// IF AUTH_TYPE == LDAP
+eng.config.LDAP={
+    INITIAL_CONTEXT_FACTORY:"com.sun.jndi.ldap.LdapCtxFactory",
+    PROVIDER_URL:"ldap://192.168.97.22",
+    SEARCH_NAME:"DC=infotec,DC=mx",
+    OBJECT_CLASS:"person",
+    SECURITY_AUTHENTICATION:"Simple",
+    REFERRAL:"follow",
+    SYNCUSER:true,
+    USER_FULLNAME:"name",  //cn, 
+    USER_NAME:"givenName",
+    USER_SNAME:"sn",
+    USER_LASTNAME:"extensionAttribute3",
+    USER_SECONDLASTNAME:"extensionAttribute4",
+    USER_EMAIL:"mail",
+    USER_THUMBNAIL:"thumbnailPhoto",
+    //USER_EXTATTR1:"extensionAttribute3",
+    //USER_EXTATTR2:"extensionAttribute4",
+    USER_EXTATTR3:"extensionAttribute6",
+    USER_EXTATTR4:"extensionAttribute5",
+    USER_EXTATTR5:"extensionAttribute7"
+};
+```
