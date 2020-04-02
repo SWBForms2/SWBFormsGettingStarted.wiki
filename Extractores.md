@@ -11,3 +11,11 @@ Cada DataExtractor cuenta con tres secciones "**Start**","**Extract**" y "**Stop
 
 ![Figura 2. Diferentes secciones del DataExtractor](img/pa_extractor2.png)
 _**Figura 2.** Diferentes secciones del DataExtractor_
+
+### Usos de los DataExtractors
+
+Algunos ejemplos en lo que se podrían utilizar:
+
+1. Actualización de Catálogos
+2. Extracción de datos para la toma de desiciones
+3. Actualización de estatus de registros dependiendo la información recibida.
