@@ -788,3 +788,5 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 
 ``` 
+
+Después de generar la clase en Java, realizar las pruebas correspondientes para verificar funcionamiento esperado.
