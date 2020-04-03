@@ -93,7 +93,7 @@ public class SearchEndPoint {
 
 ```
 
-En esta implementación se exponía un servicio de "search" en el cual se recibía una serie de información adicional en la petición y se determina si se buscaba por un elemento en específico o si se respondía a una consulta por una palabra clave.Aquí mismo se indica el tipo de respuesta que entrega el servicio.
+En esta implementación se exponía un servicio de "search" en el cual se recibía una serie de información adicional en la petición y se determina si se buscaba por un elemento en específico o si se respondía a una consulta por una palabra clave.Aquí mismo se indica el tipo de respuesta que entrega el servicio, para este caso es **MediaType.APPLICATION_JSON**.
 
 ```java
 
