@@ -48,4 +48,20 @@ mail: {
     },     
 ``` 
 
+### Uso del API de SWBForms para el envío de notificaciones
+
+Para utilizar la funcionalidad de envío de correo electrónico es a través de engine . En el siguiente segmento de código se muestra el uso de esta funcionalidad dentro de un DataService. Después de procesar los datos y hacer la persistencia se ejecuta el DataService en donde se hace ésta notificación.
+
+```javascript
+function(request, response, dataSource, action, trxParams){
+    //your code
+    //Encode SHA
+    var enc=this.utils.encodeSHA("Hola Mundo");
+  	print("Hola Mundo:"+enc);
+  
+    this.utils.sendMail("correo@gmail.com", "Asunto", "Contenido del mensaje del correo electrónico");
+  
+}
+``` 
+
  
