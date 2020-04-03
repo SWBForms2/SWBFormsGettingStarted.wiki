@@ -860,4 +860,4 @@ import org.json.JSONObject;
 
 ``` 
 
-Después de generar la clase en Java, realizar las pruebas correspondientes para verificar funcionamiento esperado y hacer la indexación después de hacer el procesamiento de datos. Esta implementación se utiliza con servicios REST para exponer los datos que son resultados de consultas directas a Elasticsearch. Los servicios REST se explican en la siguiente sección: [/SWBForms2/SWBFormsGettingStarted/wiki/Servicios-REST](Servicios REST)
+Después de generar la clase en Java, realizar las pruebas correspondientes para verificar funcionamiento esperado y hacer la indexación después de hacer el procesamiento de datos. Esta implementación se utiliza con servicios REST para exponer los datos que son resultados de consultas directas a Elasticsearch. Los servicios REST se explican en la siguiente sección:  [Servicios REST](/SWBForms2/SWBFormsGettingStarted/wiki/Servicios-REST)
