@@ -52,6 +52,8 @@ mail: {
 
 Para utilizar la funcionalidad de envío de correo electrónico es a través de engine . En el siguiente segmento de código se muestra el uso de esta funcionalidad dentro de un DataService. Después de procesar los datos y hacer la persistencia se ejecuta el DataService en donde se hace ésta notificación.
 
+### Ejemplo con JavaScript en un DataService
+
 ```javascript
 function(request, response, dataSource, action, trxParams){
     //your code
@@ -63,5 +65,15 @@ function(request, response, dataSource, action, trxParams){
   
 }
 ``` 
+
+### Ejemplo con Java en un JSP 
+
+```java
+    String contextPath = request.getContextPath();     
+    final SWBScriptEngine eng = DataMgr.initPlatform("/admin/ds/admin.js", session);
+    final HttpServletRequest req=request;
+    DataObject user = eng.getUser();
+    eng.getUtils().sendHtmlMail(user.getString("mail"), "Asunto", "Contenido del mensaje");
+```
 
  
