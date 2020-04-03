@@ -42,4 +42,4 @@ eng.config.LDAP={
 };
 ```
 
-Para las propiedades que empiezan con "USER_", son propiamente los datos del usuario que se van a mapear con la información que viene del Directorio Activo. Se le indica que propiedad del usuario corresponde a que propiedad del Directorio Activo. Estas dependerán de como están configuradas en el servidor,  
+Para las propiedades que empiezan con "USER_", son propiamente los datos del usuario que se van a mapear con la información que viene del Directorio Activo. Se le indica que propiedad del usuario corresponde a que propiedad del Directorio Activo. Estas dependerán de como están configuradas en el servidor del Directorio Activo.  
