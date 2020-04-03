@@ -15,7 +15,7 @@ _**Figura 3.** Implementación EndPoint OAI-PMH_
 
 ### Pasos a seguir para implementar servicios REST
 
-Lo primero seria verificar las librerías y versión a utilizar para implementarlo. Aquí se va a utilizar anotaciones Jersey para proporcionar el servicio. En el siguiente segmento de código Java se muestra cómo se utiliza. Para este ejemplo se utilizó la versión 2.25.1 de Jersey y Javax versión 2.0.2.
+1. Para el servicio de búsqueda, lo primero sería verificar las librerías y versión a utilizar para implementarlo. Aquí se va a utilizar anotaciones Jersey para proporcionar el servicio, para acceder a éste servicio es como se indica en **@Path(value="/search")** . En el siguiente segmento de código Java se muestra cómo se utiliza. Para este ejemplo se utilizó la versión 2.25.1 de Jersey y Javax versión 2.0.2.
 
 ```java
 
@@ -92,6 +92,106 @@ public class SearchEndPoint {
 
 
 ```
-En esta implementación se exponía un servicio de "search" en el cual se recibía una serie de información adicional en la petición y se determina si se buscaba por un elemento en específico o si se respondía a una consulta por una palabra clave.
 
- 
+En esta implementación se exponía un servicio de "search" en el cual se recibía una serie de información adicional en la petición y se determina si se buscaba por un elemento en específico o si se respondía a una consulta por una palabra clave.Aquí mismo se indica el tipo de respuesta que entrega el servicio.
+
+```java
+
+    @GET
+    @Produces(MediaType.APPLICATION_JSON)
+
+```
+
+2. Para el servicio EndPoint OAI-PMH se implementa de igual forma, la diferencia es la entrega de los resultados cambia el formato que debe de ser en XML y también se cambia el acceso al servicio que viene siendo la anotación **@Path("/v1/oai2")**. La solicitud de información a éste servicio debe de cumplir con una serie de parámetros (verb, metadataPrefix). El siguiente segmento de código muestra un ejemplo de cómo se puede implementar.
+
+```java
+
+import javax.ws.rs.GET;
+import javax.ws.rs.Path;
+import javax.ws.rs.Produces;
+import javax.ws.rs.core.*;
+import javax.xml.parsers.DocumentBuilder;
+import javax.xml.parsers.DocumentBuilderFactory;
+import javax.xml.parsers.ParserConfigurationException;
+import javax.xml.transform.OutputKeys;
+import javax.xml.transform.Transformer;
+import javax.xml.transform.TransformerException;
+import javax.xml.transform.TransformerFactory;
+import javax.xml.transform.dom.DOMSource;
+import javax.xml.transform.stream.StreamResult;
+import java.io.StringWriter;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Date;
+
+@Path("/v1/oai2")
+public class OAIEndPoint {
+    private MongoDatabase db = null;
+    private int recordLimit = 100;
+    private MongoClient mongo;
+
+    public OAIEndPoint() {
+        mongo = MongoConnManager.getMongoClient();
+        db = mongo.getDatabase("MEDIATECAUTF8");
+    }
+
+    @GET
+    @Produces(MediaType.APPLICATION_XML)
+    public Response getOAIXMLRequest(@Context UriInfo context) {
+        MultivaluedMap<String, String> params = context.getQueryParameters();
+        Document doc = createOAIPMHEnvelope();
+        int page = 0;
+
+        String verb = params.getFirst("verb");
+        String metadataPrefix = params.getFirst("metadataPrefix");
+        String token = params.getFirst("resumptionToken");
+        String oaiid = params.getFirst("identifier");
+
+        boolean hasVerb = null != verb && !verb.isEmpty();
+        boolean hasToken = null != token && !token.isEmpty();
+        boolean hasMetadataPrefix = null != metadataPrefix && !metadataPrefix.isEmpty();
+        boolean hasIdentifier = null != oaiid && !oaiid.isEmpty();
+
+        if (hasToken) {
+            metadataPrefix = token.substring(0, token.lastIndexOf("_"));
+            page = Integer.parseInt(token.substring(token.lastIndexOf("_")+1, token.length()));
+        }
+
+        if (!hasVerb) {
+            createErrorNode(doc, "badVerb", "Illegal verb");
+            return Response.ok(documentToString(doc, false)).build();
+        } else if (!hasToken && !hasMetadataPrefix) {
+            createErrorNode(doc, "badArgument", verb + " must receive the metadataPrefix");
+            return Response.ok(documentToString(doc, false)).build();
+        }
+
+        if (hasToken && hasMetadataPrefix) {
+            createErrorNode(doc, "badArgument", "ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters");
+            return Response.ok(documentToString(doc, false)).build();
+        }
+
+        if ("ListIdentifiers".equals(verb)) {
+            getNodeObjects(doc, metadataPrefix, page, true);
+        } else if ("ListRecords".equals(verb)) {
+            getNodeObjects(doc, metadataPrefix, page, false);
+        } else if ("GetRecord".equals(verb)) {
+            if (!hasIdentifier) {
+                createErrorNode(doc, "badArgument", "GetRecord verb requires the use of the parameters - identifier and metadataPrefix");
+                return Response.ok(documentToString(doc, false)).build();
+            }
+            getOAIObject(doc, metadataPrefix, oaiid);
+        }
+
+        return Response.ok(documentToString(doc, false)).build();
+    }
+
+```
+
+En esta implementación se exponía un servicio de "/search" en el cual se recibía una serie de información adicional en la petición y se determina si se buscaba por un elemento en específico o si se respondía a una consulta por una palabra clave.Aquí mismo se indica el tipo de respuesta que entrega el servicio.
+
+```java
+
+    @GET
+    @Produces(MediaType.APPLICATION_JSON)
+
+```
