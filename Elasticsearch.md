@@ -21,7 +21,7 @@ Puedes descargarlo en: [https://www.elastic.co/es/downloads/elasticsearch](https
 
 _**Figura 3.** Dependencias Elasticsearch_
 
-2. Del modelo de los datos a manejar a través del DataSource definido se tendrá que crear un índice que soporte éste modelo. En la Figura 4, se muestra la definición del DataSource. Puedes revisar la documentación para la creación de un DataSource en: [DataSources](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/DataSources). En este modelo de datos contiene muchas propiedades, esto se pensó para poder contener y almacenar información distinta dependiendo del tipo de objeto a almacenar. En el siguieente segmento de JSON se muestra la definición del DataSource:
+2. Del modelo de los datos a manejar a través del DataSource definido se tendrá que crear un índice que soporte éste modelo. En el siguiente segmento de código JSON, se muestra la definición del DataSource. Puedes revisar la documentación para la creación de un DataSource en: [DataSources](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/DataSources). En este modelo de datos contiene muchas propiedades, esto se pensó para poder contener y almacenar información distinta dependiendo del tipo de objeto a almacenar. 
 
 ```json
 eng.dataSources["DataSourceName"] = {
@@ -96,7 +96,7 @@ eng.dataSources["DataSourceName"] = {
 };
 ```
 
-En el siguiente segmento de código, se muestra la definición del schema del índice y el comando para agregarlo para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
+En el siguiente segmento de código, se muestra la definición del schema del índice y el comando para agregarlo para soportar el modelo de datos. Se puede utilizar la herramienta de Elastic: Kibana, que se utiliza para crear, modificar y hacer consultas al índice. La puedes descargar de: [https://www.elastic.co/es/kibana](Kibana)
 
 ```json
 PUT [IndexName]
