@@ -1,0 +1,1 @@
+Si se desea implementar funcionalidades no incluidas una opción simple es el uso de JSP
