@@ -74,45 +74,21 @@ Ejemplo de jsp '/work/reportes'
 <%@page import="javax.servlet.*"%>
 <%@page import="javax.servlet.http.*"%>
 <%@page import="net.sf.jasperreports.engine.JRDataSource"%>
-
 <%@page import="net.sf.jasperreports.engine.JRException"%>
 <%@page import="net.sf.jasperreports.engine.JasperCompileManager"%>
 <%@page import="net.sf.jasperreports.engine.JasperPrint"%>
 <%@page import="net.sf.jasperreports.engine.JasperReport"%>
-<%@ page trimDirectiveWhitespaces="true" %>
+<%@page trimDirectiveWhitespaces="true" %>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <%!
-    public String getValue(String value, DataObject prop, SWBScriptEngine eng) {
-        if ("select".equals(prop.getString("stype"))) {
-            SWBDataSource ds = eng.getDataSource(prop.getString("dataSource"));
-            String displayField = ds.getDataSourceScript().getString("displayField");
-            if (displayField != null) {
-                DataObject ref = ds.getObjectById(value, DataObject.EMPTY);
-                value = ref.getString(displayField);
-            }
-        }
-        if (value == null) {
-            value = "_";
-        }
+    public boolean GetReport(HttpServletResponse response, InputStream report, Map<String, Object> params, JRDataSource dataSource, String fileName) {	
         try {
-            int valorT = Integer.valueOf(value);
-        } catch (NumberFormatException ne) {
-        }
-        return value;
-    }
-
-    public boolean GetReport(HttpServletResponse response, InputStream report, Map<String, Object> params, JRDataSource dataSource, String fileName) {
-        //JasperPrint jprint;
-		 	
-        try {
-            //InputStream io = new ByteArrayInputStream(report.getBytes("UTF-8"));
             JasperReport jasper = JasperCompileManager.compileReport(report);
 
             response.setContentType("application/pdf");
             response.setHeader("Content-disposition", "attachment; filename=" + fileName + ".pdf");
             byte[] bytes= JasperRunManager.runReportToPdf(jasper, params, dataSource);
 
-            //JasperExportManager.exportReportToPdfStream(jprint, outStream);
             ServletOutputStream outStream = response.getOutputStream();
             outStream.write(bytes, 0, bytes.length);
 
@@ -132,33 +108,46 @@ Ejemplo de jsp '/work/reportes'
 
 <%
     String method = request.getMethod();
-    //System.out.println("Jasper");
     if (method.equals("POST") || true) {
-        
         SWBScriptEngine eng = DataMgr.initPlatform("/admin/ds/admin.js", session);
+        DataObject user = eng.getUser();    
 
-        DataObject data = new DataObject();
-        Enumeration<String> it = request.getParameterNames();
+        SWBDataSource dsUsers = eng.getDataSource("User");
+        DataObject query;
+        DataList qResponse;   
+        
         Map<String, Object> params = new HashMap<>();
-        while (it.hasMoreElements()) {
-            String next = it.nextElement();
-            String param = request.getParameter(next);
-            params.put(next, param == null ? "" : param);
-        }
-      
+        
+        String fileName = "usuarios";
         String reporteJRXML = "";
         FileInputStream jrxml = null;
-        jrxml = new FileInputStream(DataMgr.getApplicationPath() + "/work/jrxml/" + report + ".jrxml");
+        jrxml = new FileInputStream(DataMgr.getApplicationPath() + "/work/jrxml/" + fileName + ".jrxml");
+     
+        params.put("fullname", user.getString("fullname","---"));
+
+        query = new DataObject();
+        query.addSubObject("data").addParam("active","true");
+        qResponse = dsUsers.fetch(query).getDataObject("response").getDataList("data");
+        
+        List<String> users= new ArrayList();
+        for(int i = 0; i < qResponse.size(); i++){
+           users.add(qResponse.getDataObject(i).getString("email"));
+        }
+        
+        params.put("users",users);
+        String url = request.getRequestURL().toString();
+        String baseURL = url.substring(0, url.length() - request.getRequestURI().length()) + request.getContextPath() + "/";
+        params.put("logo_url", baseURL + "work/logo.png");        
+        params.put("cntx",request.getContextPath());
+        
         if (jrxml == null) {
             InputStream io = new ByteArrayInputStream(reporteJRXML.getBytes("UTF-8"));
             GetReport(response, io, params, new JREmptyDataSource(1), fileName);
         } else {
             GetReport(response, jrxml, params, new JREmptyDataSource(1), fileName);
         }
-
     }
 %>
-
 ```
 
 Ejemplo de jrxml '/work/jrxml'
