@@ -8,10 +8,11 @@ En esta sección se describen algunas funcionalidades y tecnologías utilizadas 
 * Extractores de datos que se pueden definir a través de la herramienta y ser ejecutados cada determinado tiempo.
 * Integración con SemanticWebBuilder, se puede integrar mediante componentes que permiten la visualización del SWBForms dentro de una o varias secciones.
 * Mapeo de datos mediate Scripts de transformación.
+* Uso JSPs paso de parametros y uso de objetos dela plataforma
 * Generación de PDFs, Uso de Jasper para la generación de PDFs
 
 * ¿?Otros componentes de SmartClient como usar otros componentes no integrados
 * ¿?Interacción con Clases Compiladas(Java) 
-* ¿?Uso JSPs paso de parametros y uso de objetos dela plataforma
+
 * ¿?Validaciones seleccion de validaciones interesantes
 * ¿?Multiples BD como se configuran y usa mas de una bd con multiples drivers
