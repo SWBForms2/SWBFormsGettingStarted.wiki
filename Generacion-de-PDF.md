@@ -40,11 +40,13 @@ eng.routes["global"] = {
 
 ```
 
->Si se desea que se tenga acceso desde el menu _files_ hay que modificar el archivo `/admin/jsp/prog_bar.jsp` y el archivo `/admin/jsp/editor.jsp` para agregar las rutas
+>Si se desea que se tenga acceso desde el menú _files_ hay que modificar el archivo `/admin/jsp/prog_bar.jsp` y el archivo `/admin/jsp/editor.jsp` para agregar las rutas
 
 Para este ejemplo se agrega una elemento nuevo en el menú 
 
 ![Figura 1. Alta de opción en el menú.](img/pdfmenu.png)
+
+y se agregan los siguientes archivos
 
 Ejemplo de jsp '/work/reportes/usuario.jsp'
 
@@ -184,7 +186,11 @@ Ejemplo de jrxml '/work/jrxml/usuario.jrxml'
 
 ```
 
-<!-- https://stackoverflow.com/questions/46509414/how-to-iterate-a-list-and-print-its-content-one-by-one-in-each-groupfooter-->
+<!-- 
+Esto podría servir si se desea mandar todo como objetos dentro del hashmap de parámetros pero hay que probarlo
+https://stackoverflow.com/questions/46509414/how-to-iterate-a-list-and-print-its-content-one-by-one-in-each-groupfooter
+
+-->
 
 
 ![Figura 2. Ejemplo de PDF generado.](img/pdfejemplo.png)
