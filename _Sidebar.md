@@ -65,4 +65,4 @@
 * [SemanticWebBuilder](/SWBForms2/SWBFormsGettingStarted/wiki/SemanticWebBuilder)
 * [Mapeo de Datos](/SWBForms2/SWBFormsGettingStarted/wiki/Mapeo-de-Datos)
 * [Uso de JSP](/SWBForms2/SWBFormsGettingStarted/wiki/Uso-de-JSP)
-* [Generación de PDF](/SWBForms2/SWBFormsGettingStarted/wiki/Generación-de-PDFs)
+* [Generación de PDF](/SWBForms2/SWBFormsGettingStarted/wiki/Generacion-de-PDF)
