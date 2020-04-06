@@ -1,12 +1,12 @@
 Integración con Elasticsearch para la indexación de datos y búsqueda de información. Esta implementación se desarrollo para que en conjunto con la indexación y búsqueda de información que proporciona Elasticsearch se complementaba con el desarrollo de servicios REST para la entrega de resultados de consultas de usuarios en un portal implementado con SemanticWebBuilder. No se integró para el funcionamiento interno de SWBForms.
 
-Se utilizó el API de ElasticSearch ver.6.0.1, se hizo la definición del Schema del índice para soportar el Modelo de Datos utilizado en la aplicación. También se utilizó una herramienta Kibana 6.1.1 que es de ElasticSearch para hacer consultas y cambios al Schema. En la Figura 1, se muestra una parte de la definición del Schema utilizado.
+Se utilizó el API de ElasticSearch ver.6.0.1, se hizo la definición del Schema del índice para soportar el Modelo de Datos a utilizar en la aplicación. También se puede utilizar la herramienta Kibana 6.1.1 que es de ElasticSearch para hacer consultas y cambios al Schema. En la Figura 1, se muestra una parte de la definición del Schema utilizado.
 
 ![Figura 1. Definición Schema](img/elastic2.png)
 _**Figura 1.** Definición del Schema del Índice_
 
 
-El API de Elasticsearch utilizado es la de Java en donde se mandaba a Indexar la información, y si esta información en el índice ya existía se actualizaba. En la Figura 2, se muestra una parte de la implementación de el uso de esta API.
+El API de Elasticsearch a utilizar es la de Java en donde se manda a Indexar la información, y si esta información en el índice ya existe se actualiza. En la Figura 2, se muestra una parte de la implementación de el uso de esta API.
 
 ![Figura 2. Uso de API para indexar información.](img/elastic1.png)
 _**Figura 2.** Uso de API para indexar información._
@@ -33,7 +33,7 @@ eng.dataSources["DataSourceName"] = {
         {name: "creatorgroup", title: "Grupo creador", type: "string"},
         {name: "serie", title: "Serie", type: "string"},
         {name: "dimension", title: "Dimensiones", type: "string"},
-        {name: "category", title: "Categoria", type: "string"},
+        {name: "category", title: "Categoría", type: "string"},
         {name: "subcategory", title: "Sub-Categoría", type: "string"},
         {name: "datecreated", title: "Fecha creación BIC", type: "date"},
         {name: "datecreatednote", title: "Fecha creación BIC (texto)", type: "string"},
@@ -860,4 +860,4 @@ import org.json.JSONObject;
 
 ``` 
 
-Después de generar la clase en Java, realizar las pruebas correspondientes para verificar funcionamiento esperado y hacer la indexación después de hacer el procesamiento de datos. Esta implementación se utiliza con servicios REST para exponer los datos que son resultados de consultas directas a Elasticsearch. Los servicios REST se explican en la siguiente sección:  [Servicios REST](/SWBForms2/SWBFormsGettingStarted/wiki/Servicios-REST)
+Después de generar la clase en Java, debes realizar las pruebas correspondientes para verificar funcionamiento esperado y hacer la indexación después de hacer el procesamiento de datos. Esta implementación se utiliza con servicios REST para exponer los datos que son resultados de consultas directas a Elasticsearch. Los servicios REST se explican en la siguiente sección:  [Servicios REST](/SWBForms2/SWBFormsGettingStarted/wiki/Servicios-REST)
