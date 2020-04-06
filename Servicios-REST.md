@@ -1,21 +1,21 @@
-Se implementaron estos servicios REST con anotaciones Jersey, utilizado para la entrega de resultados a través de consultas. En la Figura 1 podemos ver el uso de estas anotaciones para la definición del servicio. En ésta misma implementación el servicio ofrecido era la de la búsqueda. Esto es un complemento de lo desarrollado con Elasticsearch, el de exponer los resultados de as consultas con servicios REST.
+Se implementan estos servicios REST con anotaciones Jersey, utilizado para la entrega de resultados a través de consultas. En la Figura 1 podemos ver el uso de estas anotaciones para la definición del servicio. En ésta misma implementación el servicio ofrecido era la de la búsqueda. Esto es un complemento de lo desarrollado con Elasticsearch, el de exponer los resultados de las consultas con servicios REST.
 
 ![Figura 1. Definición servicio REST](img/rest1.png)
 _**Figura 1.** Definición servicio REST_
 
-En la Figura 2 se muestra cómo se configuraba el peso de las propiedades más significativas en la búsqueda de información. También se manejaban una serie de parámetros adicionales para especializar la búsqueda, así como la configuración del filtrado de información.
+En la Figura 2 se muestra cómo se configura el peso de las propiedades más significativas en la búsqueda de información. También se maneja una serie de parámetros adicionales para especializar la búsqueda, así como la configuración del filtrado de información.
 
 ![Figura 2. Configuración del peso de propiedades](img/rest2.png)
 _**Figura 2.** Configuración del peso de propiedades_
 
-También se utilizó como EndPoint OAI-PMH (Open Archive Initiative-Protocol for Metadata Harvesting) para exponer datos para su extracción. En estas dos implementaciones se utilizó la definición del índice de ElasticSearch que se hace referencia en esta documentación. En la Figura 3 se muestra una parte de la implementación de este servicio de EndPoint OAI-PMH.
+También se utiliza como EndPoint OAI-PMH (Open Archive Initiative-Protocol for Metadata Harvesting) para exponer datos para su extracción. En estas dos implementaciones se utilizó la definición del índice de ElasticSearch que se hace referencia en esta documentación. En la Figura 3 se muestra una parte de la implementación de este servicio de EndPoint OAI-PMH.
 
 ![Figura 3. Implementación EndPoint OAI-PMH](img/rest3.png)
 _**Figura 3.** Implementación EndPoint OAI-PMH_
 
 ### Pasos a seguir para implementar servicios REST
 
-1. Para el servicio de búsqueda, lo primero sería verificar las librerías y versión a utilizar para implementarlo. Aquí se va a utilizar anotaciones Jersey para proporcionar el servicio, para acceder a éste servicio es como se indica en **@Path(value="/search")** . En el siguiente segmento de código Java se muestra cómo se utiliza. Para este ejemplo se utilizó la versión 2.25.1 de Jersey y Javax versión 2.0.2.
+1. Para el servicio de búsqueda, lo primero sería verificar las librerías y versión a utilizar para implementarlo. Aquí se va a utilizar anotaciones Jersey para proporcionar el servicio, para acceder a éste servicio es como se indica en **@Path(value="/search")** . En el siguiente segmento de código Java se muestra cómo se utiliza. Para este ejemplo se utiliza la versión 2.25.1 de Jersey y Javax versión 2.0.2.
 
 ```java
 
@@ -187,7 +187,7 @@ public class OAIEndPoint {
 
 ```
 
-En esta implementación se exponía un servicio de "/search" en el cual se recibía una serie de información adicional en la petición y se determina si se buscaba por un elemento en específico o si se respondía a una consulta por una palabra clave. Aquí mismo se indica el tipo de respuesta que entrega el servicio, para este caso es **MediaType.APPLICATION_XML**.
+En esta implementación se expone un servicio de "/v1/oai2" en el cual se recibía una serie de información que es el verb y metadataPrefix; también se puede hacer una solicitad por un elemento a través del ID. Aquí mismo se indica el tipo de respuesta que entrega el servicio, para este caso es **MediaType.APPLICATION_XML**.
 
 ```java
 
