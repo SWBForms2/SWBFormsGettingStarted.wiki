@@ -1,4 +1,4 @@
-Soporte para la autenticación de usuarios del Directorio Activo. Esto nos permite que a través de una configuración sencilla de la aplicación se pueda utilizar la base de datos de usuarios del Directorio Activo. Es muy importante señalar para qué funcione adecuadamente, que el servidor de la aplicación tenga acceso o se conecte con el servidor del Directorio Activo. 
+Soporte para la autenticación de usuarios del Directorio Activo. Esto nos permite que a través de una configuración sencilla de la aplicación el poder utilizar la base de datos de usuarios del Directorio Activo. Es muy importante señalar para qué funcione adecuadamente, que el servidor de la aplicación tenga acceso o se conecte con el servidor del Directorio Activo. 
 
 En el momento que el usuario entre a la aplicación ligada al LDAP, automáticamente verificará sus credenciales y si son correctas se replicarán los datos básicos del usuario a la base de datos local para que a través de esta se le asignen roles específicos para que pueda interactuar con las diferentes secciones de la aplicación desarrollada. En la Figura 1 se muestra la configuración que se debe de hacer para conectarse al LDAP. Aquí se determinan la información que se quiera replicar del usuario a la base de datos local.
 
@@ -9,7 +9,7 @@ _**Figura 1.** Configuración LDAP_
 
 A continuación se muestra dónde se tiene que realizar la configuración del LDAP para poder utilizar esta característica del SWBForms. El archivo a modificar es app_config.js que se localiza en [directorio del SWBForms]/admin/ds/app_config.js
 
-En esta propiedad se define el tipo de Autenticación; la de defecto (DEFAULT) que es directo a la base de datos local o la de Directorio Activo (LDAP)  
+En esta propiedad "eng.config.AUTH_TYPE" se define el tipo de Autenticación; la de defecto (DEFAULT) que es directo a la base de datos local o la de Directorio Activo (LDAP)  
 
 ```json
 eng.config.AUTH_TYPE="DEFAULT"; //DEFAULT, LDAP 
@@ -42,4 +42,4 @@ eng.config.LDAP={
 };
 ```
 
-Para las propiedades que empiezan con "USER_", son propiamente los datos del usuario que se van a mapear con la información que viene del Directorio Activo. Se le indica que propiedad del usuario corresponde a que propiedad del Directorio Activo. Estas dependerán de como están configuradas en el servidor del Directorio Activo.  
+Para las propiedades que empiezan con "USER_", son propiamente los datos del usuario que se van a mapear con la información que viene del Directorio Activo. Se le indica que propiedad del usuario corresponde a que propiedad del Directorio Activo. Estas dependerán de cómo están configuradas en el servidor del Directorio Activo. Se debe de tener conocimiento de la propiedades definidas en el servidor local. Para esta configuración, en _**USER_LASTNAME**_ se utiliza la propiedad extendida propia de este directorio activo **_extensionAttribute3_**  y para **_USER_SECONDLASTNAME_** se utilizó **_extensionAttribute4_**. Esta configuración no es común para todos.
