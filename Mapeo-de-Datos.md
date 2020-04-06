@@ -1,8 +1,8 @@
-Se utilizaron scripts de transformación para el mapeo de datos a una estructura definida que se utilizó en un proyecto. El Script de mapeo es en código de JavaScript, se hacía una extracción de datos, se guardaban todos los datos en una base de datos propia de la fuente de datos para después hacer un procesamiento de la información de cada registro utilizando el Script por cada fuente de datos, ya que manejaban los metadatos de diferente forma. Con ésto se transformaban los datos quedando todos de una misma forma para su despliegue. En la Figura 1 se muestra la aplicación en donde se administraban estos extractores y cada uno con su Script de transformación.  
+Se utilizan scripts de transformación para el mapeo de datos a una estructura definida que se utilizará. El Script de mapeo es en código de JavaScript, se hace una extracción de datos, se guardan todos los datos en una base de datos propia de la fuente de datos para después hacer un procesamiento de la información de cada registro utilizando el Script por cada fuente de datos, ya que se manejan los metadatos de diferente forma. Con ésto se transforman los datos quedando todos de una misma formato para su despliegue. En la Figura 1 se muestra la aplicación en donde se administran estos extractores y cada uno con su Script de transformación.  
 
 ![Figura 1. Script de transformación](img/mapeo1.png)
 _**Figura 1.** Script de transformación_
-
+ 
 ### Script de transformación
 
 A continuación se muestra a detalle un Script en JavaScript para transformar un objeto JSON que se hace un cast para pasarlo a un DataObject y se procesa con este Script entregando un nuevo objeto JSON transformado. Esta transformación se realiza para cada objeto almacenado en la base de datos MongoDB.
