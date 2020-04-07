@@ -8,7 +8,7 @@
 ```java
         java -jar [ruta al archivo]/jetty-runner-9.4.27.jar [ruta al directorio]/SWBForms-1.0-SNAPSHOT
 ``` 
-6. Acceder a la dirección: http://localhost:8080/
+6. Acceder a la dirección: http://localhost:8080/. Debe mostrarse una pantalla parecida a la mostrada en la Figura 1.
 
 Para iniciar sesión utilizar:
 
@@ -26,13 +26,8 @@ Para iniciar sesión utilizar:
 5. Este archivo ROOT.xml debe copiarse en el siguiente directorio del servidor de aplicaciones
 Tomcat: ApacheTomcat_8/conf/Catalina/localhost/ 
 6. Iniciar Tomcat
+7. Acceder a la dirección: http://localhost:8080/. Debe mostrarse una pantalla parecida a la mostrada en la Figura 1.
 
-_7. Crear una cuenta para acceder al ambiente de programación. Escribir_
-_http://localhost:8080/utils/createAdminUser.jsp en la barra de direcciones del navegador_
-_Web y pulsar la tecla Enter._
-_8. Agregar la nueva cuenta en la Base de datos. Escribir_
-_http://localhost:8080/utils/importAdmin.jsp en la barra de direcciones del navegador Web y pulsar la tecla Enter._
-9. Acceder a la dirección: http://localhost:8080/. Debe mostrarse una pantalla parecida a la mostrada en la Figura 1.
 Para iniciar sesión utilizar:
 
      * Usuario: admin@semanticwb.org 
