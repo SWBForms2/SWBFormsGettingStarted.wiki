@@ -6,7 +6,7 @@
 4. Se debe tener instalado y funcionando MongoDB
 5. Levantar el servicio de Jetty mediante el siguiente comando:
 ```java
-        java -jar [ruta al archivo]/jetty-runner-9.4.27.jar [ruta al directorio]/SWBForms-1.0-SNAPSHOT
+  java -jar [ruta al archivo]/jetty-runner-9.4.27.jar [ruta al directorio]/SWBForms-1.0-SNAPSHOT
 ``` 
 6. Acceder a la dirección: http://localhost:8080/. 
 
