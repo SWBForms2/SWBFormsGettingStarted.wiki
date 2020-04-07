@@ -1,4 +1,22 @@
-Para instalar SWBForms en un ambiente local Windows, siga los siguientes pasos:
+## Para instalar SWBForms para utilizarse.
+
+1. Descargar el archivo de despliegue de SWBForms, [SWBForms-1.0-SNAPSHOT.war](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/SWBForms-1.0-SNAPSHOT.war) 
+2. Expandir SWBForms-1.0-SNAPSHOT.war en el sistema de archivos local
+3. Descargar el archivo jetty-runner-9.4.27.jar en [https://mvnrepository.com/artifact/org.eclipse.jetty/jetty-runner](https://mvnrepository.com/artifact/org.eclipse.jetty/jetty-runner)
+4. Se debe tener instalado y funcionando MongoDB
+5. Levantar el servicio de Jetty mediante el siguiente comando:
+```java
+        java -jar [ruta al archivo]/jetty-runner-9.4.27.jar [ruta al directorio]/SWBForms-1.0-SNAPSHOT
+``` 
+6. Acceder a la dirección: http://localhost:8080/
+
+Para iniciar sesión utilizar:
+
+     * Usuario: admin@semanticwb.org 
+     * Contraseña: admin 
+
+
+## Para instalar SWBForms en un ambiente local Windows, y montarlo en NetBeans siga los siguientes pasos:
 
 1. Descargar el archivo de despliegue de SWBForms, [SWBForms-1.0-SNAPSHOT.war](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/SWBForms-1.0-SNAPSHOT.war) 
 2. Expandir SWBForms-1.0-SNAPSHOT.war en el sistema de archivos local
@@ -8,18 +26,19 @@ Para instalar SWBForms en un ambiente local Windows, siga los siguientes pasos:
 5. Este archivo ROOT.xml debe copiarse en el siguiente directorio del servidor de aplicaciones
 Tomcat: ApacheTomcat_8/conf/Catalina/localhost/ 
 6. Iniciar Tomcat
-7. Crear una cuenta para acceder al ambiente de programación. Escribir
-http://localhost:8080/utils/createAdminUser.jsp en la barra de direcciones del navegador
-Web y pulsar la tecla Enter.
-8. Agregar la nueva cuenta en la Base de datos. Escribir
-http://localhost:8080/utils/importAdmin.jsp en la barra de direcciones del navegador Web y pulsar la tecla Enter.
-9. Acceder a la dirección: http://localhost:8080/admin. Debe mostrarse una pantalla parecida a la mostrada en la Figura 1.
-Para iniciar sesión podemos hacer uso de la cuenta que creamos en los pasos 7 y 8
 
-Usuario: admin@infotec.mx
-Contraseña: swbforms
+_7. Crear una cuenta para acceder al ambiente de programación. Escribir_
+_http://localhost:8080/utils/createAdminUser.jsp en la barra de direcciones del navegador_
+_Web y pulsar la tecla Enter._
+_8. Agregar la nueva cuenta en la Base de datos. Escribir_
+_http://localhost:8080/utils/importAdmin.jsp en la barra de direcciones del navegador Web y pulsar la tecla Enter._
+9. Acceder a la dirección: http://localhost:8080/. Debe mostrarse una pantalla parecida a la mostrada en la Figura 1.
+Para iniciar sesión utilizar:
 
-Descargar SWBForms desde GitHub
+     * Usuario: admin@semanticwb.org 
+     * Contraseña: admin 
+
+### Descargar SWBForms desde GitHub
 
 SWBForms es accesible mediante la herramienta de desarrollo colaborativo de software GitHub (https://github.com) en la dirección especifica https://github.com/SWBForms , una vez que se ha ingresado a la página GitHub de SWBForms se puede observar una pantalla como la que se muestra en la figura 12. 
 
@@ -28,7 +47,7 @@ _**Figura 1**. Pantalla en GitHub de SWBForms._
 
 En la página de github https://github.com/SWBForms que se muestra en la Figura 1, se encuentran el conjunto de herramientas SWBForms y desde esta página pueden ser descargadas para su uso mediante algún IDE como Netbeans. En el caso de Netbeans este proceso se puede realizar de la siguiente forma: 
 
-Descargando SWBForms mediante Netbeans
+### Descargando SWBForms mediante Netbeans
 
 Dentro de la pantalla principal de Netbeans se selecciona el menu “Team” (Equipo) y dentro de éste, el submenú “Git”; posteriormente, la opción “Clone” (Clonar).  Como se muestra en la Figura 2.  
 
