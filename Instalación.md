@@ -1,4 +1,4 @@
-## Para instalar SWBForms para utilizarse.
+## Para utilizar SWBForms en su versión estándar.
 
 1. Descargar el archivo de despliegue de SWBForms, [SWBForms-1.0-SNAPSHOT.war](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/SWBForms-1.0-SNAPSHOT.war) 
 2. Expandir SWBForms-1.0-SNAPSHOT.war en el sistema de archivos local
@@ -16,7 +16,7 @@ Para iniciar sesión utilizar:
      * Contraseña: admin 
 
 
-## Para instalar SWBForms en un ambiente local Windows, y montarlo en NetBeans siga los siguientes pasos:
+## Para instalar y extender la funcionalidad de SWBForms en un ambiente local Windows, y montarlo en NetBeans siga los siguientes pasos:
 
 1. Descargar el archivo de despliegue de SWBForms, [SWBForms-1.0-SNAPSHOT.war](https://github.com/SWBForms2/SWBFormsGettingStarted/wiki/SWBForms-1.0-SNAPSHOT.war) 
 2. Expandir SWBForms-1.0-SNAPSHOT.war en el sistema de archivos local
