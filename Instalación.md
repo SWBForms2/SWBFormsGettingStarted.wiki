@@ -8,7 +8,7 @@
 ```java
         java -jar [ruta al archivo]/jetty-runner-9.4.27.jar [ruta al directorio]/SWBForms-1.0-SNAPSHOT
 ``` 
-6. Acceder a la dirección: http://localhost:8080/. Debe mostrarse una pantalla parecida a la mostrada en la Figura 1.
+6. Acceder a la dirección: http://localhost:8080/. 
 
 Para iniciar sesión utilizar:
 
@@ -35,7 +35,7 @@ Para iniciar sesión utilizar:
 
 ### Descargar SWBForms desde GitHub
 
-SWBForms es accesible mediante la herramienta de desarrollo colaborativo de software GitHub (https://github.com) en la dirección especifica https://github.com/SWBForms , una vez que se ha ingresado a la página GitHub de SWBForms se puede observar una pantalla como la que se muestra en la figura 12. 
+SWBForms es accesible mediante la herramienta de desarrollo colaborativo de software GitHub (https://github.com) en la dirección especifica https://github.com/SWBForms , una vez que se ha ingresado a la página GitHub de SWBForms se puede observar una pantalla como la que se muestra en la figura 1. 
 
 ![Figura 1. Pantalla en GitHub de SWBForms.](img/instal1.png)
 _**Figura 1**. Pantalla en GitHub de SWBForms._
