@@ -8,6 +8,7 @@ El archivo que se tiene que configurar es el de /WEB-INF/global.js
 
 A continuación se muestra la configuración para cargar el Engine desde el inicio y no hasta que se firme en la aplicación un usuario.
 
+```json 
 eng.require("/WEB-INF/global_base.js",true);
 
 eng.config.startup = {
@@ -15,6 +16,7 @@ eng.config.startup = {
 		class: "ExtractorInitializer"
 	}
 };
+´´´
 
 En este ejemplo se configura a través de eng.config.startup como un JSON con el nombre de ExtratorInit que es el nombre asociado a la clase que se cargará al iniciar el Tomcat definida como class: "ExtractorInitializer".
 
