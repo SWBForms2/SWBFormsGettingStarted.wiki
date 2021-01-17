@@ -4,7 +4,7 @@ Para hacer esto se tiene que configurar en el Engine la Clase a cargar y crear l
 
 **1** - _**Configuración de la Clase a cargar**_:
 
-El archivo que se tiene que configurar es el de /WEB-INF/global.js
+El archivo que se tiene que configurar es el de **_/WEB-INF/global.js_**
 
 A continuación se muestra la configuración para cargar el Engine desde el inicio y no hasta que se firme en la aplicación un usuario.
 
