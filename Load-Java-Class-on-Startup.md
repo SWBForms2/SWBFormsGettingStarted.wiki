@@ -22,7 +22,8 @@ En este ejemplo se configura a través de eng.config.startup como un JSON con el
 
 2 - Definición de la clase de Java "ExtractorInitializer"
 
-´´´code
+´´´java 
+
 import org.semanticwb.datamanager.DataMgr;
 import org.semanticwb.datamanager.DataObject;
 import org.semanticwb.datamanager.SWBScriptEngine;
@@ -41,7 +42,8 @@ public class ExtractorInitializer {
 
 	}
 }
-```
+
+```   
 
 En esta clase lo único que se va a ejecutar al levantar el servidor de aplicaciones es lo que se muestra en el constructor. Manda un mensaje a la consola del Tomcat que se inicia el ExtractorInitializer con la fecha en que se ejecutó y lo único que hace es la de recargar el ScriptEngine. Esto mismo nos permite, en este ejemplo, el de que se ejecuten automáticamente los extractores definidos en la plataforma.
 
