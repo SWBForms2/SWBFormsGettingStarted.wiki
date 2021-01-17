@@ -66,3 +66,4 @@
 * [Mapeo de Datos](/SWBForms2/SWBFormsGettingStarted/wiki/Mapeo-de-Datos)
 * [Uso de JSP](/SWBForms2/SWBFormsGettingStarted/wiki/Uso-de-JSP)
 * [Generación de PDF](/SWBForms2/SWBFormsGettingStarted/wiki/Generacion-de-PDF)
+* [Carga de Clase Java al Inicio](/SWBForms2/SWBFormsGettingStarted/wiki/Carga-de-Clase-de-Java-al-inicio)
