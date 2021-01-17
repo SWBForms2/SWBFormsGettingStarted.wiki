@@ -2,7 +2,7 @@ SWBForms nos permite la carga de clases de Java al levantar el Servidor de Aplic
 
 Para hacer esto se tiene que configurar en el Engine la Clase a cargar y crear la clase de Java con lo que se requiere cargar o ejecutar al levantar el servidor de aplicaciones.
 
-1 - Configuración de la Clase a cargar:
+**1** - _**Configuración de la Clase a cargar**_:
 
 El archivo que se tiene que configurar es el de /WEB-INF/global.js
 
@@ -20,7 +20,7 @@ eng.config.startup = {
 
 En este ejemplo se configura a través de eng.config.startup como un JSON con el nombre de ExtratorInit que es el nombre asociado a la clase que se cargará al iniciar el Tomcat definida como class: "ExtractorInitializer".
 
-2 - Definición de la clase de Java "ExtractorInitializer"
+**2** - _**Definición de la clase de Java "ExtractorInitializer"**_
 
 ```java
 
